@@ -17,7 +17,7 @@ export function FaqSection({ limit }: { limit?: number }) {
   const items = limit ? faqs.slice(0, limit) : faqs;
 
   return (
-    <section className="bg-background py-24 lg:py-32">
+    <section className="content-visibility-auto bg-background py-24 lg:py-32">
       <div className="mx-auto grid max-w-7xl gap-12 px-6 lg:grid-cols-12 lg:px-8">
         <Reveal className="lg:col-span-5">
           <SectionHeader

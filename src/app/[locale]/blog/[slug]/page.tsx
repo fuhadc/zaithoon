@@ -78,7 +78,8 @@ export default async function BlogPostPage({
             fill
             className="object-cover"
             sizes="(max-width: 768px) 100vw, 768px"
-            priority
+            preload
+            fetchPriority="high"
           />
         </div>
         <p className="text-sm text-muted">

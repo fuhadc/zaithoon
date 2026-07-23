@@ -11,7 +11,7 @@ export function TestimonialsSection() {
   const locale = useLocale();
 
   return (
-    <section className="bg-cream py-24 dark:bg-card lg:py-32">
+    <section className="content-visibility-auto bg-cream py-24 dark:bg-card lg:py-32">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <Reveal>
           <SectionHeader

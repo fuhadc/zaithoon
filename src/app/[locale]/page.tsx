@@ -1,15 +1,29 @@
+import dynamic from "next/dynamic";
 import { setRequestLocale } from "next-intl/server";
 import { HeroSection } from "@/components/sections/hero";
 import { AboutSection } from "@/components/sections/about";
 import { DoctorIntroSection } from "@/components/sections/doctor-intro";
 import { TeamSection } from "@/components/sections/team";
 import { ServicesSection } from "@/components/sections/services";
-import { BeforeAfterSection } from "@/components/sections/before-after";
-import { TestimonialsSection } from "@/components/sections/testimonials";
-import { FaqSection } from "@/components/sections/faq";
-import { LocationSection } from "@/components/sections/location";
-import { CtaBand } from "@/components/sections/cta-band";
-import { BlogTeaserSection } from "@/components/sections/blog-teaser";
+
+const BeforeAfterSection = dynamic(() =>
+  import("@/components/sections/before-after").then((m) => m.BeforeAfterSection)
+);
+const TestimonialsSection = dynamic(() =>
+  import("@/components/sections/testimonials").then((m) => m.TestimonialsSection)
+);
+const FaqSection = dynamic(() =>
+  import("@/components/sections/faq").then((m) => m.FaqSection)
+);
+const LocationSection = dynamic(() =>
+  import("@/components/sections/location").then((m) => m.LocationSection)
+);
+const BlogTeaserSection = dynamic(() =>
+  import("@/components/sections/blog-teaser").then((m) => m.BlogTeaserSection)
+);
+const CtaBand = dynamic(() =>
+  import("@/components/sections/cta-band").then((m) => m.CtaBand)
+);
 
 export default async function HomePage({
   params,

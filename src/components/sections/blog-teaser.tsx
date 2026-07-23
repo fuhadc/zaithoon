@@ -13,7 +13,7 @@ export async function BlogTeaserSection() {
   const posts = (await getPublishedPosts()).slice(0, 3);
 
   return (
-    <section className="bg-background py-24 lg:py-32">
+    <section className="content-visibility-auto bg-background py-24 lg:py-32">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <SectionHeader
           eyebrow={t("eyebrow")}

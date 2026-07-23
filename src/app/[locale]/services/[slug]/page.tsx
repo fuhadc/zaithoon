@@ -72,7 +72,8 @@ export default async function ServiceDetailPage({
             fill
             className="object-cover"
             sizes="(max-width: 1024px) 100vw, 60vw"
-            priority
+            preload
+            fetchPriority="high"
           />
         </div>
         <div className="lg:col-span-5">

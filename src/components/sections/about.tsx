@@ -7,24 +7,33 @@ import { SectionHeader } from "@/components/layout/section-header";
 import { Reveal, Stagger, StaggerItem } from "@/components/motion/reveal";
 import { Button } from "@/components/ui/button";
 import { useEffect, useRef, useState } from "react";
-import { useInView } from "framer-motion";
+import { useInView, useReducedMotion } from "framer-motion";
+import interior1 from "../../../public/images/clinic/interior-1.jpg";
+import interior2 from "../../../public/images/clinic/interior-2.jpg";
 
 function Counter({ to, suffix = "" }: { to: number; suffix?: string }) {
+  const reduceMotion = useReducedMotion();
   const ref = useRef(null);
   const inView = useInView(ref, { once: true });
-  const [value, setValue] = useState(0);
+  const [value, setValue] = useState(reduceMotion ? to : 0);
 
   useEffect(() => {
+    if (reduceMotion) {
+      setValue(to);
+      return;
+    }
     if (!inView) return;
     let frame = 0;
-    const frames = 48;
+    const frames = 36;
+    let raf = 0;
     const tick = () => {
       frame += 1;
       setValue(Math.round((to * frame) / frames));
-      if (frame < frames) requestAnimationFrame(tick);
+      if (frame < frames) raf = requestAnimationFrame(tick);
     };
-    requestAnimationFrame(tick);
-  }, [inView, to]);
+    raf = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(raf);
+  }, [inView, to, reduceMotion]);
 
   return (
     <span ref={ref}>
@@ -85,9 +94,11 @@ export function AboutSection() {
           <Reveal delay={0.1}>
             <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] sm:aspect-[5/4] lg:aspect-[4/3]">
               <Image
-                src="/images/clinic/interior-1.jpg"
+                src={interior1}
                 alt={locale === "ar" ? "داخل العيادة" : "Clinic interior"}
                 fill
+                placeholder="blur"
+                quality={70}
                 className="object-cover"
                 sizes="(max-width: 1024px) 100vw, 55vw"
               />
@@ -96,9 +107,11 @@ export function AboutSection() {
             <div className="absolute -bottom-8 -start-4 hidden w-48 overflow-hidden rounded-3xl border border-border shadow-2xl sm:block lg:-start-10 lg:w-56">
               <div className="relative aspect-[3/4]">
                 <Image
-                  src="/images/clinic/interior-2.jpg"
+                  src={interior2}
                   alt=""
                   fill
+                  placeholder="blur"
+                  quality={65}
                   className="object-cover"
                   sizes="224px"
                 />

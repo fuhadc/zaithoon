@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef } from "react";
-import { motion, useMotionValue, useSpring } from "framer-motion";
+import { motion, useMotionValue, useSpring, useReducedMotion } from "framer-motion";
 import { cn } from "@/lib/utils";
 
 export function MagneticButton({
@@ -13,11 +13,16 @@ export function MagneticButton({
   className?: string;
   strength?: number;
 }) {
+  const reduceMotion = useReducedMotion();
   const ref = useRef<HTMLDivElement>(null);
   const x = useMotionValue(0);
   const y = useMotionValue(0);
   const springX = useSpring(x, { stiffness: 220, damping: 18 });
   const springY = useSpring(y, { stiffness: 220, damping: 18 });
+
+  if (reduceMotion) {
+    return <div className={cn("inline-flex", className)}>{children}</div>;
+  }
 
   return (
     <motion.div

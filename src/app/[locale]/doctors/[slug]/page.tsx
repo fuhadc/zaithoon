@@ -55,7 +55,8 @@ export default async function DoctorDetailPage({
             fill
             className="object-cover"
             sizes="(max-width: 1024px) 100vw, 40vw"
-            priority
+            preload
+            fetchPriority="high"
           />
         </div>
         <div className="lg:col-span-7">

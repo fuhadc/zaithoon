@@ -1,9 +1,18 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { motion, useMotionValue, useSpring, useTransform } from "framer-motion";
+import {
+  motion,
+  useMotionValue,
+  useSpring,
+  useTransform,
+  useReducedMotion,
+} from "framer-motion";
 
-export function Particles({ count = 28 }: { count?: number }) {
+export function Particles({ count = 8 }: { count?: number }) {
+  const reduceMotion = useReducedMotion();
+  if (reduceMotion) return null;
+
   const particles = Array.from({ length: count }, (_, i) => ({
     id: i,
     left: `${(i * 37) % 100}%`,
@@ -50,6 +59,7 @@ export function MouseParallax({
   className?: string;
   intensity?: number;
 }) {
+  const reduceMotion = useReducedMotion();
   const ref = useRef<HTMLDivElement>(null);
   const mx = useMotionValue(0);
   const my = useMotionValue(0);
@@ -59,6 +69,7 @@ export function MouseParallax({
   const rotateY = useTransform(x, [-intensity, intensity], [-2, 2]);
 
   useEffect(() => {
+    if (reduceMotion) return;
     const el = ref.current;
     if (!el) return;
     const onMove = (e: MouseEvent) => {
@@ -68,9 +79,13 @@ export function MouseParallax({
       mx.set(dx * intensity);
       my.set(dy * intensity);
     };
-    el.addEventListener("mousemove", onMove);
+    el.addEventListener("mousemove", onMove, { passive: true });
     return () => el.removeEventListener("mousemove", onMove);
-  }, [intensity, mx, my]);
+  }, [intensity, mx, my, reduceMotion]);
+
+  if (reduceMotion) {
+    return <div className={className}>{children}</div>;
+  }
 
   return (
     <motion.div
