@@ -1,36 +1,77 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Zaytoon Dental & Orthodontic Center
 
-## Getting Started
+Luxury public website + admin CMS vertical slice (Option B).
 
-First, run the development server:
+## Stack
+
+**Public:** Next.js App Router · React 19 · Tailwind · Framer Motion · next-intl (EN/AR)
+
+**Backend:** MongoDB (Mongoose) · JWT access/refresh · RBAC · MinIO · REST `/api/v1/*` · Server Actions
+
+## Quick start
 
 ```bash
+# 1. Env
+cp .env.example .env.local
+# Fill MONGODB_URI + MinIO credentials for your remote services
+
+# 2. Seed admin + content
+npm run seed
+
+# 3. Dev server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- Site: http://localhost:3000/en  
+- Admin: http://localhost:3000/admin/login  
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Infrastructure runs on a remote droplet (MongoDB + MinIO). No local Docker required.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Default admin (after seed)
 
-## Learn More
+- Email: `admin@zaytoondental.com`
+- Password: set via `SEED_ADMIN_PASSWORD` in `.env.local`
 
-To learn more about Next.js, take a look at the following resources:
+## Admin features
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+| Area | Capabilities |
+|------|----------------|
+| Dashboard | Counts + recent appointments |
+| Appointments | List, confirm / cancel / complete |
+| Doctors | CRUD |
+| Services | CRUD |
+| Blog | Create, publish, draft, delete |
+| Media | MinIO upload / delete / folders |
+| Users | Create users with roles (admin only) |
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Roles
 
-## Deploy on Vercel
+`admin` · `doctor` · `editor` · `receptionist` — see `src/lib/auth/rbac.ts`.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## API
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+| Endpoint | Notes |
+|----------|--------|
+| `POST/PUT/DELETE /api/v1/auth` | Login / refresh / logout (httpOnly cookies) |
+| `/api/v1/appointments` | Public create; admin list/update |
+| `/api/v1/doctors` | `?public=1` for site; auth for manage |
+| `/api/v1/services` | same |
+| `/api/v1/blogs` | same |
+| `/api/v1/media` | multipart upload to MinIO |
+| `/api/v1/analytics` | Dashboard totals |
+| `/api/v1/users` | Admin-only |
+| `/api/v1/contacts` | Inbox |
+
+Public site content prefers MongoDB and falls back to seed data if DB is offline (`src/lib/content/db.ts`).
+
+## Deploy (Vercel)
+
+Set the same env vars from `.env.example` in the Vercel project (Production + Preview). Point `NEXT_PUBLIC_SITE_URL` at your Vercel domain.
+
+## Design
+
+See [DESIGN_SYSTEM.md](DESIGN_SYSTEM.md).
+
+## Still later (Phase C)
+
+Page builder · full analytics charts · Google Calendar/SMS live · Swagger · 2FA · revision history.

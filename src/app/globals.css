@@ -1,26 +1,143 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --warm-white: #faf8f5;
+  --cream: #f3eee6;
+  --soft-beige: #e8dfd3;
+  --walnut: #3d2b1f;
+  --chocolate: #2a1f18;
+  --gold: #c4a574;
+  --gold-light: #d4bc94;
+  --light-gray: #d6d0c8;
+  --muted: #8a7f74;
+  --background: #faf8f5;
+  --foreground: #2a1f18;
+  --card: #f3eee6;
+  --border: #e8dfd3;
+  --ring: #c4a574;
+}
+
+.dark {
+  --background: #1a1410;
+  --foreground: #f3eee6;
+  --card: #2a1f18;
+  --border: #3d2b1f;
+  --muted: #a89888;
+  --warm-white: #1a1410;
+  --cream: #221a14;
+  --soft-beige: #2f251c;
+  --walnut: #e8dfd3;
+  --chocolate: #faf8f5;
 }
 
 @theme inline {
+  --color-warm-white: var(--warm-white);
+  --color-cream: var(--cream);
+  --color-soft-beige: var(--soft-beige);
+  --color-walnut: var(--walnut);
+  --color-chocolate: var(--chocolate);
+  --color-gold: var(--gold);
+  --color-gold-light: var(--gold-light);
+  --color-light-gray: var(--light-gray);
+  --color-muted: var(--muted);
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-card: var(--card);
+  --color-border: var(--border);
+  --color-ring: var(--ring);
+  --font-display: var(--font-space-grotesk);
+  --font-sans: var(--font-manrope);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  border-color: var(--border);
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-manrope), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--gold) 35%, transparent);
+  color: var(--chocolate);
+}
+
+.font-display {
+  font-family: var(--font-space-grotesk), system-ui, sans-serif;
+}
+
+.glass {
+  background: color-mix(in srgb, var(--warm-white) 72%, transparent);
+  backdrop-filter: blur(16px) saturate(140%);
+  -webkit-backdrop-filter: blur(16px) saturate(140%);
+  border: 1px solid color-mix(in srgb, var(--soft-beige) 60%, transparent);
+}
+
+.dark .glass {
+  background: color-mix(in srgb, var(--chocolate) 55%, transparent);
+  border-color: color-mix(in srgb, var(--walnut) 40%, transparent);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.noise-overlay::after {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  opacity: 0.035;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  mix-blend-mode: multiply;
+}
+
+.custom-cursor-active,
+.custom-cursor-active * {
+  cursor: none !important;
+}
+
+@keyframes float-soft {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.animate-float-soft {
+  animation: float-soft 6s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.gold-shimmer {
+  background: linear-gradient(
+    90deg,
+    var(--gold) 0%,
+    var(--gold-light) 40%,
+    var(--gold) 80%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shimmer 4s linear infinite;
 }

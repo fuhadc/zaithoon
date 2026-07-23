@@ -1,0 +1,130 @@
+{
+  "meta": {
+    "title": "Zaytoon Dental & Orthodontic Center",
+    "description": "Luxury dental and orthodontic care in a calm, modern clinic. Book your consultation for orthodontics, implants, and smile design."
+  },
+  "nav": {
+    "about": "About",
+    "services": "Services",
+    "doctors": "Doctors",
+    "gallery": "Gallery",
+    "blog": "Journal",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "book": "Book Appointment",
+    "home": "Home"
+  },
+  "hero": {
+    "eyebrow": "Dental & Orthodontic Center",
+    "headline": "Where precision meets quiet luxury",
+    "subhead": "Orthodontics, implants, and smile design — delivered with warmth, clarity, and clinical excellence.",
+    "book": "Book Appointment",
+    "whatsapp": "WhatsApp",
+    "call": "Call Now",
+    "scroll": "Discover"
+  },
+  "about": {
+    "eyebrow": "The Clinic",
+    "title": "A sanctuary for modern dentistry",
+    "body": "Zaytoon is designed as a calm architectural space where advanced care feels effortless. Warm materials, soft light, and meticulous protocols create an experience of trust from the first moment.",
+    "statPatients": "Patients treated",
+    "statYears": "Years of excellence",
+    "statSpecialists": "Specialists",
+    "cta": "Our story"
+  },
+  "doctors": {
+    "eyebrow": "Leadership",
+    "title": "Guided by masters of the craft",
+    "body": "Meet the clinicians who shape every smile with restraint, science, and artistry.",
+    "viewAll": "Meet the team",
+    "experience": "Years experience",
+    "languages": "Languages"
+  },
+  "team": {
+    "eyebrow": "The Team",
+    "title": "Expertise, composed",
+    "body": "A multidisciplinary circle — orthodontics, implants, cosmetics, and preventive care — working as one."
+  },
+  "services": {
+    "eyebrow": "Signature Care",
+    "title": "Treatments refined to the detail",
+    "body": "Three pillars of our practice, each delivered with digital precision and human warmth.",
+    "viewAll": "All services",
+    "learnMore": "Explore",
+    "duration": "Duration"
+  },
+  "beforeAfter": {
+    "eyebrow": "Transformations",
+    "title": "Before & after",
+    "body": "Quiet results that speak for themselves.",
+    "before": "Before",
+    "after": "After"
+  },
+  "testimonials": {
+    "eyebrow": "Voices",
+    "title": "Trusted by those who expect more",
+    "body": "Words from patients who chose calm excellence."
+  },
+  "faq": {
+    "eyebrow": "Questions",
+    "title": "Answers, clearly",
+    "body": "Everything you need before your first visit."
+  },
+  "location": {
+    "eyebrow": "Visit",
+    "title": "Find us",
+    "hours": "Hours",
+    "address": "Address",
+    "directions": "Get directions"
+  },
+  "cta": {
+    "title": "Begin your smile journey",
+    "body": "A private consultation. A clear plan. A quieter kind of confidence.",
+    "book": "Book now",
+    "contact": "Contact us"
+  },
+  "blog": {
+    "eyebrow": "Journal",
+    "title": "Insights from the chair",
+    "body": "Thoughtful writing on orthodontics, implants, and the art of the smile.",
+    "readMore": "Read",
+    "minRead": "min read"
+  },
+  "footer": {
+    "tagline": "Luxury dentistry. Confident smiles.",
+    "rights": "All rights reserved.",
+    "quickLinks": "Explore",
+    "contact": "Contact",
+    "follow": "Follow"
+  },
+  "book": {
+    "title": "Book an appointment",
+    "subtitle": "Share a few details and our team will confirm your preferred time.",
+    "name": "Full name",
+    "email": "Email",
+    "phone": "Phone",
+    "doctor": "Preferred doctor",
+    "service": "Treatment",
+    "date": "Preferred date",
+    "time": "Preferred time",
+    "notes": "Notes",
+    "submit": "Request appointment",
+    "success": "Thank you. We will confirm shortly via phone or WhatsApp.",
+    "anyDoctor": "Any available",
+    "anyService": "General consultation"
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "We respond with care — usually within a few hours.",
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "submit": "Send message",
+    "success": "Message received. We will reply soon."
+  },
+  "common": {
+    "loading": "Zaytoon",
+    "back": "Back",
+    "whatsappFloat": "Chat on WhatsApp"
+  }
+}
