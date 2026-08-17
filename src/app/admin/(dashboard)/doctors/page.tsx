@@ -1,14 +1,18 @@
 "use client";
 
 import { useEffect, useState, useTransition } from "react";
+import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import { Input, Label, Textarea, Select } from "@/components/ui/form-fields";
+import { ImageUploadField } from "@/components/admin/image-upload-field";
 
 type Doctor = {
   _id: string;
   slug: string;
   name: { en: string; ar: string };
+  title: { en: string; ar: string };
   specialty: { en: string; ar: string };
+  bio: { en: string; ar: string };
   experienceYears: number;
   featured: boolean;
   isActive: boolean;
@@ -25,7 +29,7 @@ const empty = {
   specialtyAr: "",
   bioEn: "",
   bioAr: "",
-  image: "/images/doctors/doctor-1.jpg",
+  image: "",
   experienceYears: 5,
   featured: false,
 };
@@ -33,6 +37,7 @@ const empty = {
 export default function AdminDoctorsPage() {
   const [items, setItems] = useState<Doctor[]>([]);
   const [form, setForm] = useState(empty);
+  const [editingId, setEditingId] = useState<string | null>(null);
   const [pending, startTransition] = useTransition();
 
   function load() {
@@ -47,33 +52,58 @@ export default function AdminDoctorsPage() {
     load();
   }, []);
 
+  function startEdit(d: Doctor) {
+    setEditingId(d._id);
+    setForm({
+      slug: d.slug,
+      nameEn: d.name.en,
+      nameAr: d.name.ar,
+      titleEn: d.title?.en ?? "",
+      titleAr: d.title?.ar ?? "",
+      specialtyEn: d.specialty.en,
+      specialtyAr: d.specialty.ar,
+      bioEn: d.bio?.en ?? "",
+      bioAr: d.bio?.ar ?? "",
+      image: d.image,
+      experienceYears: d.experienceYears,
+      featured: d.featured,
+    });
+  }
+
+  function resetForm() {
+    setEditingId(null);
+    setForm(empty);
+  }
+
   function createDoctor(e: React.FormEvent) {
     e.preventDefault();
     startTransition(async () => {
+      const payload = {
+        slug: form.slug,
+        name: { en: form.nameEn, ar: form.nameAr },
+        title: { en: form.titleEn, ar: form.titleAr },
+        specialty: { en: form.specialtyEn, ar: form.specialtyAr },
+        bio: { en: form.bioEn, ar: form.bioAr },
+        qualifications: [],
+        experienceYears: Number(form.experienceYears),
+        languages: ["English", "Arabic"],
+        image: form.image,
+        featured: form.featured,
+        isActive: true,
+      };
       await fetch("/api/v1/doctors", {
-        method: "POST",
+        method: editingId ? "PATCH" : "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          slug: form.slug,
-          name: { en: form.nameEn, ar: form.nameAr },
-          title: { en: form.titleEn, ar: form.titleAr },
-          specialty: { en: form.specialtyEn, ar: form.specialtyAr },
-          bio: { en: form.bioEn, ar: form.bioAr },
-          qualifications: [],
-          experienceYears: Number(form.experienceYears),
-          languages: ["English", "Arabic"],
-          image: form.image,
-          featured: form.featured,
-          isActive: true,
-        }),
+        body: JSON.stringify(editingId ? { id: editingId, ...payload } : payload),
       });
-      setForm(empty);
+      resetForm();
       load();
     });
   }
 
   async function remove(id: string) {
     await fetch(`/api/v1/doctors?id=${id}`, { method: "DELETE" });
+    if (editingId === id) resetForm();
     load();
   }
 
@@ -86,20 +116,45 @@ export default function AdminDoctorsPage() {
           {items.map((d) => (
             <div
               key={d._id}
-              className="flex items-center justify-between rounded-2xl border border-white/10 bg-[#221a14] px-5 py-4"
+              className="flex items-center justify-between gap-4 rounded-2xl border border-white/15 bg-[#2a2119] px-5 py-4"
             >
-              <div>
-                <p className="font-medium">{d.name.en}</p>
-                <p className="text-sm text-white/45">{d.specialty.en}</p>
+              <div className="flex min-w-0 items-center gap-4">
+                <div className="relative size-14 shrink-0 overflow-hidden rounded-xl bg-black/30">
+                  {d.image ? (
+                    <Image
+                      src={d.image}
+                      alt={d.name.en}
+                      fill
+                      unoptimized
+                      className="object-cover"
+                    />
+                  ) : null}
+                </div>
+                <div className="min-w-0">
+                  <p className="truncate font-medium">{d.name.en}</p>
+                  <p className="truncate text-sm text-white/45">
+                    {d.specialty.en}
+                  </p>
+                </div>
               </div>
-              <Button
-                variant="ghost"
-                size="sm"
-                className="text-red-300"
-                onClick={() => remove(d._id)}
-              >
-                Delete
-              </Button>
+              <div className="flex shrink-0 gap-2">
+                <Button
+                  variant="ghost"
+                  size="sm"
+                  className="text-[#c4a574]"
+                  onClick={() => startEdit(d)}
+                >
+                  Edit
+                </Button>
+                <Button
+                  variant="ghost"
+                  size="sm"
+                  className="text-red-300"
+                  onClick={() => remove(d._id)}
+                >
+                  Delete
+                </Button>
+              </div>
             </div>
           ))}
         </div>
@@ -107,98 +162,89 @@ export default function AdminDoctorsPage() {
 
       <form
         onSubmit={createDoctor}
-        className="space-y-3 rounded-2xl border border-white/10 bg-[#221a14] p-5 lg:col-span-2"
+        className="space-y-3 rounded-2xl border border-white/15 bg-[#2a2119] p-5 lg:col-span-2"
       >
-        <h2 className="font-display text-xl">Add doctor</h2>
+        <h2 className="font-display text-xl">
+          {editingId ? "Edit doctor" : "Add doctor"}
+        </h2>
         <div>
-          <Label className="text-white/50">Slug</Label>
+          <Label>Slug</Label>
           <Input
-            className="border-white/10 bg-[#1a1410] text-white"
             value={form.slug}
             onChange={(e) => setForm({ ...form, slug: e.target.value })}
             required
           />
         </div>
         <div>
-          <Label className="text-white/50">Name (EN)</Label>
+          <Label>Name (EN)</Label>
           <Input
-            className="border-white/10 bg-[#1a1410] text-white"
             value={form.nameEn}
             onChange={(e) => setForm({ ...form, nameEn: e.target.value })}
             required
           />
         </div>
         <div>
-          <Label className="text-white/50">Name (AR)</Label>
+          <Label>Name (AR)</Label>
           <Input
-            className="border-white/10 bg-[#1a1410] text-white"
             value={form.nameAr}
             onChange={(e) => setForm({ ...form, nameAr: e.target.value })}
             required
           />
         </div>
-        <div>
-          <Label className="text-white/50">Title (EN / AR)</Label>
+        <div className="space-y-2">
+          <Label>Title (EN / AR)</Label>
           <Input
-            className="mb-2 border-white/10 bg-[#1a1410] text-white"
             placeholder="EN"
             value={form.titleEn}
             onChange={(e) => setForm({ ...form, titleEn: e.target.value })}
             required
           />
           <Input
-            className="border-white/10 bg-[#1a1410] text-white"
             placeholder="AR"
             value={form.titleAr}
             onChange={(e) => setForm({ ...form, titleAr: e.target.value })}
             required
           />
         </div>
-        <div>
-          <Label className="text-white/50">Specialty (EN / AR)</Label>
+        <div className="space-y-2">
+          <Label>Specialty (EN / AR)</Label>
           <Input
-            className="mb-2 border-white/10 bg-[#1a1410] text-white"
             value={form.specialtyEn}
             onChange={(e) => setForm({ ...form, specialtyEn: e.target.value })}
             required
           />
           <Input
-            className="border-white/10 bg-[#1a1410] text-white"
             value={form.specialtyAr}
             onChange={(e) => setForm({ ...form, specialtyAr: e.target.value })}
             required
           />
         </div>
         <div>
-          <Label className="text-white/50">Bio (EN)</Label>
+          <Label>Bio (EN)</Label>
           <Textarea
-            className="border-white/10 bg-[#1a1410] text-white"
             value={form.bioEn}
             onChange={(e) => setForm({ ...form, bioEn: e.target.value })}
             required
           />
         </div>
         <div>
-          <Label className="text-white/50">Bio (AR)</Label>
+          <Label>Bio (AR)</Label>
           <Textarea
-            className="border-white/10 bg-[#1a1410] text-white"
             value={form.bioAr}
             onChange={(e) => setForm({ ...form, bioAr: e.target.value })}
             required
           />
         </div>
+        <ImageUploadField
+          label="Photo"
+          folder="doctors"
+          value={form.image}
+          onChange={(image) => setForm({ ...form, image })}
+          required
+        />
         <div>
-          <Label className="text-white/50">Image path / URL</Label>
-          <Input
-            className="border-white/10 bg-[#1a1410] text-white"
-            value={form.image}
-            onChange={(e) => setForm({ ...form, image: e.target.value })}
-          />
-        </div>
-        <div>
-          <Label className="text-white/50">Featured</Label>
+          <Label>Featured</Label>
           <Select
-            className="border-white/10 bg-[#1a1410] text-white"
             value={form.featured ? "1" : "0"}
             onChange={(e) =>
               setForm({ ...form, featured: e.target.value === "1" })
@@ -209,8 +255,13 @@ export default function AdminDoctorsPage() {
           </Select>
         </div>
         <Button type="submit" variant="gold" disabled={pending} className="w-full">
-          {pending ? "Saving…" : "Create doctor"}
+          {pending ? "Saving…" : editingId ? "Update doctor" : "Create doctor"}
         </Button>
+        {editingId && (
+          <Button type="button" variant="ghost" className="w-full" onClick={resetForm}>
+            Cancel
+          </Button>
+        )}
       </form>
     </div>
   );

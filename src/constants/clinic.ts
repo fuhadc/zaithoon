@@ -1,9 +1,15 @@
 export const CLINIC = {
   name: "Zaytoon Dental & Orthodontic Center",
-  shortName: "Zaytoon Dental",
+  shortName: "Zaytoon",
   tagline: {
     en: "Luxury dentistry. Confident smiles.",
     ar: "طب أسنان فاخر. ابتسامات واثقة.",
+  },
+  brand: {
+    logoMark: "/images/brand/logo-mark.png",
+    logoMarkDark: "/images/brand/logo-mark-dark.png",
+    logoFull: "/images/brand/logo-full.png",
+    logoFullDark: "/images/brand/logo-full-dark.png",
   },
   phone: "+971500000000",
   phoneDisplay: "+971 50 000 0000",

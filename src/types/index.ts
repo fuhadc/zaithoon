@@ -40,6 +40,7 @@ export interface Testimonial {
   rating: number;
   image?: string;
   featured: boolean;
+  order?: number;
 }
 
 export interface FaqItem {
@@ -47,6 +48,7 @@ export interface FaqItem {
   question: LocalizedString;
   answer: LocalizedString;
   category: string;
+  order?: number;
 }
 
 export interface BlogPost {
@@ -68,6 +70,7 @@ export interface GalleryItem {
   src: string;
   alt: LocalizedString;
   category: "clinic" | "smile" | "tech" | "team";
+  order?: number;
 }
 
 export interface BeforeAfterItem {
@@ -76,4 +79,29 @@ export interface BeforeAfterItem {
   before: string;
   after: string;
   treatment: LocalizedString;
+  order?: number;
 }
+
+export interface SiteSettingsData {
+  phone: string;
+  phoneDisplay: string;
+  whatsapp: string;
+  email: string;
+  address: LocalizedString;
+  city: LocalizedString;
+  hours: LocalizedString;
+  mapEmbedUrl: string;
+  social: {
+    instagram: string;
+    facebook: string;
+    youtube: string;
+  };
+  tagline: LocalizedString;
+  stats: {
+    patients: string;
+    years: string;
+    specialists: string;
+  };
+}
+
+export type PageCopy = Record<string, LocalizedString>;

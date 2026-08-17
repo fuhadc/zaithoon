@@ -1,34 +1,44 @@
-import { getTranslations } from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
-import { CLINIC, NAV_LINKS } from "@/constants/clinic";
+import { NAV_LINKS } from "@/constants/clinic";
+import { getPageCopy, getSiteSettings } from "@/lib/content/db";
+import { pickLocale } from "@/lib/content/page-defaults";
+import { Logo } from "@/components/layout/logo";
 
 export async function Footer() {
-  const t = await getTranslations("footer");
+  const locale = await getLocale();
   const nav = await getTranslations("nav");
+  const [copy, settings] = await Promise.all([
+    getPageCopy("footer"),
+    getSiteSettings(),
+  ]);
   const year = new Date().getFullYear();
+  const address = locale === "ar" ? settings.address.ar : settings.address.en;
 
   return (
     <footer className="border-t border-border bg-cream dark:bg-card">
       <div className="mx-auto grid max-w-7xl gap-12 px-6 py-16 lg:grid-cols-12 lg:px-8">
         <div className="lg:col-span-5">
-          <p className="font-display text-2xl tracking-[0.2em] uppercase">
-            Zaytoon
-          </p>
-          <p className="mt-4 max-w-sm text-muted leading-relaxed">
-            {t("tagline")}
+          <Logo tone="dark" variant="full" className="h-14 sm:h-16 dark:hidden" />
+          <Logo tone="light" variant="full" className="hidden h-14 sm:h-16 dark:block" />
+          <p className="mt-5 max-w-sm text-muted leading-relaxed">
+            {pickLocale(copy, "footer.tagline", locale)}
           </p>
         </div>
 
         <div className="lg:col-span-3">
-          <p className="text-xs tracking-[0.25em] text-gold uppercase">
-            {t("quickLinks")}
-          </p>
-          <ul className="mt-4 space-y-3">
+          <div className="mb-4 flex items-center gap-3">
+            <span className="h-px w-5 bg-gold" aria-hidden />
+            <p className="text-[11px] tracking-[0.18em] text-muted uppercase">
+              {pickLocale(copy, "footer.quickLinks", locale)}
+            </p>
+          </div>
+          <ul className="space-y-3">
             {NAV_LINKS.map((link) => (
               <li key={link.href}>
                 <Link
                   href={link.href}
-                  className="text-sm text-foreground/80 transition hover:text-gold"
+                  className="text-sm text-foreground/80 transition hover:text-foreground"
                 >
                   {nav(link.key)}
                 </Link>
@@ -38,36 +48,39 @@ export async function Footer() {
         </div>
 
         <div className="lg:col-span-4">
-          <p className="text-xs tracking-[0.25em] text-gold uppercase">
-            {t("contact")}
-          </p>
-          <ul className="mt-4 space-y-3 text-sm text-foreground/80">
+          <div className="mb-4 flex items-center gap-3">
+            <span className="h-px w-5 bg-gold" aria-hidden />
+            <p className="text-[11px] tracking-[0.18em] text-muted uppercase">
+              {pickLocale(copy, "footer.contact", locale)}
+            </p>
+          </div>
+          <ul className="space-y-3 text-sm text-foreground/80">
             <li>
-              <a href={`tel:${CLINIC.phone}`} className="hover:text-gold">
-                {CLINIC.phoneDisplay}
+              <a href={`tel:${settings.phone}`} className="hover:text-foreground">
+                {settings.phoneDisplay}
               </a>
             </li>
             <li>
-              <a href={`mailto:${CLINIC.email}`} className="hover:text-gold">
-                {CLINIC.email}
+              <a href={`mailto:${settings.email}`} className="hover:text-foreground">
+                {settings.email}
               </a>
             </li>
-            <li className="max-w-xs leading-relaxed">{CLINIC.address.en}</li>
+            <li className="max-w-xs leading-relaxed">{address}</li>
           </ul>
-          <div className="mt-6 flex gap-4 text-xs tracking-widest uppercase text-muted">
+          <div className="mt-6 flex gap-5 text-[11px] tracking-[0.14em] uppercase text-muted">
             <a
-              href={CLINIC.social.instagram}
+              href={settings.social.instagram}
               target="_blank"
               rel="noreferrer"
-              className="hover:text-gold"
+              className="hover:text-foreground"
             >
               Instagram
             </a>
             <a
-              href={CLINIC.social.facebook}
+              href={settings.social.facebook}
               target="_blank"
               rel="noreferrer"
-              className="hover:text-gold"
+              className="hover:text-foreground"
             >
               Facebook
             </a>
@@ -76,7 +89,8 @@ export async function Footer() {
       </div>
 
       <div className="border-t border-border/70 px-6 py-6 text-center text-xs text-muted lg:px-8">
-        © {year} {CLINIC.name}. {t("rights")}
+        © {year} Zaytoon Dental & Orthodontic Center.{" "}
+        {pickLocale(copy, "footer.rights", locale)}
       </div>
     </footer>
   );

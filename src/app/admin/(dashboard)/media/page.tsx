@@ -65,23 +65,22 @@ export default function AdminMediaPage() {
 
       <form
         onSubmit={onUpload}
-        className="mt-8 flex flex-col gap-4 rounded-2xl border border-white/10 bg-[#221a14] p-5 sm:flex-row sm:items-end"
+        className="mt-8 flex flex-col gap-4 rounded-2xl border border-white/15 bg-[#2a2119] p-5 sm:flex-row sm:items-end"
       >
         <div className="flex-1">
-          <Label className="text-white/50">Folder</Label>
+          <Label>Folder</Label>
           <Input
-            className="border-white/10 bg-[#1a1410] text-white"
             value={folder}
             onChange={(e) => setFolder(e.target.value)}
           />
         </div>
         <div className="flex-1">
-          <Label className="text-white/50">File</Label>
+          <Label>File</Label>
           <Input
             type="file"
             name="file"
             accept="image/*,video/*,application/pdf"
-            className="border-white/10 bg-[#1a1410] text-white file:mr-3 file:rounded-full file:border-0 file:bg-[#c4a574] file:px-3 file:py-1 file:text-xs file:text-[#2a1f18]"
+            className="file:mr-3 file:rounded-full file:border-0 file:bg-[#c4a574] file:px-3 file:py-1 file:text-xs file:text-[#2a1f18]"
             required
           />
         </div>
@@ -98,7 +97,7 @@ export default function AdminMediaPage() {
         {items.map((item) => (
           <div
             key={item._id}
-            className="overflow-hidden rounded-2xl border border-white/10 bg-[#221a14]"
+            className="overflow-hidden rounded-2xl border border-white/15 bg-[#2a2119]"
           >
             <div className="relative aspect-square bg-black/30">
               {item.mimeType.startsWith("image/") ? (

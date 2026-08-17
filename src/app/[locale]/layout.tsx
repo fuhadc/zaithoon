@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
-import { Space_Grotesk, Manrope, Noto_Sans_Arabic } from "next/font/google";
+import { Syne, Manrope, Noto_Sans_Arabic } from "next/font/google";
 import { NextIntlClientProvider, hasLocale } from "next-intl";
-import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
+import { getMessages, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
 import { ThemeProvider } from "@/providers/theme-provider";
@@ -11,12 +11,15 @@ import { WhatsAppFloat } from "@/components/layout/whatsapp-float";
 import { LuxuryLoader } from "@/components/motion/luxury-loader";
 import { CustomCursor } from "@/components/motion/custom-cursor";
 import { CLINIC } from "@/constants/clinic";
+import { getPageCopy, getSiteSettings } from "@/lib/content/db";
+import { pickLocale } from "@/lib/content/page-defaults";
 import { localBusinessJsonLd } from "@/lib/seo/json-ld";
 
-const spaceGrotesk = Space_Grotesk({
+const syne = Syne({
   subsets: ["latin"],
-  variable: "--font-space-grotesk",
+  variable: "--font-syne",
   display: "swap",
+  weight: ["400", "500", "600", "700", "800"],
 });
 
 const manrope = Manrope({
@@ -51,27 +54,29 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: "meta" });
+  const copy = await getPageCopy("meta");
+  const title = pickLocale(copy, "meta.title", locale);
+  const description = pickLocale(copy, "meta.description", locale);
 
   return {
     metadataBase: new URL(CLINIC.url),
     title: {
-      default: t("title"),
+      default: title,
       template: `%s · ${CLINIC.shortName}`,
     },
-    description: t("description"),
+    description,
     openGraph: {
       type: "website",
       locale: locale === "ar" ? "ar_AE" : "en_AE",
       siteName: CLINIC.name,
-      title: t("title"),
-      description: t("description"),
+      title,
+      description,
       images: [{ url: "/images/hero/hero-main.jpg", width: 1920, height: 1080 }],
     },
     twitter: {
       card: "summary_large_image",
-      title: t("title"),
-      description: t("description"),
+      title,
+      description,
       images: ["/images/hero/hero-main.jpg"],
     },
     alternates: {
@@ -96,7 +101,10 @@ export default async function LocaleLayout({
   if (!hasLocale(routing.locales, locale)) notFound();
 
   setRequestLocale(locale);
-  const messages = await getMessages();
+  const [messages, settings] = await Promise.all([
+    getMessages(),
+    getSiteSettings(),
+  ]);
   const dir = locale === "ar" ? "rtl" : "ltr";
   const isAr = locale === "ar";
 
@@ -104,16 +112,22 @@ export default async function LocaleLayout({
     <html
       lang={locale}
       dir={dir}
-      className={`${spaceGrotesk.variable} ${manrope.variable} ${notoArabic.variable} h-full${isAr ? " font-ar" : ""}`}
+      data-scroll-behavior="smooth"
+      className={`${syne.variable} ${manrope.variable} ${notoArabic.variable} h-full${isAr ? " font-ar" : ""}`}
       suppressHydrationWarning
     >
-      <body className="min-h-full bg-background font-sans text-foreground antialiased">
+      <head>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify(localBusinessJsonLd()),
+            __html: JSON.stringify(localBusinessJsonLd(settings)),
           }}
         />
+      </head>
+      <body
+        className="min-h-full bg-background font-sans text-foreground antialiased"
+        suppressHydrationWarning
+      >
         <NextIntlClientProvider messages={messages}>
           <ThemeProvider>
             <LuxuryLoader />
@@ -121,7 +135,7 @@ export default async function LocaleLayout({
             <Header />
             <main className="flex-1">{children}</main>
             <Footer />
-            <WhatsAppFloat />
+            <WhatsAppFloat whatsapp={settings.whatsapp} />
           </ThemeProvider>
         </NextIntlClientProvider>
       </body>

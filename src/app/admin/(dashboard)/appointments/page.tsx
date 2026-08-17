@@ -63,7 +63,7 @@ export default function AdminAppointmentsPage() {
         </p>
       )}
 
-      <div className="mt-8 overflow-x-auto rounded-2xl border border-white/10 bg-[#221a14]">
+      <div className="mt-8 overflow-x-auto rounded-2xl border border-white/15 bg-[#2a2119]">
         <table className="w-full text-left text-sm">
           <thead className="text-xs text-white/40">
             <tr>

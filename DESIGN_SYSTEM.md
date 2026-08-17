@@ -18,28 +18,28 @@ Luxury healthcare visual language — warm clinic interior, Japanese minimalism,
 | Soft beige | `#E8DFD3` | Borders, soft fills |
 | Dark walnut | `#3D2B1F` | Secondary text / accents |
 | Chocolate | `#2A1F18` | Hero, dark bands, primary |
-| Gold | `#C4A574` | CTAs, eyebrows, focus rings |
+| Gold | `#C4A574` | CTAs, thin rules, focus rings |
 | Light gray | `#D6D0C8` | Subtle dividers |
 
 CSS variables live in `src/app/globals.css` and map into Tailwind via `@theme inline`.
 
-Dark mode inverts the warm palette (chocolate background, cream foreground) — never pure black.
+Dark mode keeps the brand palette stable and only swaps semantic surfaces (`background`, `foreground`, `card`, `border`, `muted`) — never pure black.
 
 ## Typography
 
 | Role | Font | Notes |
 |------|------|-------|
-| Display | Space Grotesk | Headlines, brand wordmarks |
+| Display | Syne | Headlines, brand wordmarks |
 | Body | Manrope | UI, paragraphs, forms |
 
-Tracking is generous on eyebrows (`0.25em–0.4em` uppercase). Headlines use tight tracking and `text-balance`.
+Tracking on eyebrows is restrained (`0.18em` uppercase) with a short gold rule. Headlines use tight tracking and `text-balance`.
 
 ## Spacing & layout
 
 - Max content width: `max-w-7xl`
 - Section vertical rhythm: `py-24` / `lg:py-32`
-- Large radii: `rounded-[1.5rem]`–`rounded-[2.5rem]` for media
-- Buttons: pill (`rounded-full`)
+- Media radii: `rounded-2xl` for photos
+- Buttons: `rounded-lg` (not pills)
 
 ## Motion
 
@@ -47,22 +47,21 @@ Tracking is generous on eyebrows (`0.25em–0.4em` uppercase). Headlines use tig
 |-------------|----------------|
 | Page enter | Luxury loader (session once) |
 | Scroll | Framer `Reveal` / `Stagger` |
-| Hero | Particles + mouse parallax |
-| CTAs | Magnetic spring wrappers |
+| Hero | Soft enter fades only |
 | Cursor | Custom ring (fine pointer only) |
 
-Duration language: ~0.8s, ease `[0.22, 1, 0.36, 1]`.
+Duration language: ~0.7–0.85s, ease `[0.22, 1, 0.36, 1]`.
 
 ## Components
 
-- `Button` — default / gold / outline / ghost / glass
-- `SectionHeader` — eyebrow + title + body
+- `Button` — default / gold / outline / ghost / glass (no glow shadows)
+- `SectionHeader` — rule + muted eyebrow + title + body
 - `PageHero` — inner-page dark hero band
-- Glass nav — blur only on scroll / menu open
+- Nav — soft opaque bar on scroll / menu open
 
 ## Accessibility
 
-- Focus rings use gold at 50% opacity
+- Focus rings use gold at ~40% opacity
 - Respect `pointer: fine` for custom cursor
 - RTL via `dir="rtl"` when locale is `ar`
 - Images always provide meaningful `alt` from content seed
@@ -73,3 +72,4 @@ Duration language: ~0.8s, ease `[0.22, 1, 0.36, 1]`.
 - Dense newspaper grids or hairline broadsheet layouts
 - Stat strips / badge piles in the hero
 - Overlay stickers on hero media
+- Triple CTA clusters, particles, or gold radial glows

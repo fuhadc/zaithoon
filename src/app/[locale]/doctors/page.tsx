@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { getLocale, getTranslations, setRequestLocale } from "next-intl/server";
+import { getLocale, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
-import { getDoctors } from "@/lib/content/db";
+import { getDoctors, getPageCopy } from "@/lib/content/db";
+import { pickLocale } from "@/lib/content/page-defaults";
 import { t as tl } from "@/lib/content";
 import { PageHero } from "@/components/layout/page-hero";
 
@@ -12,8 +13,11 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: "doctors" });
-  return { title: t("title"), description: t("body") };
+  const copy = await getPageCopy("doctors");
+  return {
+    title: pickLocale(copy, "title", locale),
+    description: pickLocale(copy, "body", locale),
+  };
 }
 
 export default async function DoctorsPage({
@@ -24,14 +28,21 @@ export default async function DoctorsPage({
   const { locale: loc } = await params;
   setRequestLocale(loc);
   const locale = await getLocale();
-  const t = await getTranslations("doctors");
+  const [copy, doctors] = await Promise.all([
+    getPageCopy("doctors"),
+    getDoctors(),
+  ]);
 
   return (
     <>
-      <PageHero eyebrow={t("eyebrow")} title={t("title")} body={t("body")} />
+      <PageHero
+        eyebrow={pickLocale(copy, "eyebrow", locale)}
+        title={pickLocale(copy, "title", locale)}
+        body={pickLocale(copy, "body", locale)}
+      />
       <section className="mx-auto max-w-7xl px-6 py-20 lg:px-8 lg:py-28">
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-3">
-          {(await getDoctors()).map((doctor) => (
+          {doctors.map((doctor) => (
             <Link
               key={doctor.id}
               href={`/doctors/${doctor.slug}`}

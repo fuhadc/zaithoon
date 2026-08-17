@@ -1,10 +1,11 @@
-import { Space_Grotesk, Manrope } from "next/font/google";
+import { Syne, Manrope } from "next/font/google";
 import "../globals.css";
 
-const spaceGrotesk = Space_Grotesk({
+const syne = Syne({
   subsets: ["latin"],
-  variable: "--font-space-grotesk",
+  variable: "--font-syne",
   display: "swap",
+  weight: ["400", "500", "600", "700", "800"],
 });
 
 const manrope = Manrope({
@@ -24,8 +25,12 @@ export default function AdminRootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={`${spaceGrotesk.variable} ${manrope.variable}`}>
-      <body className="min-h-screen bg-[#1a1410] font-sans text-[#f3eee6] antialiased">
+    <html
+      lang="en"
+      className={`dark ${syne.variable} ${manrope.variable}`}
+      style={{ colorScheme: "dark" }}
+    >
+      <body className="admin-shell min-h-screen font-sans antialiased">
         {children}
       </body>
     </html>

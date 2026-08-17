@@ -1,7 +1,7 @@
 "use client";
 
 import { motion, useInView, useReducedMotion, type Variants } from "framer-motion";
-import { useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { cn } from "@/lib/utils";
 
 const fadeUp: Variants = {
@@ -23,19 +23,32 @@ export function Reveal({
   delay?: number;
 }) {
   const reduceMotion = useReducedMotion();
+  const [mounted, setMounted] = useState(false);
+  const [fallbackVisible, setFallbackVisible] = useState(false);
   const ref = useRef(null);
-  const inView = useInView(ref, { once: true, margin: "-10% 0px" });
+  // Generous root — avoid stuck opacity:0 when IO misses (content-visibility, odd viewports)
+  const inView = useInView(ref, { once: true, amount: 0.05, margin: "120px 0px" });
 
-  if (reduceMotion) {
+  useEffect(() => setMounted(true), []);
+  useEffect(() => {
+    if (!mounted || reduceMotion) return;
+    const id = window.setTimeout(() => setFallbackVisible(true), 900);
+    return () => window.clearTimeout(id);
+  }, [mounted, reduceMotion]);
+
+  // Keep DOM structure stable for hydration; skip motion until mounted.
+  if (!mounted || reduceMotion) {
     return <div className={cn(className)}>{children}</div>;
   }
+
+  const show = inView || fallbackVisible;
 
   return (
     <motion.div
       ref={ref}
       className={cn(className)}
       initial="hidden"
-      animate={inView ? "visible" : "hidden"}
+      animate={show ? "visible" : "hidden"}
       variants={fadeUp}
       transition={{ delay }}
     >
@@ -52,21 +65,33 @@ export function Stagger({
   className?: string;
 }) {
   const reduceMotion = useReducedMotion();
+  const [mounted, setMounted] = useState(false);
+  const [fallbackVisible, setFallbackVisible] = useState(false);
   const ref = useRef(null);
-  const inView = useInView(ref, { once: true, margin: "-8% 0px" });
+  const inView = useInView(ref, { once: true, amount: 0.05, margin: "120px 0px" });
 
-  if (reduceMotion) {
+  useEffect(() => setMounted(true), []);
+  useEffect(() => {
+    if (!mounted || reduceMotion) return;
+    const id = window.setTimeout(() => setFallbackVisible(true), 900);
+    return () => window.clearTimeout(id);
+  }, [mounted, reduceMotion]);
+
+  if (!mounted || reduceMotion) {
     return <div className={className}>{children}</div>;
   }
+
+  const show = inView || fallbackVisible;
 
   return (
     <motion.div
       ref={ref}
       className={className}
       initial="hidden"
-      animate={inView ? "visible" : "hidden"}
+      animate={show ? "visible" : "hidden"}
       variants={{
         visible: { transition: { staggerChildren: 0.12 } },
+        hidden: {},
       }}
     >
       {children}
@@ -82,8 +107,11 @@ export function StaggerItem({
   className?: string;
 }) {
   const reduceMotion = useReducedMotion();
+  const [mounted, setMounted] = useState(false);
 
-  if (reduceMotion) {
+  useEffect(() => setMounted(true), []);
+
+  if (!mounted || reduceMotion) {
     return <div className={className}>{children}</div>;
   }
 

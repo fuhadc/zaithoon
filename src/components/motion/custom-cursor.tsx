@@ -82,7 +82,7 @@ export function CustomCursor() {
       style={{ x: springX, y: springY, translateX: "-50%", translateY: "-50%" }}
     >
       <motion.div
-        className="rounded-full border border-warm-white bg-warm-white/20"
+        className="rounded-full border border-[#faf8f5] bg-[#faf8f5]/25"
         animate={{
           width: hovering ? 48 : 14,
           height: hovering ? 48 : 14,

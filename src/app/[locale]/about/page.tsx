@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { getTranslations, setRequestLocale } from "next-intl/server";
+import { setRequestLocale } from "next-intl/server";
 import { PageHero } from "@/components/layout/page-hero";
 import { CtaBand } from "@/components/sections/cta-band";
+import { getPageCopy } from "@/lib/content/db";
+import { pickLocale } from "@/lib/content/page-defaults";
 
 export async function generateMetadata({
   params,
@@ -10,10 +12,10 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: "about" });
+  const copy = await getPageCopy("about");
   return {
-    title: t("title"),
-    description: t("body"),
+    title: pickLocale(copy, "about.title", locale),
+    description: pickLocale(copy, "about.body", locale),
   };
 }
 
@@ -24,11 +26,15 @@ export default async function AboutPage({
 }) {
   const { locale } = await params;
   setRequestLocale(locale);
-  const t = await getTranslations("about");
+  const copy = await getPageCopy("about");
 
   return (
     <>
-      <PageHero eyebrow={t("eyebrow")} title={t("title")} body={t("body")} />
+      <PageHero
+        eyebrow={pickLocale(copy, "about.eyebrow", locale)}
+        title={pickLocale(copy, "about.title", locale)}
+        body={pickLocale(copy, "about.body", locale)}
+      />
       <section className="mx-auto grid max-w-7xl gap-12 px-6 py-20 lg:grid-cols-2 lg:px-8 lg:py-28">
         <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem]">
           <Image
@@ -41,17 +47,13 @@ export default async function AboutPage({
         </div>
         <div className="flex flex-col justify-center">
           <p className="font-display text-3xl leading-snug text-foreground sm:text-4xl">
-            Architecture of calm. Protocols of excellence.
+            {pickLocale(copy, "about.storyTitle", locale)}
           </p>
           <p className="mt-6 text-muted leading-relaxed">
-            Every detail of Zaytoon — from walnut accents and soft lighting to
-            digital diagnostics — is designed to lower anxiety and elevate
-            trust. We believe luxury in healthcare is not excess; it is
-            attentiveness, clarity, and time.
+            {pickLocale(copy, "about.storyBody1", locale)}
           </p>
           <p className="mt-4 text-muted leading-relaxed">
-            Our multidisciplinary team collaborates on every complex case so
-            your treatment plan is coherent, personal, and quietly ambitious.
+            {pickLocale(copy, "about.storyBody2", locale)}
           </p>
         </div>
       </section>

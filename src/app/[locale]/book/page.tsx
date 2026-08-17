@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
-import { getTranslations, setRequestLocale } from "next-intl/server";
+import { setRequestLocale } from "next-intl/server";
 import { PageHero } from "@/components/layout/page-hero";
 import { AppointmentForm } from "@/components/forms/appointment-form";
+import { getPageCopy } from "@/lib/content/db";
+import { pickLocale } from "@/lib/content/page-defaults";
 
 export async function generateMetadata({
   params,
@@ -9,8 +11,11 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: "book" });
-  return { title: t("title"), description: t("subtitle") };
+  const copy = await getPageCopy("book");
+  return {
+    title: pickLocale(copy, "book.title", locale),
+    description: pickLocale(copy, "book.subtitle", locale),
+  };
 }
 
 export default async function BookPage({
@@ -20,11 +25,14 @@ export default async function BookPage({
 }) {
   const { locale } = await params;
   setRequestLocale(locale);
-  const t = await getTranslations("book");
+  const copy = await getPageCopy("book");
 
   return (
     <>
-      <PageHero title={t("title")} body={t("subtitle")} />
+      <PageHero
+        title={pickLocale(copy, "book.title", locale)}
+        body={pickLocale(copy, "book.subtitle", locale)}
+      />
       <section className="mx-auto max-w-2xl px-6 py-16 lg:px-8 lg:py-24">
         <AppointmentForm />
       </section>

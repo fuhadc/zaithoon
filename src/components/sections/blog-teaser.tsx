@@ -1,7 +1,8 @@
 import Image from "next/image";
-import { getLocale, getTranslations } from "next-intl/server";
+import { getLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
-import { getPublishedPosts } from "@/lib/content/db";
+import { getMergedPageCopy, getPublishedPosts } from "@/lib/content/db";
+import { pickLocale } from "@/lib/content/page-defaults";
 import { t as tl } from "@/lib/content";
 import { readingTime } from "@/lib/utils";
 import { SectionHeader } from "@/components/layout/section-header";
@@ -9,16 +10,19 @@ import { Stagger, StaggerItem } from "@/components/motion/reveal";
 
 export async function BlogTeaserSection() {
   const locale = await getLocale();
-  const t = await getTranslations("blog");
-  const posts = (await getPublishedPosts()).slice(0, 3);
+  const [copy, allPosts] = await Promise.all([
+    getMergedPageCopy(),
+    getPublishedPosts(),
+  ]);
+  const posts = allPosts.slice(0, 3);
 
   return (
     <section className="content-visibility-auto bg-background py-24 lg:py-32">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <SectionHeader
-          eyebrow={t("eyebrow")}
-          title={t("title")}
-          body={t("body")}
+          eyebrow={pickLocale(copy, "blog.eyebrow", locale)}
+          title={pickLocale(copy, "blog.title", locale)}
+          body={pickLocale(copy, "blog.body", locale)}
           className="mb-14"
         />
 
@@ -38,7 +42,8 @@ export async function BlogTeaserSection() {
                     />
                   </div>
                   <p className="mt-5 text-xs tracking-[0.2em] text-gold uppercase">
-                    {post.category} · {mins} {t("minRead")}
+                    {post.category} · {mins}{" "}
+                    {pickLocale(copy, "blog.minRead", locale)}
                   </p>
                   <h3 className="mt-3 font-display text-2xl leading-snug transition group-hover:text-gold">
                     {tl(post.title, locale)}

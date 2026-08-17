@@ -70,7 +70,7 @@ export default function AdminUsersPage() {
           {items.map((user) => (
             <div
               key={user._id}
-              className="rounded-2xl border border-white/10 bg-[#221a14] px-5 py-4"
+              className="rounded-2xl border border-white/15 bg-[#2a2119] px-5 py-4"
             >
               <p className="font-medium">{user.name}</p>
               <p className="text-sm text-white/45">
@@ -83,33 +83,30 @@ export default function AdminUsersPage() {
 
       <form
         onSubmit={onSubmit}
-        className="space-y-3 rounded-2xl border border-white/10 bg-[#221a14] p-5 lg:col-span-2"
+        className="space-y-3 rounded-2xl border border-white/15 bg-[#2a2119] p-5 lg:col-span-2"
       >
         <h2 className="font-display text-xl">Create user</h2>
         <div>
-          <Label className="text-white/50">Name</Label>
+          <Label>Name</Label>
           <Input
-            className="border-white/10 bg-[#1a1410] text-white"
             value={form.name}
             onChange={(e) => setForm({ ...form, name: e.target.value })}
             required
           />
         </div>
         <div>
-          <Label className="text-white/50">Email</Label>
+          <Label>Email</Label>
           <Input
             type="email"
-            className="border-white/10 bg-[#1a1410] text-white"
             value={form.email}
             onChange={(e) => setForm({ ...form, email: e.target.value })}
             required
           />
         </div>
         <div>
-          <Label className="text-white/50">Password</Label>
+          <Label>Password</Label>
           <Input
             type="password"
-            className="border-white/10 bg-[#1a1410] text-white"
             value={form.password}
             onChange={(e) => setForm({ ...form, password: e.target.value })}
             required
@@ -117,9 +114,8 @@ export default function AdminUsersPage() {
           />
         </div>
         <div>
-          <Label className="text-white/50">Role</Label>
+          <Label>Role</Label>
           <Select
-            className="border-white/10 bg-[#1a1410] text-white"
             value={form.role}
             onChange={(e) => setForm({ ...form, role: e.target.value })}
           >

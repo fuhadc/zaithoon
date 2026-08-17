@@ -19,6 +19,9 @@ export const ROLE_PERMISSIONS: Record<Role, string[]> = {
     "media:*",
     "testimonials:*",
     "faqs:*",
+    "pages:*",
+    "settings:*",
+    "before-after:*",
   ],
   receptionist: [
     "appointments:*",

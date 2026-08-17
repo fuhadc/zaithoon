@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Zaytoon Dental & Orthodontic Center",
-    "description": "Luxury dental and orthodontic care in a calm, modern clinic. Book your consultation for orthodontics, implants, and smile design."
+    "description": "Dental and orthodontic care in a calm, modern clinic. Book a consultation for orthodontics, implants, and smile design."
   },
   "nav": {
     "about": "About",
@@ -16,59 +16,62 @@
   },
   "hero": {
     "eyebrow": "Dental & Orthodontic Center",
-    "headline": "Where precision meets quiet luxury",
-    "subhead": "Orthodontics, implants, and smile design — delivered with warmth, clarity, and clinical excellence.",
+    "headline": "Advanced dental care, thoughtfully delivered",
+    "subhead": "Orthodontics, implants, and smile design — with clear plans and careful clinical work.",
     "book": "Book Appointment",
     "whatsapp": "WhatsApp",
     "call": "Call Now",
-    "scroll": "Discover"
+    "scroll": "Scroll"
   },
   "about": {
     "eyebrow": "The Clinic",
-    "title": "A sanctuary for modern dentistry",
-    "body": "Zaytoon is designed as a calm architectural space where advanced care feels effortless. Warm materials, soft light, and meticulous protocols create an experience of trust from the first moment.",
+    "title": "A calm setting for modern dentistry",
+    "body": "Zaytoon is built for focused care: considered spaces, soft light, and protocols that put patients at ease from the first visit.",
     "statPatients": "Patients treated",
-    "statYears": "Years of excellence",
+    "statYears": "Years in practice",
     "statSpecialists": "Specialists",
-    "cta": "Our story"
+    "cta": "Our story",
+    "storyTitle": "Architecture of calm. Protocols of excellence.",
+    "storyBody1": "Every detail of Zaytoon — from walnut accents and soft lighting to digital diagnostics — is designed to lower anxiety and elevate trust. We believe luxury in healthcare is not excess; it is attentiveness, clarity, and time.",
+    "storyBody2": "Our multidisciplinary team collaborates on every complex case so your treatment plan is coherent, personal, and quietly ambitious."
   },
   "doctors": {
     "eyebrow": "Leadership",
-    "title": "Guided by masters of the craft",
-    "body": "Meet the clinicians who shape every smile with restraint, science, and artistry.",
+    "title": "Led by experienced clinicians",
+    "body": "Meet the doctors who guide diagnosis, planning, and every stage of treatment.",
     "viewAll": "Meet the team",
     "experience": "Years experience",
     "languages": "Languages"
   },
   "team": {
     "eyebrow": "The Team",
-    "title": "Expertise, composed",
-    "body": "A multidisciplinary circle — orthodontics, implants, cosmetics, and preventive care — working as one."
+    "title": "Specialists working as one",
+    "body": "Orthodontics, implants, cosmetics, and preventive care — coordinated under one roof."
   },
   "services": {
-    "eyebrow": "Signature Care",
-    "title": "Treatments refined to the detail",
-    "body": "Three pillars of our practice, each delivered with digital precision and human warmth.",
+    "eyebrow": "Care",
+    "title": "Treatments with clinical focus",
+    "body": "Core services of the practice, planned carefully and explained clearly.",
     "viewAll": "All services",
-    "learnMore": "Explore",
+    "learnMore": "Learn more",
     "duration": "Duration"
   },
   "beforeAfter": {
-    "eyebrow": "Transformations",
+    "eyebrow": "Results",
     "title": "Before & after",
-    "body": "Quiet results that speak for themselves.",
+    "body": "Selected cases from our clinical work.",
     "before": "Before",
     "after": "After"
   },
   "testimonials": {
-    "eyebrow": "Voices",
-    "title": "Trusted by those who expect more",
-    "body": "Words from patients who chose calm excellence."
+    "eyebrow": "Patients",
+    "title": "What patients say",
+    "body": "Feedback from people who chose Zaytoon for their care."
   },
   "faq": {
     "eyebrow": "Questions",
-    "title": "Answers, clearly",
-    "body": "Everything you need before your first visit."
+    "title": "Common questions",
+    "body": "Practical answers before your first visit."
   },
   "location": {
     "eyebrow": "Visit",
@@ -78,20 +81,25 @@
     "directions": "Get directions"
   },
   "cta": {
-    "title": "Begin your smile journey",
-    "body": "A private consultation. A clear plan. A quieter kind of confidence.",
+    "title": "Book a consultation",
+    "body": "Share your goals. We will outline a clear next step.",
     "book": "Book now",
     "contact": "Contact us"
   },
+  "gallery": {
+    "eyebrow": "Gallery",
+    "title": "Quiet spaces. Bright moments.",
+    "body": "A glimpse into our clinic atmosphere, patient smiles, and technology."
+  },
   "blog": {
     "eyebrow": "Journal",
-    "title": "Insights from the chair",
-    "body": "Thoughtful writing on orthodontics, implants, and the art of the smile.",
+    "title": "Notes from the practice",
+    "body": "Articles on orthodontics, implants, and smile design.",
     "readMore": "Read",
     "minRead": "min read"
   },
   "footer": {
-    "tagline": "Luxury dentistry. Confident smiles.",
+    "tagline": "Dental care with clarity and care.",
     "rights": "All rights reserved.",
     "quickLinks": "Explore",
     "contact": "Contact",
@@ -125,6 +133,9 @@
   "common": {
     "loading": "Zaytoon",
     "back": "Back",
-    "whatsappFloat": "Chat on WhatsApp"
+    "whatsappFloat": "Chat on WhatsApp",
+    "notFoundTitle": "Page not found",
+    "notFoundBody": "The page you are looking for may have moved. Return home to continue.",
+    "notFoundCta": "Back home"
   }
 }

@@ -4,9 +4,44 @@ import { User } from "../src/models/User";
 import { Doctor } from "../src/models/Doctor";
 import { Service } from "../src/models/Service";
 import { Blog } from "../src/models/Blog";
-import { doctors, services, blogPosts } from "../src/lib/content";
+import { SiteSettings } from "../src/models/SiteSettings";
+import { PageContent, PAGE_KEYS } from "../src/models/PageContent";
+import { Faq } from "../src/models/Faq";
+import { Testimonial } from "../src/models/Testimonial";
+import { GalleryItem } from "../src/models/GalleryItem";
+import { BeforeAfter } from "../src/models/BeforeAfter";
+import {
+  doctors,
+  services,
+  blogPosts,
+  faqs,
+  testimonials,
+  gallery,
+  beforeAfter,
+} from "../src/lib/content";
+import { PAGE_CONTENT_DEFAULTS } from "../src/lib/content/page-defaults";
+import { CLINIC } from "../src/constants/clinic";
 import bcrypt from "bcryptjs";
 
+function siteSettingsDefaults() {
+  return {
+    phone: CLINIC.phone,
+    phoneDisplay: CLINIC.phoneDisplay,
+    whatsapp: CLINIC.whatsapp,
+    email: CLINIC.email,
+    address: { ...CLINIC.address },
+    city: { ...CLINIC.city },
+    hours: { ...CLINIC.hours },
+    mapEmbedUrl: CLINIC.mapEmbedUrl,
+    social: { ...CLINIC.social },
+    tagline: { ...CLINIC.tagline },
+    stats: {
+      patients: "12,000+",
+      years: "18+",
+      specialists: "8",
+    },
+  };
+}
 async function seed() {
   await connectDB();
 
@@ -86,6 +121,86 @@ async function seed() {
     );
   }
   console.log(`✓ Blogs seeded (${blogPosts.length})`);
+
+  await SiteSettings.findOneAndUpdate(
+    { key: "default" },
+    { $set: { key: "default", ...siteSettingsDefaults() } },
+    { upsert: true, returnDocument: "after" }
+  );
+  console.log("✓ Site settings seeded");
+
+  for (const page of PAGE_KEYS) {
+    await PageContent.findOneAndUpdate(
+      { page },
+      { $set: { page, fields: PAGE_CONTENT_DEFAULTS[page] } },
+      { upsert: true, returnDocument: "after" }
+    );
+  }
+  console.log(`✓ Page content seeded (${PAGE_KEYS.length} pages)`);
+
+  for (const [index, item] of faqs.entries()) {
+    await Faq.findOneAndUpdate(
+      { "question.en": item.question.en },
+      {
+        question: item.question,
+        answer: item.answer,
+        category: item.category,
+        order: index,
+        isActive: true,
+      },
+      { upsert: true, returnDocument: "after" }
+    );
+  }
+  console.log(`✓ FAQs seeded (${faqs.length})`);
+
+  for (const [index, item] of testimonials.entries()) {
+    await Testimonial.findOneAndUpdate(
+      { name: item.name, "quote.en": item.quote.en },
+      {
+        name: item.name,
+        role: item.role,
+        quote: item.quote,
+        rating: item.rating,
+        image: item.image,
+        featured: item.featured,
+        order: index,
+        isActive: true,
+      },
+      { upsert: true, returnDocument: "after" }
+    );
+  }
+  console.log(`✓ Testimonials seeded (${testimonials.length})`);
+
+  for (const [index, item] of gallery.entries()) {
+    await GalleryItem.findOneAndUpdate(
+      { src: item.src },
+      {
+        src: item.src,
+        alt: item.alt,
+        category: item.category,
+        order: index,
+        isActive: true,
+      },
+      { upsert: true, returnDocument: "after" }
+    );
+  }
+  console.log(`✓ Gallery seeded (${gallery.length})`);
+
+  for (const [index, item] of beforeAfter.entries()) {
+    await BeforeAfter.findOneAndUpdate(
+      { "title.en": item.title.en },
+      {
+        title: item.title,
+        treatment: item.treatment,
+        before: item.before,
+        after: item.after,
+        order: index,
+        isActive: true,
+      },
+      { upsert: true, returnDocument: "after" }
+    );
+  }
+  console.log(`✓ Before/After seeded (${beforeAfter.length})`);
 
   await mongoose.disconnect();
   console.log("Done.");

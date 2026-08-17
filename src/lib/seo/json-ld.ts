@@ -1,26 +1,28 @@
 import { CLINIC } from "@/constants/clinic";
+import type { SiteSettingsData } from "@/types";
 
-export function localBusinessJsonLd() {
+export function localBusinessJsonLd(settings?: SiteSettingsData) {
+  const s = settings;
   return {
     "@context": "https://schema.org",
     "@type": "Dentist",
     name: CLINIC.name,
     url: CLINIC.url,
-    telephone: CLINIC.phone,
-    email: CLINIC.email,
+    telephone: s?.phone ?? CLINIC.phone,
+    email: s?.email ?? CLINIC.email,
     image: `${CLINIC.url}/images/hero/hero-main.jpg`,
     address: {
       "@type": "PostalAddress",
       addressLocality: "Dubai",
       addressCountry: "AE",
-      streetAddress: CLINIC.address.en,
+      streetAddress: s?.address.en ?? CLINIC.address.en,
     },
     openingHours: ["Mo-Th 09:00-21:00", "Sa 09:00-21:00", "Fr 14:00-21:00"],
     priceRange: "$$$",
     sameAs: [
-      CLINIC.social.instagram,
-      CLINIC.social.facebook,
-      CLINIC.social.youtube,
+      s?.social.instagram ?? CLINIC.social.instagram,
+      s?.social.facebook ?? CLINIC.social.facebook,
+      s?.social.youtube ?? CLINIC.social.youtube,
     ],
   };
 }

@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { getLocale, getTranslations, setRequestLocale } from "next-intl/server";
+import { getLocale, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
-import { getPublishedPosts } from "@/lib/content/db";
+import { getPageCopy, getPublishedPosts } from "@/lib/content/db";
+import { pickLocale } from "@/lib/content/page-defaults";
 import { t as tl } from "@/lib/content";
 import { readingTime } from "@/lib/utils";
 import { PageHero } from "@/components/layout/page-hero";
@@ -13,8 +14,11 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: "blog" });
-  return { title: t("title"), description: t("body") };
+  const copy = await getPageCopy("blog");
+  return {
+    title: pickLocale(copy, "title", locale),
+    description: pickLocale(copy, "body", locale),
+  };
 }
 
 export default async function BlogPage({
@@ -25,12 +29,18 @@ export default async function BlogPage({
   const { locale: loc } = await params;
   setRequestLocale(loc);
   const locale = await getLocale();
-  const t = await getTranslations("blog");
-  const blogPosts = await getPublishedPosts();
+  const [copy, blogPosts] = await Promise.all([
+    getPageCopy("blog"),
+    getPublishedPosts(),
+  ]);
 
   return (
     <>
-      <PageHero eyebrow={t("eyebrow")} title={t("title")} body={t("body")} />
+      <PageHero
+        eyebrow={pickLocale(copy, "eyebrow", locale)}
+        title={pickLocale(copy, "title", locale)}
+        body={pickLocale(copy, "body", locale)}
+      />
       <section className="mx-auto max-w-7xl px-6 py-20 lg:px-8 lg:py-28">
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-3">
           {blogPosts.map((post) => {
@@ -51,7 +61,7 @@ export default async function BlogPage({
                   />
                 </div>
                 <p className="mt-5 text-xs tracking-[0.2em] text-gold uppercase">
-                  {post.category} · {mins} {t("minRead")}
+                  {post.category} · {mins} {pickLocale(copy, "minRead", locale)}
                 </p>
                 <h2 className="mt-3 font-display text-2xl leading-snug transition group-hover:text-gold">
                   {tl(post.title, locale)}

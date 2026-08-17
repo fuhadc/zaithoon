@@ -1,0 +1,85 @@
+import { NextRequest } from "next/server";
+import { z } from "zod";
+import { connectDB } from "@/lib/db/mongoose";
+import { SiteSettings } from "@/models/SiteSettings";
+import { CLINIC } from "@/constants/clinic";
+import { jsonError, jsonOk } from "@/lib/api/response";
+import { isResponse, requireAuth } from "@/lib/auth/api-guard";
+import { revalidatePublicContent } from "@/lib/cache/revalidate-content";
+
+const localized = z.object({ en: z.string().min(1), ar: z.string().min(1) });
+
+const settingsSchema = z.object({
+  phone: z.string().min(1),
+  phoneDisplay: z.string().min(1),
+  whatsapp: z.string().min(1),
+  email: z.string().email(),
+  address: localized,
+  city: localized,
+  hours: localized,
+  mapEmbedUrl: z.string().min(1),
+  social: z.object({
+    instagram: z.string().default(""),
+    facebook: z.string().default(""),
+    youtube: z.string().default(""),
+  }),
+  tagline: localized,
+  stats: z.object({
+    patients: z.string().min(1),
+    years: z.string().min(1),
+    specialists: z.string().min(1),
+  }),
+});
+
+function defaults() {
+  return {
+    key: "default",
+    phone: CLINIC.phone,
+    phoneDisplay: CLINIC.phoneDisplay,
+    whatsapp: CLINIC.whatsapp,
+    email: CLINIC.email,
+    address: { ...CLINIC.address },
+    city: { ...CLINIC.city },
+    hours: { ...CLINIC.hours },
+    mapEmbedUrl: CLINIC.mapEmbedUrl,
+    social: { ...CLINIC.social },
+    tagline: { ...CLINIC.tagline },
+    stats: {
+      patients: "12,000+",
+      years: "18+",
+      specialists: "8",
+    },
+  };
+}
+
+export async function GET(req: NextRequest) {
+  const publicOnly = req.nextUrl.searchParams.get("public") === "1";
+  if (!publicOnly) {
+    const auth = await requireAuth(req, "settings:read");
+    if (isResponse(auth)) return auth;
+  }
+
+  await connectDB();
+  let doc = await SiteSettings.findOne({ key: "default" }).lean();
+  if (!doc) {
+    doc = (await SiteSettings.create(defaults())).toObject();
+  }
+  return jsonOk(doc);
+}
+
+export async function PATCH(req: NextRequest) {
+  const auth = await requireAuth(req, "settings:update");
+  if (isResponse(auth)) return auth;
+
+  const parsed = settingsSchema.safeParse(await req.json());
+  if (!parsed.success) return jsonError("Validation failed", 400);
+
+  await connectDB();
+  const doc = await SiteSettings.findOneAndUpdate(
+    { key: "default" },
+    { $set: { ...parsed.data, key: "default" } },
+    { upsert: true, new: true }
+  );
+  revalidatePublicContent(["site-settings"]);
+  return jsonOk(doc);
+}

@@ -2,11 +2,10 @@
 
 import { MessageCircle } from "lucide-react";
 import { useTranslations } from "next-intl";
-import { CLINIC } from "@/constants/clinic";
 
-export function WhatsAppFloat() {
+export function WhatsAppFloat({ whatsapp }: { whatsapp: string }) {
   const t = useTranslations("common");
-  const href = `https://wa.me/${CLINIC.whatsapp}?text=${encodeURIComponent(
+  const href = `https://wa.me/${whatsapp}?text=${encodeURIComponent(
     "Hello Zaytoon Dental, I would like to book a consultation."
   )}`;
 

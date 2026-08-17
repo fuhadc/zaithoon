@@ -11,15 +11,17 @@ export default async function AdminDashboardLayout({
   if (!session) redirect("/admin/login");
 
   return (
-    <div className="flex min-h-screen">
+    <div className="flex min-h-screen bg-[#1a1410] text-[#f3eee6]">
       <AdminSidebar userName={session.name} />
-      <div className="flex-1 overflow-auto">
-        <header className="sticky top-0 z-10 border-b border-white/10 bg-[#1a1410]/90 px-8 py-4 backdrop-blur">
-          <p className="text-sm text-white/50">
+      <div className="min-w-0 flex-1 overflow-auto pt-14 lg:pt-0">
+        <header className="sticky top-14 z-10 border-b border-white/10 bg-[#1a1410]/95 px-4 py-4 backdrop-blur sm:px-8 lg:top-0">
+          <p className="text-sm text-white/55">
             Signed in as <span className="text-[#c4a574]">{session.role}</span>
           </p>
         </header>
-        <div className="p-8">{children}</div>
+        <div className="p-4 text-[#f3eee6] sm:p-8 [&_h1]:text-[#f3eee6] [&_h2]:text-[#f3eee6]">
+          {children}
+        </div>
       </div>
     </div>
   );

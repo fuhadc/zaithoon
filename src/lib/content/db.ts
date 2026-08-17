@@ -1,13 +1,36 @@
+import { unstable_cache } from "next/cache";
 import { tryConnectDB } from "@/lib/db/mongoose";
 import { Doctor } from "@/models/Doctor";
 import { Service } from "@/models/Service";
 import { Blog } from "@/models/Blog";
+import { SiteSettings } from "@/models/SiteSettings";
+import { PageContent, PAGE_KEYS, type PageKey } from "@/models/PageContent";
+import { Faq } from "@/models/Faq";
+import { Testimonial } from "@/models/Testimonial";
+import { GalleryItem } from "@/models/GalleryItem";
+import { BeforeAfter } from "@/models/BeforeAfter";
+import { CLINIC } from "@/constants/clinic";
 import {
   doctors as seedDoctors,
   services as seedServices,
   blogPosts as seedPosts,
+  faqs as seedFaqs,
+  testimonials as seedTestimonials,
+  gallery as seedGallery,
+  beforeAfter as seedBeforeAfter,
 } from "@/lib/content";
-import type { BlogPost, Doctor as DoctorType, Service as ServiceType } from "@/types";
+import { getDefaultPageCopy, getAllDefaultFields } from "@/lib/content/page-defaults";
+import type {
+  BeforeAfterItem,
+  BlogPost,
+  Doctor as DoctorType,
+  FaqItem,
+  GalleryItem as GalleryItemType,
+  PageCopy,
+  Service as ServiceType,
+  SiteSettingsData,
+  Testimonial as TestimonialType,
+} from "@/types";
 
 function mapDoctor(doc: Record<string, unknown>): DoctorType {
   return {
@@ -56,6 +79,161 @@ function mapPost(doc: Record<string, unknown>): BlogPost {
     publishedAt,
     featured: Boolean(doc.featured),
   };
+}
+
+function fieldsToObject(
+  fields:
+    | Map<string, { en: string; ar: string }>
+    | Record<string, { en: string; ar: string }>
+    | undefined
+): PageCopy {
+  if (!fields) return {};
+  if (fields instanceof Map) return Object.fromEntries(fields.entries());
+  return { ...fields };
+}
+
+export function defaultSiteSettings(): SiteSettingsData {
+  return {
+    phone: CLINIC.phone,
+    phoneDisplay: CLINIC.phoneDisplay,
+    whatsapp: CLINIC.whatsapp,
+    email: CLINIC.email,
+    address: { ...CLINIC.address },
+    city: { ...CLINIC.city },
+    hours: { ...CLINIC.hours },
+    mapEmbedUrl: CLINIC.mapEmbedUrl,
+    social: { ...CLINIC.social },
+    tagline: { ...CLINIC.tagline },
+    stats: {
+      patients: "12,000+",
+      years: "18+",
+      specialists: "8",
+    },
+  };
+}
+
+export const getSiteSettings = unstable_cache(
+  async (): Promise<SiteSettingsData> => {
+    const fallback = defaultSiteSettings();
+    const db = await tryConnectDB();
+    if (!db) return fallback;
+    const doc = await SiteSettings.findOne({ key: "default" }).lean();
+    if (!doc) return fallback;
+    return {
+      phone: doc.phone || fallback.phone,
+      phoneDisplay: doc.phoneDisplay || fallback.phoneDisplay,
+      whatsapp: doc.whatsapp || fallback.whatsapp,
+      email: doc.email || fallback.email,
+      address: doc.address ?? fallback.address,
+      city: doc.city ?? fallback.city,
+      hours: doc.hours ?? fallback.hours,
+      mapEmbedUrl: doc.mapEmbedUrl || fallback.mapEmbedUrl,
+      social: {
+        instagram: doc.social?.instagram || fallback.social.instagram,
+        facebook: doc.social?.facebook || fallback.social.facebook,
+        youtube: doc.social?.youtube || fallback.social.youtube,
+      },
+      tagline: doc.tagline ?? fallback.tagline,
+      stats: {
+        patients: doc.stats?.patients || fallback.stats.patients,
+        years: doc.stats?.years || fallback.stats.years,
+        specialists: doc.stats?.specialists || fallback.stats.specialists,
+      },
+    };
+  },
+  ["site-settings"],
+  { tags: ["site-settings"], revalidate: 60 }
+);
+
+export const getPageCopy = unstable_cache(
+  async (page: PageKey): Promise<PageCopy> => {
+    const defaults = getDefaultPageCopy(page);
+    const db = await tryConnectDB();
+    if (!db) return defaults;
+    const doc = await PageContent.findOne({ page }).lean();
+    if (!doc) return defaults;
+    const fromDb = fieldsToObject(doc.fields);
+    return { ...defaults, ...fromDb };
+  },
+  ["page-copy"],
+  { tags: ["page-content"], revalidate: 60 }
+);
+
+export const getMergedPageCopy = unstable_cache(
+  async (): Promise<PageCopy> => {
+    const defaults = getAllDefaultFields();
+    const db = await tryConnectDB();
+    if (!db) return defaults;
+    const docs = await PageContent.find({ page: { $in: [...PAGE_KEYS] } }).lean();
+    if (!docs.length) return defaults;
+    const fromDb: PageCopy = {};
+    for (const doc of docs) {
+      Object.assign(fromDb, fieldsToObject(doc.fields));
+    }
+    return { ...defaults, ...fromDb };
+  },
+  ["merged-page-copy"],
+  { tags: ["page-content"], revalidate: 60 }
+);
+
+export async function getFaqs(): Promise<FaqItem[]> {
+  const db = await tryConnectDB();
+  if (!db) return seedFaqs;
+  const items = await Faq.find({ isActive: true }).sort("order").lean();
+  if (!items.length) return seedFaqs;
+  return items.map((doc) => ({
+    id: String(doc._id),
+    question: doc.question,
+    answer: doc.answer,
+    category: doc.category,
+    order: doc.order,
+  }));
+}
+
+export async function getTestimonials(): Promise<TestimonialType[]> {
+  const db = await tryConnectDB();
+  if (!db) return seedTestimonials;
+  const items = await Testimonial.find({ isActive: true }).sort("order").lean();
+  if (!items.length) return seedTestimonials;
+  return items.map((doc) => ({
+    id: String(doc._id),
+    name: doc.name,
+    role: doc.role,
+    quote: doc.quote,
+    rating: doc.rating,
+    image: doc.image,
+    featured: doc.featured,
+    order: doc.order,
+  }));
+}
+
+export async function getGallery(): Promise<GalleryItemType[]> {
+  const db = await tryConnectDB();
+  if (!db) return seedGallery;
+  const items = await GalleryItem.find({ isActive: true }).sort("order").lean();
+  if (!items.length) return seedGallery;
+  return items.map((doc) => ({
+    id: String(doc._id),
+    src: doc.src,
+    alt: doc.alt,
+    category: doc.category,
+    order: doc.order,
+  }));
+}
+
+export async function getBeforeAfter(): Promise<BeforeAfterItem[]> {
+  const db = await tryConnectDB();
+  if (!db) return seedBeforeAfter;
+  const items = await BeforeAfter.find({ isActive: true }).sort("order").lean();
+  if (!items.length) return seedBeforeAfter;
+  return items.map((doc) => ({
+    id: String(doc._id),
+    title: doc.title,
+    before: doc.before,
+    after: doc.after,
+    treatment: doc.treatment,
+    order: doc.order,
+  }));
 }
 
 export async function getDoctors(): Promise<DoctorType[]> {

@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
-import { getTranslations, setRequestLocale } from "next-intl/server";
+import { setRequestLocale } from "next-intl/server";
 import { PageHero } from "@/components/layout/page-hero";
 import { ContactForm } from "@/components/forms/contact-form";
 import { LocationSection } from "@/components/sections/location";
-import { CLINIC } from "@/constants/clinic";
+import { getPageCopy, getSiteSettings } from "@/lib/content/db";
+import { pickLocale } from "@/lib/content/page-defaults";
 
 export async function generateMetadata({
   params,
@@ -11,8 +12,11 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: "contact" });
-  return { title: t("title"), description: t("subtitle") };
+  const copy = await getPageCopy("contact");
+  return {
+    title: pickLocale(copy, "contact.title", locale),
+    description: pickLocale(copy, "contact.subtitle", locale),
+  };
 }
 
 export default async function ContactPage({
@@ -22,11 +26,17 @@ export default async function ContactPage({
 }) {
   const { locale } = await params;
   setRequestLocale(locale);
-  const t = await getTranslations("contact");
+  const [copy, settings] = await Promise.all([
+    getPageCopy("contact"),
+    getSiteSettings(),
+  ]);
 
   return (
     <>
-      <PageHero title={t("title")} body={t("subtitle")} />
+      <PageHero
+        title={pickLocale(copy, "contact.title", locale)}
+        body={pickLocale(copy, "contact.subtitle", locale)}
+      />
       <section className="mx-auto grid max-w-7xl gap-12 px-6 py-20 lg:grid-cols-12 lg:px-8 lg:py-28">
         <div className="lg:col-span-5">
           <ul className="space-y-6 text-sm">
@@ -35,10 +45,10 @@ export default async function ContactPage({
                 Phone
               </p>
               <a
-                href={`tel:${CLINIC.phone}`}
+                href={`tel:${settings.phone}`}
                 className="mt-2 block text-lg hover:text-gold"
               >
-                {CLINIC.phoneDisplay}
+                {settings.phoneDisplay}
               </a>
             </li>
             <li>
@@ -46,10 +56,10 @@ export default async function ContactPage({
                 Email
               </p>
               <a
-                href={`mailto:${CLINIC.email}`}
+                href={`mailto:${settings.email}`}
                 className="mt-2 block text-lg hover:text-gold"
               >
-                {CLINIC.email}
+                {settings.email}
               </a>
             </li>
             <li>
@@ -57,12 +67,12 @@ export default async function ContactPage({
                 WhatsApp
               </p>
               <a
-                href={`https://wa.me/${CLINIC.whatsapp}`}
+                href={`https://wa.me/${settings.whatsapp}`}
                 target="_blank"
                 rel="noreferrer"
                 className="mt-2 block text-lg hover:text-gold"
               >
-                {CLINIC.phoneDisplay}
+                {settings.phoneDisplay}
               </a>
             </li>
           </ul>

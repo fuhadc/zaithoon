@@ -23,18 +23,29 @@ export function SectionHeader({
         className
       )}
     >
-      <p
+      <div
         className={cn(
-          "text-xs tracking-[0.3em] uppercase",
-          light ? "text-gold-light" : "text-gold"
+          "mb-5 flex items-center gap-3",
+          align === "center" && "justify-center"
         )}
       >
-        {eyebrow}
-      </p>
+        <span
+          className={cn("h-px w-6 shrink-0", light ? "bg-gold/70" : "bg-gold")}
+          aria-hidden
+        />
+        <p
+          className={cn(
+            "text-[11px] tracking-[0.18em] uppercase",
+            light ? "text-[#faf8f5]/70" : "text-muted"
+          )}
+        >
+          {eyebrow}
+        </p>
+      </div>
       <h2
         className={cn(
-          "mt-4 font-display text-3xl leading-tight tracking-tight text-balance sm:text-4xl lg:text-5xl",
-          light ? "text-warm-white" : "text-foreground"
+          "font-display text-3xl leading-[1.15] tracking-tight text-balance sm:text-4xl lg:text-[2.75rem]",
+          light ? "text-[#faf8f5]" : "text-foreground"
         )}
       >
         {title}
@@ -43,7 +54,7 @@ export function SectionHeader({
         <p
           className={cn(
             "mt-5 text-base leading-relaxed sm:text-lg",
-            light ? "text-warm-white/70" : "text-muted"
+            light ? "text-[#faf8f5]/75" : "text-muted"
           )}
         >
           {body}

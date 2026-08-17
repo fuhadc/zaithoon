@@ -1,11 +1,11 @@
 {
-  "name": "Zaytoon Dental",
+  "name": "Zaytoon Dental & Orthodontic Center",
   "short_name": "Zaytoon",
   "description": "Luxury dental and orthodontic care",
   "start_url": "/en",
   "display": "standalone",
   "background_color": "#FAF8F5",
-  "theme_color": "#2A1F18",
+  "theme_color": "#150E0C",
   "icons": [
     {
       "src": "/icons/icon-192.png",

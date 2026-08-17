@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { getLocale, getTranslations, setRequestLocale } from "next-intl/server";
-import { gallery, t as tl } from "@/lib/content";
+import { getLocale, setRequestLocale } from "next-intl/server";
+import { t as tl } from "@/lib/content";
+import { getGallery, getPageCopy } from "@/lib/content/db";
+import { pickLocale } from "@/lib/content/page-defaults";
 import { PageHero } from "@/components/layout/page-hero";
 
 export async function generateMetadata({
@@ -10,10 +12,10 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: "nav" });
+  const copy = await getPageCopy("gallery");
   return {
-    title: t("gallery"),
-    description: "A visual tour of Zaytoon Dental & Orthodontic Center.",
+    title: pickLocale(copy, "gallery.title", locale),
+    description: pickLocale(copy, "gallery.body", locale),
   };
 }
 
@@ -25,18 +27,17 @@ export default async function GalleryPage({
   const { locale: loc } = await params;
   setRequestLocale(loc);
   const locale = await getLocale();
-  const t = await getTranslations("nav");
+  const [copy, gallery] = await Promise.all([
+    getPageCopy("gallery"),
+    getGallery(),
+  ]);
 
   return (
     <>
       <PageHero
-        eyebrow={t("gallery")}
-        title={locale === "ar" ? "مساحات هادئة. لحظات مشرقة." : "Quiet spaces. Bright moments."}
-        body={
-          locale === "ar"
-            ? "لمحة عن أجواء العيادة وابتسامات مرضانا وتقنيتنا."
-            : "A glimpse into our clinic atmosphere, patient smiles, and technology."
-        }
+        eyebrow={pickLocale(copy, "gallery.eyebrow", locale)}
+        title={pickLocale(copy, "gallery.title", locale)}
+        body={pickLocale(copy, "gallery.body", locale)}
       />
       <section className="mx-auto max-w-7xl px-6 py-20 lg:px-8 lg:py-28">
         <div className="columns-1 gap-5 sm:columns-2 lg:columns-3">

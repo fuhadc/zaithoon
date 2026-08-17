@@ -1,28 +1,28 @@
 "use client";
 
 import * as React from "react";
-import { Slot } from "@radix-ui/react-slot";
 import { cva, type VariantProps } from "class-variance-authority";
 import { cn } from "@/lib/utils";
 
 const buttonVariants = cva(
-  "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full text-sm font-medium transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold/50 disabled:pointer-events-none disabled:opacity-50",
+  "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg text-sm font-medium transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold/40 disabled:pointer-events-none disabled:opacity-50",
   {
     variants: {
       variant: {
         default:
-          "bg-chocolate text-warm-white hover:bg-walnut dark:bg-gold dark:text-chocolate dark:hover:bg-gold-light",
-        gold: "bg-gold text-chocolate hover:bg-gold-light shadow-[0_8px_30px_rgba(196,165,116,0.25)]",
+          "bg-[#150e0c] text-[#faf8f5] hover:bg-[#3d2b1f] dark:bg-[#f3eee6] dark:text-[#150e0c] dark:hover:bg-white",
+        gold: "bg-gold text-[#150e0c] hover:bg-gold-light",
         outline:
-          "border border-walnut/20 bg-transparent text-foreground hover:border-gold hover:text-walnut dark:border-soft-beige/30",
-        ghost: "hover:bg-soft-beige/60 text-foreground",
+          "border border-[#3d2b1f]/30 bg-transparent text-foreground hover:border-[#3d2b1f]/55 hover:bg-[#e8dfd3]/50 dark:border-white/30 dark:hover:border-white/50 dark:hover:bg-white/8",
+        ghost:
+          "text-foreground hover:bg-[#e8dfd3]/60 dark:hover:bg-white/10",
         glass:
-          "glass text-foreground hover:border-gold/40 shadow-sm",
+          "border border-[#faf8f5]/30 bg-[#faf8f5]/12 text-[#faf8f5] backdrop-blur-sm hover:bg-[#faf8f5]/20",
       },
       size: {
-        default: "h-11 px-6",
+        default: "h-11 px-5",
         sm: "h-9 px-4 text-xs",
-        lg: "h-13 px-8 text-base",
+        lg: "h-12 px-7 text-base",
         icon: "h-11 w-11",
       },
     },
@@ -39,15 +39,34 @@ export interface ButtonProps
   asChild?: boolean;
 }
 
+function getSingleElement(children: React.ReactNode) {
+  const elements = React.Children.toArray(children).filter(React.isValidElement);
+  return elements.length === 1 ? elements[0] : null;
+}
+
 const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
-  ({ className, variant, size, asChild = false, ...props }, ref) => {
-    const Comp = asChild ? Slot : "button";
+  ({ className, variant, size, asChild = false, children, ...props }, ref) => {
+    const classes = cn(buttonVariants({ variant, size, className }));
+
+    if (asChild) {
+      const child = getSingleElement(children);
+      if (child) {
+        const childProps = child.props as {
+          className?: string;
+          ref?: React.Ref<unknown>;
+        };
+        return React.cloneElement(child as React.ReactElement<Record<string, unknown>>, {
+          ...props,
+          className: cn(classes, childProps.className),
+          ref: ref ?? childProps.ref,
+        });
+      }
+    }
+
     return (
-      <Comp
-        className={cn(buttonVariants({ variant, size, className }))}
-        ref={ref}
-        {...props}
-      />
+      <button className={classes} ref={ref} {...props}>
+        {children}
+      </button>
     );
   }
 );

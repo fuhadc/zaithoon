@@ -1,9 +1,8 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { CLINIC } from "@/constants/clinic";
 
-export function LazyMapEmbed() {
+export function LazyMapEmbed({ mapEmbedUrl }: { mapEmbedUrl: string }) {
   const ref = useRef<HTMLDivElement>(null);
   const [show, setShow] = useState(false);
 
@@ -37,7 +36,7 @@ export function LazyMapEmbed() {
       {show ? (
         <iframe
           title="Zaytoon Dental location"
-          src={CLINIC.mapEmbedUrl}
+          src={mapEmbedUrl}
           className="h-full w-full grayscale-[30%] contrast-110"
           loading="lazy"
           referrerPolicy="no-referrer-when-downgrade"

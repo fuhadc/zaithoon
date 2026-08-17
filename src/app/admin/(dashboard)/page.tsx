@@ -69,7 +69,7 @@ export default async function AdminDashboardPage() {
           <Link
             key={card.label}
             href={card.href}
-            className="rounded-2xl border border-white/10 bg-[#221a14] p-5 transition hover:border-[#c4a574]/40"
+            className="rounded-2xl border border-white/15 bg-[#2a2119] p-5 transition hover:border-[#c4a574]/40"
           >
             <p className="text-xs tracking-widest text-white/40 uppercase">
               {card.label}
@@ -81,7 +81,7 @@ export default async function AdminDashboardPage() {
         ))}
       </div>
 
-      <div className="mt-10 rounded-2xl border border-white/10 bg-[#221a14]">
+      <div className="mt-10 rounded-2xl border border-white/15 bg-[#2a2119]">
         <div className="border-b border-white/10 px-6 py-4">
           <h2 className="font-display text-xl">Recent appointments</h2>
         </div>

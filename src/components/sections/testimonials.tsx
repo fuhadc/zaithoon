@@ -1,13 +1,24 @@
 "use client";
 
-import { useLocale, useTranslations } from "next-intl";
-import { Star } from "lucide-react";
-import { testimonials, t as tl } from "@/lib/content";
+import { useLocale } from "next-intl";
+import { t as tl } from "@/lib/content";
 import { SectionHeader } from "@/components/layout/section-header";
 import { Reveal, Stagger, StaggerItem } from "@/components/motion/reveal";
+import type { Testimonial } from "@/types";
 
-export function TestimonialsSection() {
-  const t = useTranslations("testimonials");
+export type TestimonialsCopy = {
+  eyebrow: string;
+  title: string;
+  body: string;
+};
+
+export function TestimonialsSection({
+  copy,
+  items,
+}: {
+  copy: TestimonialsCopy;
+  items: Testimonial[];
+}) {
   const locale = useLocale();
 
   return (
@@ -15,27 +26,24 @@ export function TestimonialsSection() {
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <Reveal>
           <SectionHeader
-            eyebrow={t("eyebrow")}
-            title={t("title")}
-            body={t("body")}
-            className="mb-14"
+            eyebrow={copy.eyebrow}
+            title={copy.title}
+            body={copy.body}
+            className="mb-16"
           />
         </Reveal>
 
-        <Stagger className="grid gap-6 lg:grid-cols-3">
-          {testimonials.map((item) => (
+        <Stagger className="grid gap-12 border-t border-border pt-12 lg:grid-cols-3 lg:gap-10">
+          {items.map((item) => (
             <StaggerItem key={item.id}>
-              <blockquote className="flex h-full flex-col rounded-[1.75rem] border border-border bg-background p-8">
-                <div className="flex gap-1 text-gold">
-                  {Array.from({ length: item.rating }).map((_, i) => (
-                    <Star key={i} size={14} fill="currentColor" />
-                  ))}
-                </div>
-                <p className="mt-6 flex-1 font-display text-xl leading-relaxed text-foreground">
+              <blockquote className="flex h-full flex-col">
+                <p className="flex-1 font-display text-xl leading-relaxed text-foreground sm:text-[1.35rem]">
                   “{tl(item.quote, locale)}”
                 </p>
-                <footer className="mt-8 border-t border-border pt-6">
-                  <p className="font-medium">{item.name}</p>
+                <footer className="mt-8">
+                  <p className="text-sm font-medium text-foreground">
+                    {item.name}
+                  </p>
                   <p className="mt-1 text-sm text-muted">
                     {tl(item.role, locale)}
                   </p>
