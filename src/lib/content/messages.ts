@@ -64,7 +64,7 @@ export async function overlayMessages(
   for (const doc of docs) {
     for (const [key, value] of Object.entries(doc.fields)) {
       const text = useAr ? value.ar : value.en;
-      if (typeof text !== "string") continue;
+      if (typeof text !== "string" || !text.trim()) continue;
       const path = key.includes(".") ? key : `${doc.page}.${key}`;
       setPath(overlay, path, text);
     }

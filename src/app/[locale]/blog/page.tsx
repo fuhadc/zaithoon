@@ -16,8 +16,8 @@ export async function generateMetadata({
   const { locale } = await params;
   const copy = await getPageCopy("blog");
   return {
-    title: pickLocale(copy, "title", locale),
-    description: pickLocale(copy, "body", locale),
+    title: pickLocale(copy, "blog.title", locale),
+    description: pickLocale(copy, "blog.body", locale),
   };
 }
 
@@ -37,9 +37,9 @@ export default async function BlogPage({
   return (
     <>
       <PageHero
-        eyebrow={pickLocale(copy, "eyebrow", locale)}
-        title={pickLocale(copy, "title", locale)}
-        body={pickLocale(copy, "body", locale)}
+        eyebrow={pickLocale(copy, "blog.eyebrow", locale)}
+        title={pickLocale(copy, "blog.title", locale)}
+        body={pickLocale(copy, "blog.body", locale)}
       />
       <section className="mx-auto max-w-7xl px-6 py-20 lg:px-8 lg:py-28">
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-3">
@@ -61,7 +61,7 @@ export default async function BlogPage({
                   />
                 </div>
                 <p className="mt-5 text-xs tracking-[0.2em] text-gold uppercase">
-                  {post.category} · {mins} {pickLocale(copy, "minRead", locale)}
+                  {post.category} · {mins} {pickLocale(copy, "blog.minRead", locale)}
                 </p>
                 <h2 className="mt-3 font-display text-2xl leading-snug transition group-hover:text-gold">
                   {tl(post.title, locale)}

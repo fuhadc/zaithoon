@@ -16,8 +16,8 @@ export async function generateMetadata({
   const { locale } = await params;
   const copy = await getPageCopy("services");
   return {
-    title: pickLocale(copy, "title", locale),
-    description: pickLocale(copy, "body", locale),
+    title: pickLocale(copy, "services.title", locale),
+    description: pickLocale(copy, "services.body", locale),
   };
 }
 
@@ -37,9 +37,9 @@ export default async function ServicesPage({
   return (
     <>
       <PageHero
-        eyebrow={pickLocale(copy, "eyebrow", locale)}
-        title={pickLocale(copy, "title", locale)}
-        body={pickLocale(copy, "body", locale)}
+        eyebrow={pickLocale(copy, "services.eyebrow", locale)}
+        title={pickLocale(copy, "services.title", locale)}
+        body={pickLocale(copy, "services.body", locale)}
       />
       <section className="mx-auto max-w-7xl px-6 py-20 lg:px-8 lg:py-28">
         <div className="grid gap-8 md:grid-cols-2">
@@ -66,7 +66,7 @@ export default async function ServicesPage({
                   {tl(service.shortDescription, locale)}
                 </p>
                 <p className="mt-6 text-sm text-gold">
-                  {pickLocale(copy, "learnMore", locale)} →
+                  {pickLocale(copy, "services.learnMore", locale)} →
                 </p>
               </div>
             </Link>

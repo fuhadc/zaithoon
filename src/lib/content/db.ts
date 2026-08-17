@@ -20,6 +20,7 @@ import {
   beforeAfter as seedBeforeAfter,
 } from "@/lib/content";
 import { getDefaultPageCopy, getAllDefaultFields } from "@/lib/content/page-defaults";
+import { fieldsToObject, filledPagesFromDb } from "@/lib/content/page-schema";
 import type {
   BeforeAfterItem,
   BlogPost,
@@ -81,17 +82,6 @@ function mapPost(doc: Record<string, unknown>): BlogPost {
   };
 }
 
-function fieldsToObject(
-  fields:
-    | Map<string, { en: string; ar: string }>
-    | Record<string, { en: string; ar: string }>
-    | undefined
-): PageCopy {
-  if (!fields) return {};
-  if (fields instanceof Map) return Object.fromEntries(fields.entries());
-  return { ...fields };
-}
-
 export function defaultSiteSettings(): SiteSettingsData {
   return {
     phone: CLINIC.phone,
@@ -147,13 +137,13 @@ export const getSiteSettings = unstable_cache(
 
 export const getPageCopy = unstable_cache(
   async (page: PageKey): Promise<PageCopy> => {
-    const defaults = getDefaultPageCopy(page);
     const db = await tryConnectDB();
-    if (!db) return defaults;
+    if (!db) return getDefaultPageCopy(page);
     const doc = await PageContent.findOne({ page }).lean();
-    if (!doc) return defaults;
-    const fromDb = fieldsToObject(doc.fields);
-    return { ...defaults, ...fromDb };
+    const filled = filledPagesFromDb({
+      [page]: fieldsToObject(doc?.fields),
+    });
+    return filled[page] ?? getDefaultPageCopy(page);
   },
   ["page-copy"],
   { tags: ["page-content"], revalidate: 60 }
@@ -161,16 +151,16 @@ export const getPageCopy = unstable_cache(
 
 export const getMergedPageCopy = unstable_cache(
   async (): Promise<PageCopy> => {
-    const defaults = getAllDefaultFields();
+    const raw: Record<string, PageCopy> = {};
     const db = await tryConnectDB();
-    if (!db) return defaults;
-    const docs = await PageContent.find({ page: { $in: [...PAGE_KEYS] } }).lean();
-    if (!docs.length) return defaults;
-    const fromDb: PageCopy = {};
-    for (const doc of docs) {
-      Object.assign(fromDb, fieldsToObject(doc.fields));
+    if (db) {
+      const docs = await PageContent.find({ page: { $in: [...PAGE_KEYS] } }).lean();
+      for (const doc of docs) {
+        raw[String(doc.page)] = fieldsToObject(doc.fields);
+      }
     }
-    return { ...defaults, ...fromDb };
+    const filled = filledPagesFromDb(raw);
+    return Object.assign({}, getAllDefaultFields(), ...Object.values(filled));
   },
   ["merged-page-copy"],
   { tags: ["page-content"], revalidate: 60 }

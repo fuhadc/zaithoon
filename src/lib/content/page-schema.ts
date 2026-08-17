@@ -27,19 +27,25 @@ function f(key: string, label: string, type: FieldType = "text"): PageFieldDef {
   return { key, label, type };
 }
 
+const headingFields = (ns: string): PageFieldDef[] => [
+  f(`${ns}.eyebrow`, "Small heading"),
+  f(`${ns}.title`, "Title", "textarea"),
+  f(`${ns}.body`, "Description", "textarea"),
+];
+
 export const PAGE_EDITORS: PageEditorDef[] = [
   {
     id: "home",
     label: "Home",
-    description: "Hero and every section that appears on the homepage.",
+    description: "The top of the homepage and the sections unique to it.",
     sections: [
       {
         id: "hero",
-        label: "Hero",
+        label: "Top banner",
         page: "home",
         fields: [
-          f("hero.eyebrow", "Eyebrow"),
-          f("hero.headline", "Headline", "textarea"),
+          f("hero.eyebrow", "Small heading"),
+          f("hero.headline", "Title", "textarea"),
           f("hero.subhead", "Description", "textarea"),
           f("hero.book", "Book button"),
           f("hero.whatsapp", "WhatsApp button"),
@@ -48,109 +54,36 @@ export const PAGE_EDITORS: PageEditorDef[] = [
         ],
       },
       {
-        id: "about",
-        label: "About section",
-        page: "home",
-        fields: [
-          f("about.eyebrow", "Eyebrow"),
-          f("about.title", "Title", "textarea"),
-          f("about.body", "Description", "textarea"),
-          f("about.cta", "CTA label"),
-          f("about.statPatients", "Patients stat label"),
-          f("about.statYears", "Years stat label"),
-          f("about.statSpecialists", "Specialists stat label"),
-        ],
-      },
-      {
-        id: "doctors",
-        label: "Doctor intro",
-        page: "home",
-        fields: [
-          f("doctors.eyebrow", "Eyebrow"),
-          f("doctors.title", "Title", "textarea"),
-          f("doctors.body", "Description", "textarea"),
-          f("doctors.viewAll", "View all label"),
-          f("doctors.experience", "Experience label"),
-          f("doctors.languages", "Languages label"),
-        ],
-      },
-      {
         id: "team",
         label: "Team",
         page: "home",
-        fields: [
-          f("team.eyebrow", "Eyebrow"),
-          f("team.title", "Title", "textarea"),
-          f("team.body", "Description", "textarea"),
-        ],
-      },
-      {
-        id: "services",
-        label: "Services section",
-        page: "home",
-        fields: [
-          f("services.eyebrow", "Eyebrow"),
-          f("services.title", "Title", "textarea"),
-          f("services.body", "Description", "textarea"),
-          f("services.viewAll", "View all label"),
-          f("services.learnMore", "Learn more label"),
-          f("services.duration", "Duration label"),
-        ],
+        fields: headingFields("team"),
       },
       {
         id: "beforeAfter",
         label: "Before & after",
         page: "home",
         fields: [
-          f("beforeAfter.eyebrow", "Eyebrow"),
-          f("beforeAfter.title", "Title", "textarea"),
-          f("beforeAfter.body", "Description", "textarea"),
-          f("beforeAfter.before", "Before label"),
-          f("beforeAfter.after", "After label"),
+          ...headingFields("beforeAfter"),
+          f("beforeAfter.before", "Before"),
+          f("beforeAfter.after", "After"),
         ],
       },
       {
         id: "testimonials",
-        label: "Testimonials",
+        label: "Reviews",
         page: "home",
-        fields: [
-          f("testimonials.eyebrow", "Eyebrow"),
-          f("testimonials.title", "Title", "textarea"),
-          f("testimonials.body", "Description", "textarea"),
-        ],
-      },
-      {
-        id: "faq",
-        label: "FAQ section",
-        page: "home",
-        fields: [
-          f("faq.eyebrow", "Eyebrow"),
-          f("faq.title", "Title", "textarea"),
-          f("faq.body", "Description", "textarea"),
-        ],
+        fields: headingFields("testimonials"),
       },
       {
         id: "location",
         label: "Location",
         page: "home",
         fields: [
-          f("location.eyebrow", "Eyebrow"),
+          f("location.eyebrow", "Small heading"),
           f("location.title", "Title", "textarea"),
-          f("location.hours", "Hours label"),
-          f("location.address", "Address label"),
-          f("location.directions", "Directions label"),
-        ],
-      },
-      {
-        id: "blog",
-        label: "Journal teaser",
-        page: "home",
-        fields: [
-          f("blog.eyebrow", "Eyebrow"),
-          f("blog.title", "Title", "textarea"),
-          f("blog.body", "Description", "textarea"),
-          f("blog.readMore", "Read more label"),
-          f("blog.minRead", "Minute-read label"),
+          f("location.address", "Address"),
+          f("location.hours", "Hours"),
         ],
       },
     ],
@@ -158,17 +91,15 @@ export const PAGE_EDITORS: PageEditorDef[] = [
   {
     id: "about",
     label: "About",
-    description: "About page hero and story copy.",
+    description: "About page heading and story.",
     sections: [
       {
         id: "about-hero",
-        label: "Page hero",
+        label: "Page heading",
         page: "about",
         fields: [
-          f("eyebrow", "Eyebrow"),
-          f("title", "Title", "textarea"),
-          f("body", "Description", "textarea"),
-          f("cta", "CTA label"),
+          ...headingFields("about"),
+          f("about.cta", "Button"),
         ],
       },
       {
@@ -176,9 +107,19 @@ export const PAGE_EDITORS: PageEditorDef[] = [
         label: "Story",
         page: "about",
         fields: [
-          f("story.headline", "Story title", "textarea"),
-          f("story.body1", "Story paragraph 1", "textarea"),
-          f("story.body2", "Story paragraph 2", "textarea"),
+          f("about.storyTitle", "Title", "textarea"),
+          f("about.storyBody1", "Paragraph 1", "textarea"),
+          f("about.storyBody2", "Paragraph 2", "textarea"),
+        ],
+      },
+      {
+        id: "about-stats",
+        label: "Stats",
+        page: "about",
+        fields: [
+          f("about.statPatients", "Patients"),
+          f("about.statYears", "Years"),
+          f("about.statSpecialists", "Specialists"),
         ],
       },
     ],
@@ -186,19 +127,16 @@ export const PAGE_EDITORS: PageEditorDef[] = [
   {
     id: "services",
     label: "Services",
-    description: "Services listing page titles and labels.",
+    description: "Services page heading.",
     sections: [
       {
         id: "services-page",
-        label: "Page copy",
+        label: "Page heading",
         page: "services",
         fields: [
-          f("eyebrow", "Eyebrow"),
-          f("title", "Title", "textarea"),
-          f("body", "Description", "textarea"),
-          f("viewAll", "View all label"),
-          f("learnMore", "Learn more label"),
-          f("duration", "Duration label"),
+          ...headingFields("services"),
+          f("services.learnMore", "Learn more"),
+          f("services.viewAll", "All services"),
         ],
       },
     ],
@@ -206,19 +144,17 @@ export const PAGE_EDITORS: PageEditorDef[] = [
   {
     id: "doctors",
     label: "Doctors",
-    description: "Doctors listing page titles and labels.",
+    description: "Doctors page heading.",
     sections: [
       {
         id: "doctors-page",
-        label: "Page copy",
+        label: "Page heading",
         page: "doctors",
         fields: [
-          f("eyebrow", "Eyebrow"),
-          f("title", "Title", "textarea"),
-          f("body", "Description", "textarea"),
-          f("viewAll", "View all label"),
-          f("experience", "Experience label"),
-          f("languages", "Languages label"),
+          ...headingFields("doctors"),
+          f("doctors.viewAll", "Meet the team"),
+          f("doctors.experience", "Years experience"),
+          f("doctors.languages", "Languages"),
         ],
       },
     ],
@@ -226,52 +162,42 @@ export const PAGE_EDITORS: PageEditorDef[] = [
   {
     id: "gallery",
     label: "Gallery",
-    description: "Gallery page title and description.",
+    description: "Gallery page heading.",
     sections: [
       {
         id: "gallery-page",
-        label: "Page copy",
+        label: "Page heading",
         page: "gallery",
-        fields: [
-          f("eyebrow", "Eyebrow"),
-          f("title", "Title", "textarea"),
-          f("body", "Description", "textarea"),
-        ],
+        fields: headingFields("gallery"),
       },
     ],
   },
   {
     id: "faq",
     label: "FAQ",
-    description: "FAQ page title and description.",
+    description: "FAQ page heading.",
     sections: [
       {
         id: "faq-page",
-        label: "Page copy",
+        label: "Page heading",
         page: "faq",
-        fields: [
-          f("eyebrow", "Eyebrow"),
-          f("title", "Title", "textarea"),
-          f("body", "Description", "textarea"),
-        ],
+        fields: headingFields("faq"),
       },
     ],
   },
   {
     id: "blog",
     label: "Journal",
-    description: "Blog listing page titles and labels.",
+    description: "Journal page heading.",
     sections: [
       {
         id: "blog-page",
-        label: "Page copy",
+        label: "Page heading",
         page: "blog",
         fields: [
-          f("eyebrow", "Eyebrow"),
-          f("title", "Title", "textarea"),
-          f("body", "Description", "textarea"),
-          f("readMore", "Read more label"),
-          f("minRead", "Minute-read label"),
+          ...headingFields("blog"),
+          f("blog.readMore", "Read"),
+          f("blog.minRead", "Min read"),
         ],
       },
     ],
@@ -279,20 +205,27 @@ export const PAGE_EDITORS: PageEditorDef[] = [
   {
     id: "contact",
     label: "Contact",
-    description: "Contact page title, description, and form labels.",
+    description: "Contact page heading and form.",
     sections: [
       {
         id: "contact-page",
-        label: "Page copy",
+        label: "Page heading",
         page: "contact",
         fields: [
-          f("title", "Title"),
-          f("subtitle", "Description", "textarea"),
-          f("name", "Name label"),
-          f("email", "Email label"),
-          f("message", "Message label"),
-          f("submit", "Submit button"),
-          f("success", "Success message", "textarea"),
+          f("contact.title", "Title"),
+          f("contact.subtitle", "Description", "textarea"),
+        ],
+      },
+      {
+        id: "contact-form",
+        label: "Form",
+        page: "contact",
+        fields: [
+          f("contact.name", "Name"),
+          f("contact.email", "Email"),
+          f("contact.message", "Message"),
+          f("contact.submit", "Button"),
+          f("contact.success", "Success message", "textarea"),
         ],
       },
     ],
@@ -300,27 +233,32 @@ export const PAGE_EDITORS: PageEditorDef[] = [
   {
     id: "book",
     label: "Book",
-    description: "Appointment page title, description, and form labels.",
+    description: "Booking page heading and form.",
     sections: [
       {
         id: "book-page",
-        label: "Page copy",
+        label: "Page heading",
         page: "book",
         fields: [
-          f("title", "Title"),
-          f("subtitle", "Description", "textarea"),
-          f("name", "Name label"),
-          f("email", "Email label"),
-          f("phone", "Phone label"),
-          f("doctor", "Doctor label"),
-          f("service", "Service label"),
-          f("date", "Date label"),
-          f("time", "Time label"),
-          f("notes", "Notes label"),
-          f("submit", "Submit button"),
-          f("success", "Success message", "textarea"),
-          f("anyDoctor", "Any doctor option"),
-          f("anyService", "Any service option"),
+          f("book.title", "Title"),
+          f("book.subtitle", "Description", "textarea"),
+        ],
+      },
+      {
+        id: "book-form",
+        label: "Form",
+        page: "book",
+        fields: [
+          f("book.name", "Name"),
+          f("book.email", "Email"),
+          f("book.phone", "Phone"),
+          f("book.doctor", "Doctor"),
+          f("book.service", "Treatment"),
+          f("book.date", "Date"),
+          f("book.time", "Time"),
+          f("book.notes", "Notes"),
+          f("book.submit", "Button"),
+          f("book.success", "Success message", "textarea"),
         ],
       },
     ],
@@ -328,17 +266,17 @@ export const PAGE_EDITORS: PageEditorDef[] = [
   {
     id: "cta",
     label: "CTA band",
-    description: "Shared call-to-action used across pages.",
+    description: "The banner at the bottom of most pages.",
     sections: [
       {
         id: "cta-band",
-        label: "Call to action",
+        label: "Banner",
         page: "cta",
         fields: [
-          f("title", "Title", "textarea"),
-          f("body", "Description", "textarea"),
-          f("book", "Book button"),
-          f("contact", "Contact button"),
+          f("cta.title", "Title", "textarea"),
+          f("cta.body", "Description", "textarea"),
+          f("cta.book", "Book button"),
+          f("cta.contact", "Contact button"),
         ],
       },
     ],
@@ -346,11 +284,11 @@ export const PAGE_EDITORS: PageEditorDef[] = [
   {
     id: "nav-footer",
     label: "Nav & footer",
-    description: "Header navigation, footer copy, and shared labels.",
+    description: "Header menu and footer text.",
     sections: [
       {
         id: "nav",
-        label: "Navigation",
+        label: "Menu",
         page: "footer",
         fields: [
           f("nav.home", "Home"),
@@ -369,24 +307,11 @@ export const PAGE_EDITORS: PageEditorDef[] = [
         label: "Footer",
         page: "footer",
         fields: [
-          f("tagline", "Tagline", "textarea"),
-          f("quickLinks", "Quick links heading"),
-          f("contact", "Contact heading"),
-          f("follow", "Follow heading"),
-          f("rights", "Rights line"),
-        ],
-      },
-      {
-        id: "common",
-        label: "Shared",
-        page: "footer",
-        fields: [
-          f("common.loading", "Loader label"),
-          f("common.back", "Back label"),
-          f("common.whatsappFloat", "WhatsApp float label"),
-          f("common.notFoundTitle", "404 title"),
-          f("common.notFoundBody", "404 description", "textarea"),
-          f("common.notFoundCta", "404 button"),
+          f("footer.tagline", "Tagline", "textarea"),
+          f("footer.quickLinks", "Links title"),
+          f("footer.contact", "Contact title"),
+          f("footer.rights", "Copyright"),
+          f("footer.follow", "Follow"),
         ],
       },
     ],
@@ -394,15 +319,15 @@ export const PAGE_EDITORS: PageEditorDef[] = [
   {
     id: "seo",
     label: "SEO",
-    description: "Default site title and meta description.",
+    description: "The title and description search engines see.",
     sections: [
       {
         id: "meta",
-        label: "Site metadata",
+        label: "Search listing",
         page: "meta",
         fields: [
-          f("title", "Site title"),
-          f("description", "Site description", "textarea"),
+          f("meta.title", "Title"),
+          f("meta.description", "Description", "textarea"),
         ],
       },
     ],
@@ -410,6 +335,35 @@ export const PAGE_EDITORS: PageEditorDef[] = [
 ];
 
 export type LocalizedField = { en: string; ar: string };
+
+const KEY_ALIASES: Record<string, string[]> = {
+  "about.storyTitle": ["story.headline", "storyTitle"],
+  "about.storyBody1": ["story.body1", "storyBody1"],
+  "about.storyBody2": ["story.body2", "storyBody2"],
+  "hero.headline": ["headline"],
+  "hero.subhead": ["subhead", "description"],
+  "contact.subtitle": ["subtitle", "description"],
+  "book.subtitle": ["subtitle", "description"],
+};
+
+function hasText(value: LocalizedField | undefined) {
+  return Boolean(value && (value.en?.trim() || value.ar?.trim()));
+}
+
+export function readStoredField(
+  stored: Record<string, LocalizedField>,
+  key: string
+): LocalizedField | undefined {
+  if (hasText(stored[key])) return stored[key];
+  for (const alias of KEY_ALIASES[key] ?? []) {
+    if (hasText(stored[alias])) return stored[alias];
+  }
+  if (key.includes(".")) {
+    const short = key.slice(key.indexOf(".") + 1);
+    if (hasText(stored[short])) return stored[short];
+  }
+  return undefined;
+}
 
 export function defaultFieldsForEditor(
   editor: PageEditorDef
@@ -422,6 +376,21 @@ export function defaultFieldsForEditor(
     }
   }
   return fields;
+}
+
+export function mergeEditorFields(
+  editor: PageEditorDef,
+  stored: Record<string, Record<string, LocalizedField>>
+): Record<string, LocalizedField> {
+  const merged = defaultFieldsForEditor(editor);
+  for (const section of editor.sections) {
+    const pageFields = fieldsToObject(stored[section.page] ?? {});
+    for (const field of section.fields) {
+      const fromDb = readStoredField(pageFields, field.key);
+      if (hasText(fromDb)) merged[field.key] = fromDb!;
+    }
+  }
+  return merged;
 }
 
 export function groupFieldsByPage(
@@ -440,12 +409,76 @@ export function groupFieldsByPage(
   return grouped;
 }
 
+function isLocalized(value: unknown): value is LocalizedField {
+  if (!value || typeof value !== "object") return false;
+  const record = value as Record<string, unknown>;
+  return typeof record.en === "string" && typeof record.ar === "string";
+}
+
 export function fieldsToObject(
-  fields: Map<string, LocalizedField> | Record<string, LocalizedField> | undefined
+  fields: unknown
 ): Record<string, LocalizedField> {
-  if (!fields) return {};
-  if (fields instanceof Map) return Object.fromEntries(fields.entries());
-  return { ...fields };
+  const out: Record<string, LocalizedField> = {};
+
+  function walk(value: unknown, prefix = "") {
+    if (!value) return;
+    if (value instanceof Map) {
+      for (const [key, nested] of value.entries()) {
+        walk(nested, prefix ? `${prefix}.${String(key)}` : String(key));
+      }
+      return;
+    }
+    if (typeof value !== "object") return;
+    if (isLocalized(value) && prefix) {
+      out[prefix] = { en: value.en, ar: value.ar };
+      return;
+    }
+    for (const [key, nested] of Object.entries(value as Record<string, unknown>)) {
+      if (key === "_id" || key === "__v") continue;
+      walk(nested, prefix ? `${prefix}.${key}` : key);
+    }
+  }
+
+  walk(fields);
+  return out;
+}
+
+export function nestLocalizedFields(
+  flat: Record<string, LocalizedField>
+): Record<string, unknown> {
+  const tree: Record<string, unknown> = {};
+  for (const [path, value] of Object.entries(flat)) {
+    const parts = path.split(".");
+    let cursor = tree;
+    for (let i = 0; i < parts.length - 1; i += 1) {
+      const part = parts[i];
+      const next = cursor[part];
+      if (!next || typeof next !== "object" || isLocalized(next)) {
+        cursor[part] = {};
+      }
+      cursor = cursor[part] as Record<string, unknown>;
+    }
+    cursor[parts[parts.length - 1]] = {
+      en: value.en ?? "",
+      ar: value.ar ?? "",
+    };
+  }
+  return tree;
+}
+
+export function filledPagesFromDb(
+  dbPages: Record<string, Record<string, LocalizedField>>
+): Record<string, Record<string, LocalizedField>> {
+  const pages: Record<string, Record<string, LocalizedField>> = {};
+  for (const [page, defaults] of Object.entries(PAGE_CONTENT_DEFAULTS)) {
+    const stored = fieldsToObject(dbPages[page] ?? {});
+    const merged: Record<string, LocalizedField> = {};
+    for (const key of Object.keys(defaults)) {
+      merged[key] = readStoredField(stored, key) ?? defaults[key];
+    }
+    pages[page] = merged;
+  }
+  return pages;
 }
 
 export type { PageCopy };

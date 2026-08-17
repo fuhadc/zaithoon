@@ -109,8 +109,31 @@ export const PAGE_CONTENT_DEFAULTS: Record<PageKey, PageCopy> = {
   gallery: galleryDefaults,
   faq: ns("faq", ["eyebrow", "title", "body"]),
   blog: ns("blog", ["eyebrow", "title", "body", "readMore", "minRead"]),
-  contact: ns("contact", ["title", "subtitle"]),
-  book: ns("book", ["title", "subtitle"]),
+  contact: ns("contact", [
+    "title",
+    "subtitle",
+    "name",
+    "email",
+    "message",
+    "submit",
+    "success",
+  ]),
+  book: ns("book", [
+    "title",
+    "subtitle",
+    "name",
+    "email",
+    "phone",
+    "doctor",
+    "service",
+    "date",
+    "time",
+    "notes",
+    "submit",
+    "success",
+    "anyDoctor",
+    "anyService",
+  ]),
   footer: {
     ...ns("footer", ["tagline", "rights", "quickLinks", "contact", "follow"]),
     ...ns("nav", [
@@ -124,7 +147,14 @@ export const PAGE_CONTENT_DEFAULTS: Record<PageKey, PageCopy> = {
       "contact",
       "book",
     ]),
-    ...ns("common", ["loading", "back", "whatsappFloat"]),
+    ...ns("common", [
+      "loading",
+      "back",
+      "whatsappFloat",
+      "notFoundTitle",
+      "notFoundBody",
+      "notFoundCta",
+    ]),
   },
   cta: ns("cta", ["title", "body", "book", "contact"]),
   meta: ns("meta", ["title", "description"]),
@@ -148,7 +178,16 @@ export function pickLocale(
   locale: string,
   fallback = ""
 ): string {
-  const value = copy[key];
+  let value: LocalizedString | undefined = copy[key];
+  if (!value && key.includes(".")) {
+    value = copy[key.slice(key.indexOf(".") + 1)];
+  }
+  if (!value && !key.includes(".")) {
+    value = Object.entries(copy).find(([storedKey]) =>
+      storedKey.endsWith(`.${key}`)
+    )?.[1];
+  }
   if (!value) return fallback;
-  return locale === "ar" ? value.ar : value.en;
+  const text = locale === "ar" ? value.ar : value.en;
+  return text || fallback;
 }
