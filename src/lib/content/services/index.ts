@@ -5,10 +5,15 @@ import { allOn4DentalImplantsContent } from "./all-on-4-dental-implants";
 import { clearAlignersContent } from "./clear-aligners";
 import { dentalCrownsContent } from "./dental-crowns";
 import { dentalImplantsContent } from "./dental-implants";
+import { emergencyDentalCareContent } from "./emergency-dental-care";
+import { gumDiseaseTreatmentContent } from "./gum-disease-treatment";
 import { hollywoodSmileContent } from "./hollywood-smile";
+import { metalBracesContent } from "./metal-braces";
+import { pediatricDentistryContent } from "./pediatric-dentistry";
 import { porcelainVeneersContent } from "./porcelain-veneers";
 import { rootCanalTreatmentContent } from "./root-canal-treatment";
 import { smileDesigningContent } from "./smile-designing";
+import { teethScalingPolishingContent } from "./teeth-scaling-polishing";
 import { teethWhiteningContent } from "./teeth-whitening";
 import { wisdomToothRemovalContent } from "./wisdom-tooth-removal";
 
@@ -22,10 +27,15 @@ export const serviceLongForm: Record<string, LongFormContent> = {
   "clear-aligners": clearAlignersContent,
   "dental-crowns": dentalCrownsContent,
   "dental-implants": dentalImplantsContent,
+  "emergency-dental-care": emergencyDentalCareContent,
+  "gum-disease-treatment": gumDiseaseTreatmentContent,
   "hollywood-smile": hollywoodSmileContent,
+  "metal-braces": metalBracesContent,
+  "pediatric-dentistry": pediatricDentistryContent,
   "porcelain-veneers": porcelainVeneersContent,
   "root-canal-treatment": rootCanalTreatmentContent,
   "smile-designing": smileDesigningContent,
+  "teeth-scaling-polishing": teethScalingPolishingContent,
   "teeth-whitening": teethWhiteningContent,
   "wisdom-tooth-removal": wisdomToothRemovalContent,
 };
