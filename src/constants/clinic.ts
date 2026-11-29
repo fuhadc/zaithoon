@@ -11,24 +11,25 @@ export const CLINIC = {
     logoFull: "/images/brand/logo-full.png",
     logoFullDark: "/images/brand/logo-full-dark.png",
   },
-  phone: "+971500000000",
-  phoneDisplay: "+971 50 000 0000",
-  whatsapp: "971500000000",
-  email: "hello@zaytoondental.com",
+  phone: "+96892800161",
+  phoneDisplay: "+968 9280 0161",
+  whatsapp: "96892800161",
+  email: "zaytoondental@gmail.com",
   address: {
-    en: "Zaytoon Dental & Orthodontic Center, Premium Medical District",
-    ar: "مركز زيتون لطب الأسنان والتقويم، الحي الطبي الفاخر",
+    en: "Al Amerat - Al Ghubra Road, Muscat, Oman",
+    ar: "مركز زيتون لطب الأسنان والتقويم، طريق العامرات - الغبرة، مسقط، عمان",
   },
   city: {
-    en: "Dubai, UAE",
-    ar: "دبي، الإمارات",
+    en: "Al Amerat, Muscat, Oman",
+    ar: "العامرات، مسقط، عمان",
   },
   hours: {
-    en: "Sat–Thu 9:00 AM – 9:00 PM · Fri 2:00 PM – 9:00 PM",
-    ar: "السبت–الخميس ٩ ص – ٩ م · الجمعة ٢ م – ٩ م",
+    en: "Sat–Thu 9:00 AM – 1:00 PM, 4:30 PM – 9:00 PM · Friday Closed",
+    ar: "السبت–الخميس ٩:٠٠ ص – ١:٠٠ م، ٤:٣٠ م – ٩:٠٠ م · الجمعة مغلق",
   },
   mapEmbedUrl:
-    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3609.5!2d55.27!3d25.20!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjXCsDEyJzAwLjAiTiA1NcKwMTYnMTIuMCJF!5e0!3m2!1sen!2sae!4v1700000000000",
+    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3658.610680968461!2d58.4876339!3d23.510528400000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e91fbac59ab17db%3A0x85d9236a9276627f!2sZaytoon%20Dental%20Clinic%20And%20Orthodontic%20Center%20L%20L%20C!5e0!3m2!1sen!2som!4v1787726868076!5m2!1sen!2som",
+  mapDirectionsUrl: "https://maps.app.goo.gl/bDH8mo55CoaTQuoe8",
   social: {
     instagram: "https://instagram.com/zaytoondental",
     facebook: "https://facebook.com/zaytoondental",
@@ -40,9 +41,9 @@ export const CLINIC = {
 export const NAV_LINKS = [
   { href: "/about", key: "about" },
   { href: "/services", key: "services" },
+  { href: "/technology", key: "technology" },
   { href: "/doctors", key: "doctors" },
   { href: "/gallery", key: "gallery" },
   { href: "/blog", key: "blog" },
-  { href: "/faq", key: "faq" },
   { href: "/contact", key: "contact" },
 ] as const;

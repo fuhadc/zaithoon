@@ -7,6 +7,7 @@ import type {
   Service,
   Testimonial,
 } from "@/types";
+import { orthodonticsContent } from "./services/orthodontics";
 
 export const doctors: Doctor[] = [
   {
@@ -94,18 +95,7 @@ export const services: Service[] = [
     image: "/images/tech/intraoral-3d-scanner.jpg",
     featured: true,
     category: "orthodontics",
-    faqs: [
-      {
-        question: {
-          en: "Are clear aligners right for me?",
-          ar: "هل التقويم الشفاف مناسب لي؟",
-        },
-        answer: {
-          en: "Most mild to moderate cases are ideal candidates. We assess digitally during your consultation.",
-          ar: "معظم الحالات الخفيفة إلى المتوسطة مرشحة مثالية. نقيّم ذلك رقمياً أثناء الاستشارة.",
-        },
-      },
-    ],
+    ...orthodonticsContent,
   },
   {
     id: "2",

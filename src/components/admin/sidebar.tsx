@@ -20,6 +20,7 @@ import {
   MessageSquareQuote,
   Images,
   Columns2,
+  ScanLine,
 } from "lucide-react";
 import { Logo } from "@/components/brand/logo";
 import { cn } from "@/lib/utils";
@@ -31,6 +32,7 @@ const links = [
   { href: "/admin/settings", label: "Settings", icon: Settings },
   { href: "/admin/doctors", label: "Doctors", icon: Stethoscope },
   { href: "/admin/services", label: "Services", icon: BriefcaseMedical },
+  { href: "/admin/technology", label: "Technology", icon: ScanLine },
   { href: "/admin/blogs", label: "Blog", icon: FileText },
   { href: "/admin/faqs", label: "FAQs", icon: HelpCircle },
   { href: "/admin/testimonials", label: "Testimonials", icon: MessageSquareQuote },

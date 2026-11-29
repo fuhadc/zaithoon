@@ -26,7 +26,7 @@ export async function LocationSection() {
               <p className="text-xs tracking-[0.25em] text-gold uppercase">
                 {pickLocale(copy, "location.address", locale)}
               </p>
-              <p className="mt-2 leading-relaxed text-foreground">
+              <p className="mt-2 whitespace-pre-line leading-relaxed text-foreground">
                 {isAr ? settings.address.ar : settings.address.en}
               </p>
               <p className="mt-1 text-muted">
@@ -37,16 +37,28 @@ export async function LocationSection() {
               <p className="text-xs tracking-[0.25em] text-gold uppercase">
                 {pickLocale(copy, "location.hours", locale)}
               </p>
-              <p className="mt-2 leading-relaxed text-foreground">
+              <p className="mt-2 whitespace-pre-line leading-relaxed text-foreground">
                 {isAr ? settings.hours.ar : settings.hours.en}
               </p>
             </div>
-            <a
-              href={`tel:${settings.phone}`}
-              className="inline-block text-foreground transition hover:text-gold"
-            >
-              {settings.phoneDisplay}
-            </a>
+            <div className="flex flex-wrap items-center gap-4 pt-2">
+              <a
+                href={`tel:${settings.phone}`}
+                className="inline-block text-foreground transition hover:text-gold"
+              >
+                {settings.phoneDisplay}
+              </a>
+              <span className="text-muted/60">·</span>
+              <a
+                href="https://maps.app.goo.gl/bDH8mo55CoaTQuoe8"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 font-medium text-gold transition hover:underline"
+              >
+                <span>{isAr ? "الاتجاهات على الخريطة" : "Get Directions"}</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
           </div>
         </Reveal>
 

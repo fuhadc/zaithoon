@@ -29,7 +29,43 @@ export interface Service {
   image: string;
   featured: boolean;
   category: "orthodontics" | "implants" | "cosmetic" | "general" | "pediatric";
-  faqs?: { question: LocalizedString; answer: LocalizedString }[];
+  /** Short "at a glance" summary shown near the top of the service page. */
+  summary?: LocalizedString;
+  /** Quick facts shown in the summary card, e.g. "Best age to start". */
+  facts?: ServiceFact[];
+  /** Long-form content, one entry per heading. Body: blank line = new paragraph, "- " = bullet, **bold**. */
+  sections?: ServiceSection[];
+  faqs?: ServiceFaq[];
+}
+
+export interface Technology {
+  id: string;
+  slug: string;
+  name: LocalizedString;
+  shortDescription: LocalizedString;
+  description: LocalizedString;
+  image: string;
+  featured: boolean;
+  order?: number;
+  summary?: LocalizedString;
+  facts?: ServiceFact[];
+  sections?: ServiceSection[];
+  faqs?: ServiceFaq[];
+}
+
+export interface ServiceFact {
+  label: LocalizedString;
+  value: LocalizedString;
+}
+
+export interface ServiceSection {
+  heading: LocalizedString;
+  body: LocalizedString;
+}
+
+export interface ServiceFaq {
+  question: LocalizedString;
+  answer: LocalizedString;
 }
 
 export interface Testimonial {

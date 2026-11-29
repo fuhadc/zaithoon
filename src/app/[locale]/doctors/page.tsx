@@ -45,7 +45,7 @@ export default async function DoctorsPage({
           {doctors.map((doctor) => (
             <Link
               key={doctor.id}
-              href={`/doctors/${doctor.slug}`}
+              href={`/doctors/${encodeURIComponent(doctor.slug)}`}
               className="group"
             >
               <div className="relative aspect-[3/4] overflow-hidden rounded-[1.75rem]">

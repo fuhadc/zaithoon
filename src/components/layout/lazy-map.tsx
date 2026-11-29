@@ -2,9 +2,17 @@
 
 import { useEffect, useRef, useState } from "react";
 
+function sanitizeMapUrl(raw: string): string {
+  if (!raw) return "";
+  const match = raw.match(/src=["']([^"']+)["']/);
+  if (match) return match[1];
+  return raw.trim();
+}
+
 export function LazyMapEmbed({ mapEmbedUrl }: { mapEmbedUrl: string }) {
   const ref = useRef<HTMLDivElement>(null);
   const [show, setShow] = useState(false);
+  const cleanUrl = sanitizeMapUrl(mapEmbedUrl);
 
   useEffect(() => {
     const el = ref.current;
@@ -33,12 +41,13 @@ export function LazyMapEmbed({ mapEmbedUrl }: { mapEmbedUrl: string }) {
       ref={ref}
       className="h-80 w-full bg-soft-beige/40 lg:h-[420px]"
     >
-      {show ? (
+      {show && cleanUrl ? (
         <iframe
           title="Zaytoon Dental location"
-          src={mapEmbedUrl}
-          className="h-full w-full grayscale-[30%] contrast-110"
+          src={cleanUrl}
+          className="h-full w-full grayscale-[15%] contrast-105 border-0"
           loading="lazy"
+          allowFullScreen
           referrerPolicy="no-referrer-when-downgrade"
         />
       ) : null}

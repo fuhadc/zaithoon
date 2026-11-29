@@ -3,6 +3,8 @@ import { connectDB } from "../src/lib/db/mongoose";
 import { User } from "../src/models/User";
 import { Doctor } from "../src/models/Doctor";
 import { Service } from "../src/models/Service";
+import { Technology } from "../src/models/Technology";
+import { technologies } from "../src/lib/content/technology";
 import { Blog } from "../src/models/Blog";
 import { SiteSettings } from "../src/models/SiteSettings";
 import { PageContent, PAGE_KEYS } from "../src/models/PageContent";
@@ -45,8 +47,14 @@ function siteSettingsDefaults() {
 async function seed() {
   await connectDB();
 
-  const email = process.env.SEED_ADMIN_EMAIL ?? "admin@zaytoondental.com";
-  const password = process.env.SEED_ADMIN_PASSWORD ?? "ZaytoonAdmin123!";
+  const email =
+    process.env.ADMIN_EMAIL ??
+    process.env.SEED_ADMIN_EMAIL ??
+    "admin@zaytoondental.com";
+  const password =
+    process.env.ADMIN_PASSWORD ??
+    process.env.SEED_ADMIN_PASSWORD ??
+    "ZaytoonAdmin123!";
 
   const existing = await User.findOne({ email });
   if (!existing) {
@@ -90,6 +98,10 @@ async function seed() {
         name: s.name,
         shortDescription: s.shortDescription,
         description: s.description,
+        summary: s.summary,
+        facts: s.facts ?? [],
+        sections: s.sections ?? [],
+        faqs: s.faqs ?? [],
         duration: s.duration,
         image: s.image,
         featured: s.featured,
@@ -100,6 +112,28 @@ async function seed() {
     );
   }
   console.log(`✓ Services seeded (${services.length})`);
+
+  for (const t of technologies) {
+    await Technology.findOneAndUpdate(
+      { slug: t.slug },
+      {
+        slug: t.slug,
+        name: t.name,
+        shortDescription: t.shortDescription,
+        description: t.description,
+        image: t.image,
+        featured: t.featured,
+        order: t.order ?? 0,
+        summary: t.summary,
+        facts: t.facts ?? [],
+        sections: t.sections ?? [],
+        faqs: t.faqs ?? [],
+        isActive: true,
+      },
+      { upsert: true, returnDocument: "after" }
+    );
+  }
+  console.log(`✓ Technology seeded (${technologies.length})`);
 
   for (const p of blogPosts) {
     await Blog.findOneAndUpdate(

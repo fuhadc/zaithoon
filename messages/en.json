@@ -6,6 +6,7 @@
   "nav": {
     "about": "About",
     "services": "Services",
+    "technology": "Technology",
     "doctors": "Doctors",
     "gallery": "Gallery",
     "blog": "Journal",
@@ -54,7 +55,19 @@
     "body": "Core services of the practice, planned carefully and explained clearly.",
     "viewAll": "All services",
     "learnMore": "Learn more",
-    "duration": "Duration"
+    "duration": "Duration",
+    "atAGlance": "At a glance",
+    "onThisPage": "On this page",
+    "readGuide": "Read the full guide",
+    "faqEyebrow": "FAQ",
+    "faqTitle": "Questions about {name}",
+    "faqBody": "Straight answers to what patients ask us most. Can't see yours? Message us and we'll help."
+  },
+  "technology": {
+    "eyebrow": "Technology",
+    "title": "The technology behind your care",
+    "body": "The equipment we use to diagnose clearly, plan precisely and keep treatment comfortable.",
+    "learnMore": "Learn more"
   },
   "beforeAfter": {
     "eyebrow": "Results",

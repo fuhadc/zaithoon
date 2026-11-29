@@ -1,6 +1,7 @@
 export { User } from "./User";
 export { Doctor } from "./Doctor";
 export { Service } from "./Service";
+export { Technology } from "./Technology";
 export { Appointment } from "./Appointment";
 export { Blog } from "./Blog";
 export { Media } from "./Media";

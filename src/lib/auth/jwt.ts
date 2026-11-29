@@ -10,13 +10,17 @@ export interface JwtPayload {
 
 function accessSecret() {
   return new TextEncoder().encode(
-    process.env.JWT_ACCESS_SECRET ?? "dev_access_secret_min_32_characters!!"
+    process.env.JWT_ACCESS_SECRET ??
+      process.env.AUTH_SECRET ??
+      "dev_access_secret_min_32_characters!!"
   );
 }
 
 function refreshSecret() {
   return new TextEncoder().encode(
-    process.env.JWT_REFRESH_SECRET ?? "dev_refresh_secret_min_32_characters!"
+    process.env.JWT_REFRESH_SECRET ??
+      process.env.AUTH_SECRET ??
+      "dev_refresh_secret_min_32_characters!"
   );
 }
 

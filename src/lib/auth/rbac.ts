@@ -14,6 +14,7 @@ export const ROLE_PERMISSIONS: Record<Role, string[]> = {
   editor: [
     "blogs:*",
     "services:*",
+    "technology:*",
     "doctors:read",
     "gallery:*",
     "media:*",
@@ -28,6 +29,7 @@ export const ROLE_PERMISSIONS: Record<Role, string[]> = {
     "contacts:*",
     "doctors:read",
     "services:read",
+    "technology:read",
     "media:read",
   ],
 };

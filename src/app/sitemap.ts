@@ -1,5 +1,6 @@
 import { CLINIC } from "@/constants/clinic";
 import { blogPosts, doctors, services } from "@/lib/content";
+import { technologies } from "@/lib/content/technology";
 import type { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -9,10 +10,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "",
     "/about",
     "/services",
+    "/technology",
     "/doctors",
     "/gallery",
     "/blog",
-    "/faq",
     "/contact",
     "/book",
   ];
@@ -32,8 +33,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     }));
 
+    const technologyEntries = technologies.map((t) => ({
+      url: `${base}/${locale}/technology/${t.slug}`,
+      lastModified: new Date(),
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
+    }));
+
     const doctorEntries = doctors.map((d) => ({
-      url: `${base}/${locale}/doctors/${d.slug}`,
+      url: `${base}/${locale}/doctors/${encodeURIComponent(d.slug)}`,
       lastModified: new Date(),
       changeFrequency: "monthly" as const,
       priority: 0.8,
@@ -46,6 +54,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.6,
     }));
 
-    return [...staticEntries, ...serviceEntries, ...doctorEntries, ...blogEntries];
+    return [...staticEntries, ...serviceEntries, ...technologyEntries, ...doctorEntries, ...blogEntries];
   });
 }

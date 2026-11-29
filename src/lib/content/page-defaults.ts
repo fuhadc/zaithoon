@@ -98,6 +98,7 @@ export const PAGE_CONTENT_DEFAULTS: Record<PageKey, PageCopy> = {
     "learnMore",
     "duration",
   ]),
+  technology: ns("technology", ["eyebrow", "title", "body", "learnMore"]),
   doctors: ns("doctors", [
     "eyebrow",
     "title",
@@ -140,6 +141,7 @@ export const PAGE_CONTENT_DEFAULTS: Record<PageKey, PageCopy> = {
       "home",
       "about",
       "services",
+      "technology",
       "doctors",
       "gallery",
       "blog",

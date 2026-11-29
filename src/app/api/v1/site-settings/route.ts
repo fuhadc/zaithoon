@@ -31,6 +31,12 @@ const settingsSchema = z.object({
   }),
 });
 
+function extractMapUrl(input: string): string {
+  if (!input) return "";
+  const match = input.match(/src=["']([^"']+)["']/);
+  return match ? match[1] : input.trim();
+}
+
 function defaults() {
   return {
     key: "default",
@@ -77,7 +83,13 @@ export async function PATCH(req: NextRequest) {
   await connectDB();
   const doc = await SiteSettings.findOneAndUpdate(
     { key: "default" },
-    { $set: { ...parsed.data, key: "default" } },
+    {
+      $set: {
+        ...parsed.data,
+        mapEmbedUrl: extractMapUrl(parsed.data.mapEmbedUrl),
+        key: "default",
+      },
+    },
     { upsert: true, new: true }
   );
   revalidatePublicContent(["site-settings"]);

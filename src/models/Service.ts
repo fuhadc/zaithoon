@@ -8,12 +8,38 @@ const LocalizedSchema = new Schema(
   { _id: false }
 );
 
+const LooseLocalizedSchema = new Schema(
+  { en: { type: String, default: "" }, ar: { type: String, default: "" } },
+  { _id: false }
+);
+
+const ServiceFactSchema = new Schema(
+  { label: LooseLocalizedSchema, value: LooseLocalizedSchema },
+  { _id: false }
+);
+
+const ServiceSectionSchema = new Schema(
+  { heading: LooseLocalizedSchema, body: LooseLocalizedSchema },
+  { _id: false }
+);
+
+const ServiceFaqSchema = new Schema(
+  { question: LooseLocalizedSchema, answer: LooseLocalizedSchema },
+  { _id: false }
+);
+
+type Loc = { en: string; ar: string };
+
 export interface IService {
   _id: mongoose.Types.ObjectId;
   slug: string;
   name: { en: string; ar: string };
   shortDescription: { en: string; ar: string };
   description: { en: string; ar: string };
+  summary?: Loc;
+  facts?: { label: Loc; value: Loc }[];
+  sections?: { heading: Loc; body: Loc }[];
+  faqs?: { question: Loc; answer: Loc }[];
   duration: string;
   price?: number;
   image: string;
@@ -30,6 +56,10 @@ const ServiceSchema = new Schema<IService>(
     name: { type: LocalizedSchema, required: true },
     shortDescription: { type: LocalizedSchema, required: true },
     description: { type: LocalizedSchema, required: true },
+    summary: { type: LooseLocalizedSchema, default: undefined },
+    facts: { type: [ServiceFactSchema], default: [] },
+    sections: { type: [ServiceSectionSchema], default: [] },
+    faqs: { type: [ServiceFaqSchema], default: [] },
     duration: String,
     price: Number,
     image: { type: String, required: true },

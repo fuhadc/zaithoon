@@ -11,6 +11,7 @@ import {
 } from "@/components/ui/accordion";
 import { Reveal } from "@/components/motion/reveal";
 import type { FaqItem } from "@/types";
+import { cn } from "@/lib/utils";
 
 export type FaqSectionCopy = {
   eyebrow: string;
@@ -22,7 +23,9 @@ export function FaqSection({
   limit,
   copy,
   items,
+  className,
 }: {
+  className?: string;
   limit?: number;
   copy: FaqSectionCopy;
   items: FaqItem[];
@@ -31,7 +34,10 @@ export function FaqSection({
   const list = limit ? items.slice(0, limit) : items;
 
   return (
-    <section className="content-visibility-auto bg-background py-24 lg:py-32">
+    <section
+      id="faq"
+      className={cn("content-visibility-auto bg-background py-24 lg:py-32", className)}
+    >
       <div className="mx-auto grid max-w-7xl gap-12 px-6 lg:grid-cols-12 lg:px-8">
         <Reveal className="lg:col-span-5">
           <SectionHeader

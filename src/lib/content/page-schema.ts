@@ -142,6 +142,22 @@ export const PAGE_EDITORS: PageEditorDef[] = [
     ],
   },
   {
+    id: "technology",
+    label: "Technology",
+    description: "Technology page heading.",
+    sections: [
+      {
+        id: "technology-page",
+        label: "Page heading",
+        page: "technology",
+        fields: [
+          ...headingFields("technology"),
+          f("technology.learnMore", "Learn more"),
+        ],
+      },
+    ],
+  },
+  {
     id: "doctors",
     label: "Doctors",
     description: "Doctors page heading.",
@@ -169,19 +185,6 @@ export const PAGE_EDITORS: PageEditorDef[] = [
         label: "Page heading",
         page: "gallery",
         fields: headingFields("gallery"),
-      },
-    ],
-  },
-  {
-    id: "faq",
-    label: "FAQ",
-    description: "FAQ page heading.",
-    sections: [
-      {
-        id: "faq-page",
-        label: "Page heading",
-        page: "faq",
-        fields: headingFields("faq"),
       },
     ],
   },
@@ -294,10 +297,10 @@ export const PAGE_EDITORS: PageEditorDef[] = [
           f("nav.home", "Home"),
           f("nav.about", "About"),
           f("nav.services", "Services"),
+          f("nav.technology", "Technology"),
           f("nav.doctors", "Doctors"),
           f("nav.gallery", "Gallery"),
           f("nav.blog", "Journal"),
-          f("nav.faq", "FAQ"),
           f("nav.contact", "Contact"),
           f("nav.book", "Book"),
         ],

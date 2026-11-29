@@ -2,16 +2,29 @@ import { NextRequest } from "next/server";
 import { z } from "zod";
 import { connectDB } from "@/lib/db/mongoose";
 import { Service } from "@/models/Service";
+import { MAX_FAQS, MAX_SECTIONS } from "@/constants/service-limits";
 import { jsonError, jsonOk, parsePagination } from "@/lib/api/response";
 import { isResponse, requireAuth } from "@/lib/auth/api-guard";
 
 const localized = z.object({ en: z.string().min(1), ar: z.string().min(1) });
+
+const looseLocalized = z.object({ en: z.string().default(""), ar: z.string().default("") });
 
 const serviceSchema = z.object({
   slug: z.string().min(1),
   name: localized,
   shortDescription: localized,
   description: localized,
+  summary: looseLocalized.optional(),
+  facts: z.array(z.object({ label: looseLocalized, value: looseLocalized })).default([]),
+  sections: z
+    .array(z.object({ heading: looseLocalized, body: looseLocalized }))
+    .max(MAX_SECTIONS)
+    .default([]),
+  faqs: z
+    .array(z.object({ question: looseLocalized, answer: looseLocalized }))
+    .max(MAX_FAQS)
+    .default([]),
   duration: z.string().default(""),
   price: z.number().optional(),
   image: z.string().min(1),

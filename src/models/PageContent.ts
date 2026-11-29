@@ -4,6 +4,7 @@ export const PAGE_KEYS = [
   "home",
   "about",
   "services",
+  "technology",
   "doctors",
   "gallery",
   "faq",

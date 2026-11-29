@@ -27,7 +27,7 @@ export async function TeamSection() {
         <Stagger className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
           {doctors.map((doctor) => (
             <StaggerItem key={doctor.id}>
-              <Link href={`/doctors/${doctor.slug}`} className="group block">
+              <Link href={`/doctors/${encodeURIComponent(doctor.slug)}`} className="group block">
                 <div className="relative aspect-[3/4] overflow-hidden rounded-2xl">
                   <Image
                     src={doctor.image}

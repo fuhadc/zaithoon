@@ -2,6 +2,8 @@ import { unstable_cache } from "next/cache";
 import { tryConnectDB } from "@/lib/db/mongoose";
 import { Doctor } from "@/models/Doctor";
 import { Service } from "@/models/Service";
+import { Technology } from "@/models/Technology";
+import { technologies as seedTechnologies } from "@/lib/content/technology";
 import { Blog } from "@/models/Blog";
 import { SiteSettings } from "@/models/SiteSettings";
 import { PageContent, PAGE_KEYS, type PageKey } from "@/models/PageContent";
@@ -29,6 +31,7 @@ import type {
   GalleryItem as GalleryItemType,
   PageCopy,
   Service as ServiceType,
+  Technology as TechnologyType,
   SiteSettingsData,
   Testimonial as TestimonialType,
 } from "@/types";
@@ -49,6 +52,11 @@ function mapDoctor(doc: Record<string, unknown>): DoctorType {
   };
 }
 
+function hasText(v: unknown) {
+  const o = v as { en?: string; ar?: string } | undefined;
+  return Boolean(o && (o.en?.trim() || o.ar?.trim()));
+}
+
 function mapService(doc: Record<string, unknown>): ServiceType {
   return {
     id: String(doc._id ?? doc.id),
@@ -60,6 +68,10 @@ function mapService(doc: Record<string, unknown>): ServiceType {
     image: String(doc.image),
     featured: Boolean(doc.featured),
     category: doc.category as ServiceType["category"],
+    summary: hasText(doc.summary) ? (doc.summary as ServiceType["summary"]) : undefined,
+    facts: (doc.facts as ServiceType["facts"]) ?? [],
+    sections: (doc.sections as ServiceType["sections"]) ?? [],
+    faqs: (doc.faqs as ServiceType["faqs"]) ?? [],
   };
 }
 
@@ -226,6 +238,15 @@ export async function getBeforeAfter(): Promise<BeforeAfterItem[]> {
   }));
 }
 
+function slugify(text: string): string {
+  return text
+    .toLowerCase()
+    .trim()
+    .replace(/[^\w\s-]/g, "")
+    .replace(/[\s_-]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+}
+
 export async function getDoctors(): Promise<DoctorType[]> {
   const db = await tryConnectDB();
   if (!db) return seedDoctors;
@@ -233,13 +254,72 @@ export async function getDoctors(): Promise<DoctorType[]> {
   return items.length ? items.map((d) => mapDoctor(d as Record<string, unknown>)) : seedDoctors;
 }
 
-export async function getDoctorBySlug(slug: string) {
+export async function getDoctorBySlug(rawSlug: string) {
+  let decoded = rawSlug;
+  try {
+    decoded = decodeURIComponent(rawSlug);
+  } catch {}
+
+  const candidates = Array.from(
+    new Set([rawSlug, decoded, rawSlug.toLowerCase(), decoded.toLowerCase()])
+  );
+
   const db = await tryConnectDB();
-  if (!db) return seedDoctors.find((d) => d.slug === slug);
-  const doc = await Doctor.findOne({ slug, isActive: true }).lean();
-  return doc
-    ? mapDoctor(doc as Record<string, unknown>)
-    : seedDoctors.find((d) => d.slug === slug);
+  if (!db) {
+    return (
+      seedDoctors.find(
+        (d) =>
+          candidates.includes(d.slug) ||
+          candidates.includes(d.slug.toLowerCase()) ||
+          slugify(d.slug) === slugify(rawSlug) ||
+          slugify(d.slug) === slugify(decoded)
+      ) ?? null
+    );
+  }
+
+  // 1. Direct match on candidates
+  let doc = await Doctor.findOne({
+    slug: { $in: candidates },
+    isActive: true,
+  }).lean();
+  if (doc) return mapDoctor(doc as Record<string, unknown>);
+
+  // 2. Case-insensitive exact regex match on decoded & raw
+  const escapedDecoded = decoded.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  doc = await Doctor.findOne({
+    slug: { $regex: new RegExp(`^${escapedDecoded}$`, "i") },
+    isActive: true,
+  }).lean();
+  if (doc) return mapDoctor(doc as Record<string, unknown>);
+
+  // 3. Fallback: match any active doctor by normalized slug or English/Arabic name
+  const allDocs = await Doctor.find({ isActive: true }).lean();
+  const matched = allDocs.find((d) => {
+    const s = String(d.slug || "");
+    const nameEn = String((d.name as { en?: string })?.en || "");
+    const nameAr = String((d.name as { ar?: string })?.ar || "");
+    return (
+      slugify(s) === slugify(rawSlug) ||
+      slugify(s) === slugify(decoded) ||
+      slugify(nameEn) === slugify(rawSlug) ||
+      slugify(nameEn) === slugify(decoded) ||
+      s.toLowerCase() === decoded.toLowerCase() ||
+      nameEn.toLowerCase() === decoded.toLowerCase() ||
+      nameAr === decoded
+    );
+  });
+  if (matched) return mapDoctor(matched as Record<string, unknown>);
+
+  // 4. Fallback to seed doctors
+  return (
+    seedDoctors.find(
+      (d) =>
+        candidates.includes(d.slug) ||
+        candidates.includes(d.slug.toLowerCase()) ||
+        slugify(d.slug) === slugify(rawSlug) ||
+        slugify(d.slug) === slugify(decoded)
+    ) ?? null
+  );
 }
 
 export async function getServices(): Promise<ServiceType[]> {
@@ -249,13 +329,47 @@ export async function getServices(): Promise<ServiceType[]> {
   return items.length ? items.map((s) => mapService(s as Record<string, unknown>)) : seedServices;
 }
 
-export async function getServiceBySlug(slug: string) {
+export async function getServiceBySlug(rawSlug: string) {
+  let decoded = rawSlug;
+  try {
+    decoded = decodeURIComponent(rawSlug);
+  } catch {}
+  const candidates = Array.from(
+    new Set([rawSlug, decoded, rawSlug.toLowerCase(), decoded.toLowerCase()])
+  );
+  const seed = seedServices.find(
+    (s) =>
+      candidates.includes(s.slug) ||
+      candidates.includes(s.slug.toLowerCase()) ||
+      slugify(s.slug) === slugify(rawSlug) ||
+      slugify(s.slug) === slugify(decoded)
+  );
   const db = await tryConnectDB();
-  if (!db) return seedServices.find((s) => s.slug === slug);
-  const doc = await Service.findOne({ slug, isActive: true }).lean();
-  return doc
-    ? mapService(doc as Record<string, unknown>)
-    : seedServices.find((s) => s.slug === slug);
+  if (!db) return seed;
+  let doc = await Service.findOne({
+    slug: { $in: candidates },
+    isActive: true,
+  }).lean();
+  if (!doc) {
+    const escapedDecoded = decoded.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    doc = await Service.findOne({
+      slug: { $regex: new RegExp(`^${escapedDecoded}$`, "i") },
+      isActive: true,
+    }).lean();
+  }
+  if (!doc) return seed;
+  const mapped = mapService(doc as Record<string, unknown>);
+  // Until long-form content is entered in the admin, fall back to the built-in copy.
+  if (seed && !mapped.sections?.length) {
+    return {
+      ...mapped,
+      summary: mapped.summary ?? seed.summary,
+      facts: mapped.facts?.length ? mapped.facts : seed.facts,
+      sections: seed.sections,
+      faqs: mapped.faqs?.length ? mapped.faqs : seed.faqs,
+    };
+  }
+  return mapped;
 }
 
 export async function getPublishedPosts(): Promise<BlogPost[]> {
@@ -269,11 +383,103 @@ export async function getPublishedPosts(): Promise<BlogPost[]> {
     : seedPosts;
 }
 
-export async function getPostBySlug(slug: string) {
+export async function getPostBySlug(rawSlug: string) {
+  let decoded = rawSlug;
+  try {
+    decoded = decodeURIComponent(rawSlug);
+  } catch {}
+  const candidates = Array.from(
+    new Set([rawSlug, decoded, rawSlug.toLowerCase(), decoded.toLowerCase()])
+  );
+  const seed = seedPosts.find(
+    (p) =>
+      candidates.includes(p.slug) ||
+      candidates.includes(p.slug.toLowerCase()) ||
+      slugify(p.slug) === slugify(rawSlug) ||
+      slugify(p.slug) === slugify(decoded)
+  );
   const db = await tryConnectDB();
-  if (!db) return seedPosts.find((p) => p.slug === slug);
-  const doc = await Blog.findOne({ slug, status: "published" }).lean();
+  if (!db) return seed;
+  let doc = await Blog.findOne({
+    slug: { $in: candidates },
+    status: "published",
+  }).lean();
+  if (!doc) {
+    const escapedDecoded = decoded.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    doc = await Blog.findOne({
+      slug: { $regex: new RegExp(`^${escapedDecoded}$`, "i") },
+      status: "published",
+    }).lean();
+  }
   return doc
     ? mapPost(doc as Record<string, unknown>)
-    : seedPosts.find((p) => p.slug === slug);
+    : seed;
+}
+
+function mapTechnology(doc: Record<string, unknown>): TechnologyType {
+  return {
+    id: String(doc._id ?? doc.id),
+    slug: String(doc.slug),
+    name: doc.name as TechnologyType["name"],
+    shortDescription: doc.shortDescription as TechnologyType["shortDescription"],
+    description: doc.description as TechnologyType["description"],
+    image: String(doc.image),
+    featured: Boolean(doc.featured),
+    order: Number(doc.order ?? 0),
+    summary: hasText(doc.summary) ? (doc.summary as TechnologyType["summary"]) : undefined,
+    facts: (doc.facts as TechnologyType["facts"]) ?? [],
+    sections: (doc.sections as TechnologyType["sections"]) ?? [],
+    faqs: (doc.faqs as TechnologyType["faqs"]) ?? [],
+  };
+}
+
+export async function getTechnologies(): Promise<TechnologyType[]> {
+  const db = await tryConnectDB();
+  if (!db) return seedTechnologies;
+  const items = await Technology.find({ isActive: true }).sort("order").lean();
+  return items.length
+    ? items.map((t) => mapTechnology(t as Record<string, unknown>))
+    : seedTechnologies;
+}
+
+export async function getTechnologyBySlug(rawSlug: string) {
+  let decoded = rawSlug;
+  try {
+    decoded = decodeURIComponent(rawSlug);
+  } catch {}
+  const candidates = Array.from(
+    new Set([rawSlug, decoded, rawSlug.toLowerCase(), decoded.toLowerCase()])
+  );
+  const seed = seedTechnologies.find(
+    (t) =>
+      candidates.includes(t.slug) ||
+      candidates.includes(t.slug.toLowerCase()) ||
+      slugify(t.slug) === slugify(rawSlug) ||
+      slugify(t.slug) === slugify(decoded)
+  );
+  const db = await tryConnectDB();
+  if (!db) return seed;
+  let doc = await Technology.findOne({
+    slug: { $in: candidates },
+    isActive: true,
+  }).lean();
+  if (!doc) {
+    const escapedDecoded = decoded.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    doc = await Technology.findOne({
+      slug: { $regex: new RegExp(`^${escapedDecoded}$`, "i") },
+      isActive: true,
+    }).lean();
+  }
+  if (!doc) return seed;
+  const mapped = mapTechnology(doc as Record<string, unknown>);
+  if (seed && !mapped.sections?.length) {
+    return {
+      ...mapped,
+      summary: mapped.summary ?? seed.summary,
+      facts: mapped.facts?.length ? mapped.facts : seed.facts,
+      sections: seed.sections,
+      faqs: mapped.faqs?.length ? mapped.faqs : seed.faqs,
+    };
+  }
+  return mapped;
 }
