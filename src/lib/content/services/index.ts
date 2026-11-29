@@ -2,15 +2,20 @@ import type { Service } from "@/types";
 import type { LongFormContent } from "./types";
 import { orthodonticsContent } from "./orthodontics";
 import { allOn4DentalImplantsContent } from "./all-on-4-dental-implants";
+import { ceramicBracesContent } from "./ceramic-braces";
 import { clearAlignersContent } from "./clear-aligners";
+import { dentalBridgesContent } from "./dental-bridges";
 import { dentalCrownsContent } from "./dental-crowns";
 import { dentalImplantsContent } from "./dental-implants";
+import { denturesContent } from "./dentures";
+import { earlyOrthodonticTreatmentContent } from "./early-orthodontic-treatment";
 import { emergencyDentalCareContent } from "./emergency-dental-care";
 import { gumDiseaseTreatmentContent } from "./gum-disease-treatment";
 import { hollywoodSmileContent } from "./hollywood-smile";
 import { metalBracesContent } from "./metal-braces";
 import { pediatricDentistryContent } from "./pediatric-dentistry";
 import { porcelainVeneersContent } from "./porcelain-veneers";
+import { retainersContent } from "./retainers";
 import { rootCanalTreatmentContent } from "./root-canal-treatment";
 import { smileDesigningContent } from "./smile-designing";
 import { teethScalingPolishingContent } from "./teeth-scaling-polishing";
@@ -24,15 +29,20 @@ import { wisdomToothRemovalContent } from "./wisdom-tooth-removal";
 export const serviceLongForm: Record<string, LongFormContent> = {
   orthodontics: orthodonticsContent,
   "all-on-4-dental-implants": allOn4DentalImplantsContent,
+  "ceramic-braces": ceramicBracesContent,
   "clear-aligners": clearAlignersContent,
+  "dental-bridges": dentalBridgesContent,
   "dental-crowns": dentalCrownsContent,
   "dental-implants": dentalImplantsContent,
+  dentures: denturesContent,
+  "early-orthodontic-treatment": earlyOrthodonticTreatmentContent,
   "emergency-dental-care": emergencyDentalCareContent,
   "gum-disease-treatment": gumDiseaseTreatmentContent,
   "hollywood-smile": hollywoodSmileContent,
   "metal-braces": metalBracesContent,
   "pediatric-dentistry": pediatricDentistryContent,
   "porcelain-veneers": porcelainVeneersContent,
+  retainers: retainersContent,
   "root-canal-treatment": rootCanalTreatmentContent,
   "smile-designing": smileDesigningContent,
   "teeth-scaling-polishing": teethScalingPolishingContent,

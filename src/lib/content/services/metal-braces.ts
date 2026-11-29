@@ -116,7 +116,7 @@ Metal braces are a good fit if you:
 - Have a complex bite or significant crowding
 - Want treatment that works without relying on daily wear
 - Play sports and are happy to wear a mouthguard
-- Prefer the most budget-friendly fixed option
+- Don't mind your braces being visible
 
 We'll pause first if you have active gum disease, untreated decay or loose teeth. These are treated before braces go on, so your teeth move on a healthy foundation.`,
         ar: `**الأطفال في عمر ٧ سنوات تقريباً:** عمر مناسب لأول فحص تقويم. معظم الأطفال لن يحتاجوا إلى تقويم بعد، لكن بعضهم يستفيد من [علاج التقويم المبكر](/services/early-orthodontic-treatment) لتوجيه نمو الفك أو توفير المساحة.
@@ -130,7 +130,7 @@ We'll pause first if you have active gum disease, untreated decay or loose teeth
 - لديك عضة معقدة أو تزاحم كبير
 - تريد علاجاً يعمل دون الاعتماد على الارتداء اليومي
 - تمارس الرياضة ولا تمانع ارتداء واقي الفم
-- تفضّل الخيار الثابت الأقل تكلفة
+- لا تمانع أن يكون التقويم ظاهراً
 
 نتوقف أولاً إذا كانت لديك أمراض لثة نشطة أو تسوس غير معالج أو أسنان متخلخلة. نعالج هذه المشكلات قبل تركيب التقويم، حتى تتحرك أسنانك على أساس سليم.`,
       },
