@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { setRequestLocale } from "next-intl/server";
 import { PageHero } from "@/components/layout/page-hero";
+import { buildMetadata } from "@/lib/seo/metadata";
+import { STATIC_SEO } from "@/lib/seo/pages";
 import { ContactForm } from "@/components/forms/contact-form";
 import { LocationSection } from "@/components/sections/location";
 import { getPageCopy, getSiteSettings } from "@/lib/content/db";
@@ -12,11 +14,7 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
-  const copy = await getPageCopy("contact");
-  return {
-    title: pickLocale(copy, "contact.title", locale),
-    description: pickLocale(copy, "contact.subtitle", locale),
-  };
+  return buildMetadata({ locale, path: "/contact", seo: STATIC_SEO.contact });
 }
 
 export default async function ContactPage({
@@ -34,8 +32,8 @@ export default async function ContactPage({
   return (
     <>
       <PageHero
-        title={pickLocale(copy, "contact.title", locale)}
-        body={pickLocale(copy, "contact.subtitle", locale)}
+        title={locale === "ar" ? STATIC_SEO.contact.h1.ar : STATIC_SEO.contact.h1.en}
+        body={`${locale === "ar" ? STATIC_SEO.contact.intro.ar : STATIC_SEO.contact.intro.en} ${pickLocale(copy, "contact.subtitle", locale)}`.trim()}
       />
       <section className="mx-auto grid max-w-7xl gap-12 px-6 py-20 lg:grid-cols-12 lg:px-8 lg:py-28">
         <div className="lg:col-span-5">

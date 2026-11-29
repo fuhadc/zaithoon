@@ -5,7 +5,10 @@ import { Link } from "@/i18n/navigation";
 import { getDoctors, getPageCopy } from "@/lib/content/db";
 import { pickLocale } from "@/lib/content/page-defaults";
 import { t as tl } from "@/lib/content";
+import { doctorPath, realDoctors } from "@/lib/content/doctor-links";
 import { PageHero } from "@/components/layout/page-hero";
+import { buildMetadata } from "@/lib/seo/metadata";
+import { STATIC_SEO } from "@/lib/seo/pages";
 
 export async function generateMetadata({
   params,
@@ -13,11 +16,7 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
-  const copy = await getPageCopy("doctors");
-  return {
-    title: pickLocale(copy, "doctors.title", locale),
-    description: pickLocale(copy, "doctors.body", locale),
-  };
+  return buildMetadata({ locale, path: "/doctors", seo: STATIC_SEO.doctors });
 }
 
 export default async function DoctorsPage({
@@ -37,15 +36,15 @@ export default async function DoctorsPage({
     <>
       <PageHero
         eyebrow={pickLocale(copy, "doctors.eyebrow", locale)}
-        title={pickLocale(copy, "doctors.title", locale)}
-        body={pickLocale(copy, "doctors.body", locale)}
+        title={locale === "ar" ? STATIC_SEO.doctors.h1.ar : STATIC_SEO.doctors.h1.en}
+        body={`${locale === "ar" ? STATIC_SEO.doctors.intro.ar : STATIC_SEO.doctors.intro.en} ${pickLocale(copy, "doctors.body", locale)}`.trim()}
       />
       <section className="mx-auto max-w-7xl px-6 py-20 lg:px-8 lg:py-28">
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-3">
-          {doctors.map((doctor) => (
+          {realDoctors(doctors).map((doctor) => (
             <Link
               key={doctor.id}
-              href={`/doctors/${encodeURIComponent(doctor.slug)}`}
+              href={doctorPath(doctor)}
               className="group"
             >
               <div className="relative aspect-[3/4] overflow-hidden rounded-[1.75rem]">

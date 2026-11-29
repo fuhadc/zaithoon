@@ -115,11 +115,11 @@ Bonding works best for small to moderate changes. For heavy staining, large shap
 
 Bonding may not be the best option if:
 
-- You grind your teeth heavily, without a [night guard](/services/night-guards)
+- You grind your teeth heavily, without a night guard
 - You want a big colour change across many teeth
 - The tooth has a large filling or is badly broken, which may need a crown instead
 
-If you're planning [teeth whitening](/services/teeth-whitening), do it before bonding. Composite doesn't whiten, so we match it to your new shade.`,
+If you're planning teeth whitening, do it before bonding. Composite doesn't whiten, so we match it to your new shade.`,
         ar: `يناسب الترميم التجميلي شريحة واسعة من الناس لأنه لطيف ولا يحتاج إلى إزالة إلا القليل من السن، إن احتاج إلى ذلك أصلاً.
 
 **المراهقون:** غالباً ما يكون الخيار الأفضل للمرضى الأصغر سناً الذين لديهم سن أمامية مكسورة أو فراغ صغير، لأن أسنانهم ولثتهم ما زالت تستقر. ويمكن تحديثه لاحقاً مع نموهم.
@@ -134,11 +134,11 @@ If you're planning [teeth whitening](/services/teeth-whitening), do it before bo
 
 قد لا يكون الترميم التجميلي الخيار الأفضل إذا:
 
-- كنت تصر على أسنانك بشدة دون [واقي أسنان ليلي](/services/night-guards)
+- كنت تصر على أسنانك بشدة دون واقي أسنان ليلي
 - كنت تريد تغييراً كبيراً في لون أسنان كثيرة
 - كانت السن تحتوي على حشوة كبيرة أو مكسورة بشدة، فقد تحتاج إلى تاج بدلاً من ذلك
 
-إذا كنت تخطط لـ[تبييض الأسنان](/services/teeth-whitening)، فقم به قبل الترميم. فالكومبوزيت لا يتأثر بالتبييض، ونحن نطابقه مع لونك الجديد.`,
+إذا كنت تخطط لـتبييض الأسنان، فقم به قبل الترميم. فالكومبوزيت لا يتأثر بالتبييض، ونحن نطابقه مع لونك الجديد.`,
       },
     },
     {
@@ -159,7 +159,7 @@ If you're planning [teeth whitening](/services/teeth-whitening), do it before bo
 
 **Bonding or porcelain?** Bonding is quicker and gentler on your teeth. Porcelain lasts longer and resists staining better. Many people start with bonding and decide later whether they want porcelain.
 
-For bigger changes, we may use [digital smile design](/technology/digital-smile-design) to plan the new shape before starting.`,
+For bigger changes, we may use digital smile design to plan the new shape before starting.`,
         ar: `**ترميم الحواف:** يصلح الكسر أو يسوّي طول سن أو أكثر. ويتم غالباً في أقل من ساعة لكل سن.
 
 **إغلاق الفراغات:** يُضاف الكومبوزيت إلى جوانب الأسنان لإغلاق المسافات الصغيرة. ونخطط لذلك بعناية حتى لا تبدو الأسنان عريضة أكثر من اللازم.
@@ -172,7 +172,7 @@ For bigger changes, we may use [digital smile design](/technology/digital-smile-
 
 **الترميم التجميلي أم البورسلين؟** الترميم التجميلي أسرع وألطف على أسنانك، أما البورسلين فيدوم أطول ويقاوم التصبغ بشكل أفضل. ويبدأ كثيرون بالترميم التجميلي ثم يقررون لاحقاً ما إذا كانوا يريدون البورسلين.
 
-للتغييرات الأكبر، قد نستخدم [تصميم الابتسامة الرقمي](/technology/digital-smile-design) للتخطيط للشكل الجديد قبل البدء.`,
+للتغييرات الأكبر، قد نستخدم تصميم الابتسامة الرقمي للتخطيط للشكل الجديد قبل البدء.`,
       },
     },
     {
@@ -183,7 +183,7 @@ For bigger changes, we may use [digital smile design](/technology/digital-smile-
       body: {
         en: `Here's what usually happens:
 
-- **Consultation:** we look at the teeth you'd like to change and talk about what you want. For bigger changes, we may take photos or a scan with our [intraoral 3D scanner](/technology/intraoral-3d-scanner) to plan the shape.
+- **Consultation:** we look at the teeth you'd like to change and talk about what you want. For bigger changes, we may take photos or a scan with our intraoral 3D scanner to plan the shape.
 - **Shade matching:** we choose the composite shade with you in natural light, sometimes layering a few shades for a realistic look.
 - **Preparation:** the tooth surface is cleaned and gently roughened so the resin can bond. Usually no injection is needed, unless we're repairing a larger break or working near the nerve.
 - **Building up:** the resin is applied in thin layers, shaped by hand and hardened with a blue light.
@@ -193,7 +193,7 @@ For bigger changes, we may use [digital smile design](/technology/digital-smile-
 A single tooth usually takes 30 to 60 minutes. Several teeth can often be done in one longer visit. You can eat and drink normally straight afterwards, though we'll suggest going easy on strongly coloured food for the first day or two.`,
         ar: `هذا ما يحدث عادةً:
 
-- **الاستشارة:** ننظر إلى الأسنان التي تريد تغييرها ونتحدث عما تريده. وللتغييرات الأكبر، قد نلتقط صوراً أو نأخذ مسحاً بـ[الماسح الفموي ثلاثي الأبعاد](/technology/intraoral-3d-scanner) للتخطيط للشكل.
+- **الاستشارة:** ننظر إلى الأسنان التي تريد تغييرها ونتحدث عما تريده. وللتغييرات الأكبر، قد نلتقط صوراً أو نأخذ مسحاً بـالماسح الفموي ثلاثي الأبعاد للتخطيط للشكل.
 - **مطابقة اللون:** نختار لون الكومبوزيت معك تحت ضوء طبيعي، وأحياناً نجمع عدة درجات على طبقات للحصول على مظهر واقعي.
 - **التحضير:** يُنظّف سطح السن ويُخشّن بلطف حتى يلتصق الراتنج. ولا نحتاج عادةً إلى حقن، إلا إذا كنا نصلح كسراً أكبر أو نعمل قرب العصب.
 - **البناء:** يوضع الراتنج على طبقات رقيقة، ويُشكّل يدوياً، ويُصلّب بضوء أزرق.
@@ -215,7 +215,7 @@ A single tooth usually takes 30 to 60 minutes. Several teeth can often be done i
 - **Go easy on staining foods and drinks:** coffee, tea, cola, curry and smoking can discolour composite over time. Rinse with water afterwards.
 - **Brush twice a day:** with a non-abrasive toothpaste, and clean between your teeth
 - **Wear a night guard:** if you grind your teeth
-- **Keep up your cleans:** a professional polish at your [scale and polish](/services/teeth-scaling-polishing) visits keeps bonding looking fresh
+- **Keep up your cleans:** a professional polish at your scale and polish visits keeps bonding looking fresh
 
 Bonding usually lasts several years before it needs polishing, repairing or replacing. Small chips can usually be fixed in a quick visit, without redoing the whole tooth.
 
@@ -228,7 +228,7 @@ Got a chip or gap that bothers you? Book a consultation and we'll show you what 
 - **قلّل من الأطعمة والمشروبات الصابغة:** القهوة والشاي والمشروبات الغازية الداكنة والكاري والتدخين قد تغير لون الكومبوزيت مع الوقت، فاشطف فمك بالماء بعدها
 - **نظّف أسنانك مرتين يومياً:** بمعجون غير خشن، ونظّف ما بين أسنانك
 - **ارتدِ واقي الأسنان الليلي:** إذا كنت تصر على أسنانك
-- **التزم بالتنظيف الدوري:** يحافظ التلميع الاحترافي في زيارات [تنظيف الجير والتلميع](/services/teeth-scaling-polishing) على مظهر الترميم
+- **التزم بالتنظيف الدوري:** يحافظ التلميع الاحترافي في زيارات تنظيف الجير والتلميع على مظهر الترميم
 
 يدوم الترميم التجميلي عادةً عدة سنوات قبل أن يحتاج إلى تلميع أو إصلاح أو استبدال. ويمكن عادةً إصلاح الكسور الصغيرة في زيارة سريعة، دون إعادة السن بالكامل.
 

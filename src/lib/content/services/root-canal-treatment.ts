@@ -125,7 +125,7 @@ Saving your own tooth is usually the best option when it's possible. A natural t
 
 **Extraction:** when the tooth can't be restored, removing it may be the better long-term choice. We'll then plan how to fill the gap.
 
-**Protecting the tooth afterwards:** back teeth that have had a root canal are more likely to crack, so most need a [dental crown](/services/dental-crowns). Front teeth sometimes only need a filling.
+**Protecting the tooth afterwards:** back teeth that have had a root canal are more likely to crack, so most need a dental crown. Front teeth sometimes only need a filling.
 
 We'll explain which option fits your tooth, show you the X-ray, and give you the price of each before you decide.`,
         ar: `لا تحتاج كل سن مؤلمة إلى العلاج نفسه. بحسب ما نجده، هذه هي الخيارات المعتادة:
@@ -138,7 +138,7 @@ We'll explain which option fits your tooth, show you the X-ray, and give you the
 
 **الخلع:** عندما لا يمكن ترميم السن، قد يكون خلعها هو الخيار الأفضل على المدى الطويل، ثم نخطط لتعويض الفراغ.
 
-**حماية السن بعد العلاج:** الأسنان الخلفية التي عولج عصبها أكثر عرضة للتشقق، لذا يحتاج معظمها إلى [تاج](/services/dental-crowns). أما الأسنان الأمامية فقد تكفيها حشوة أحياناً.
+**حماية السن بعد العلاج:** الأسنان الخلفية التي عولج عصبها أكثر عرضة للتشقق، لذا يحتاج معظمها إلى تاج. أما الأسنان الأمامية فقد تكفيها حشوة أحياناً.
 
 سنشرح لك الخيار المناسب لسنك، ونريك صورة الأشعة، ونعطيك سعر كل خيار قبل أن تقرر.`,
       },
@@ -151,7 +151,7 @@ We'll explain which option fits your tooth, show you the X-ray, and give you the
       body: {
         en: `Here's what usually happens:
 
-- **Assessment:** we examine the tooth and take [digital X-rays](/technology/digital-x-rays) to see the roots and the bone around them. For teeth with complex roots, a [CBCT 3D scan](/technology/cbct-3d-imaging) can show canals a flat X-ray might miss.
+- **Assessment:** we examine the tooth and take digital X-rays to see the roots and the bone around them. For teeth with complex roots, a CBCT 3D scan can show canals a flat X-ray might miss.
 - **Numbing:** we make sure the tooth is properly numb before starting. If you feel anything, tell us and we'll top it up.
 - **Isolation:** a thin rubber sheet goes around the tooth to keep it clean and dry, and to stop anything going down your throat.
 - **Cleaning the canals:** we remove the damaged pulp, then shape and disinfect each canal.
@@ -161,7 +161,7 @@ We'll explain which option fits your tooth, show you the X-ray, and give you the
 Most root canals take one or two visits of about 60 to 90 minutes. Back teeth with more roots take longer than front teeth. If a crown is needed, that usually follows a couple of weeks later.`,
         ar: `هذا ما يحدث عادةً:
 
-- **التقييم:** نفحص السن ونلتقط [صور أشعة رقمية](/technology/digital-x-rays) لرؤية الجذور والعظم حولها. وفي الأسنان ذات الجذور المعقدة، قد يكشف [التصوير ثلاثي الأبعاد CBCT](/technology/cbct-3d-imaging) قنوات لا تظهر في الأشعة العادية.
+- **التقييم:** نفحص السن ونلتقط صور أشعة رقمية لرؤية الجذور والعظم حولها. وفي الأسنان ذات الجذور المعقدة، قد يكشف التصوير ثلاثي الأبعاد CBCT قنوات لا تظهر في الأشعة العادية.
 - **التخدير:** نتأكد من أن السن مخدرة جيداً قبل البدء. إذا شعرت بأي شيء فأخبرنا وسنزيد التخدير.
 - **العزل:** نضع غطاءً مطاطياً رقيقاً حول السن لإبقائها نظيفة وجافة، ولمنع وصول أي شيء إلى حلقك.
 - **تنظيف القنوات:** نزيل اللب التالف، ثم نشكّل كل قناة ونعقمها.
@@ -186,7 +186,7 @@ A few things help while it heals:
 - Take any medicine exactly as we prescribe it
 - Call us if swelling gets worse, or if pain is still increasing after a few days
 
-A tooth that's had a root canal can't get toothache in the same way again, but it can still get decay or gum disease, so keep up your [dental exams](/services/dental-exam) and cleanings. With a good seal and a protective crown, a treated tooth can last for many years.
+A tooth that's had a root canal can't get toothache in the same way again, but it can still get decay or gum disease, so keep up your dental exams and cleanings. With a good seal and a protective crown, a treated tooth can last for many years.
 
 Patients come to us because we take the time to get you properly numb, explain what we see on the X-ray, and tell you honestly whether a tooth is worth saving. If it is, we'll do our best to keep it.
 
@@ -200,7 +200,7 @@ Toothache that won't settle? Book an appointment and we'll find out what's going
 - تناول أي دواء كما نصفه لك تماماً
 - اتصل بنا إذا زاد التورم، أو إذا استمر الألم في الازدياد بعد بضعة أيام
 
-السن التي عولج عصبها لا تتألم بالطريقة نفسها مرة أخرى، لكنها قد تتسوس أو تتأثر بأمراض اللثة، لذا التزم بـ[فحوصات الأسنان](/services/dental-exam) والتنظيف الدوري. ومع إغلاق جيد وتاج يحميها، يمكن أن تدوم السن المعالجة سنوات طويلة.
+السن التي عولج عصبها لا تتألم بالطريقة نفسها مرة أخرى، لكنها قد تتسوس أو تتأثر بأمراض اللثة، لذا التزم بـفحوصات الأسنان والتنظيف الدوري. ومع إغلاق جيد وتاج يحميها، يمكن أن تدوم السن المعالجة سنوات طويلة.
 
 يأتينا المرضى لأننا نأخذ الوقت الكافي لتخديرك جيداً، ونشرح لك ما نراه في صورة الأشعة، ونخبرك بصراحة إن كانت السن تستحق الإنقاذ. وإن كانت كذلك، فسنبذل جهدنا للحفاظ عليها.
 

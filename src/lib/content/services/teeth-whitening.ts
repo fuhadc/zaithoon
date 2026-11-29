@@ -198,7 +198,7 @@ An in-clinic session takes about 1 to 2 hours. A take-home course usually runs 1
         ar: "العناية بعد التبييض، والحساسية، ولماذا زيتون",
       },
       body: {
-        en: `Some sensitivity during or after whitening is common. It usually feels like brief twinges with cold drinks and fades within a day or two of stopping. Using a sensitivity toothpaste for a couple of weeks beforehand can help, and with take-home trays you can space out sessions if your teeth feel tender. If you already have [tooth sensitivity](/services/tooth-sensitivity-treatment), tell us before you start.
+        en: `Some sensitivity during or after whitening is common. It usually feels like brief twinges with cold drinks and fades within a day or two of stopping. Using a sensitivity toothpaste for a couple of weeks beforehand can help, and with take-home trays you can space out sessions if your teeth feel tender. If you already have tooth sensitivity, tell us before you start.
 
 To keep your result looking fresh:
 
@@ -212,7 +212,7 @@ Whitening isn't permanent. How long it lasts depends mostly on your diet and hab
 Patients choose Zaytoon for whitening because we check first and whiten second. Your teeth and gums are examined, your trays are made for your mouth, and our dentists will tell you honestly what result to expect.
 
 Want a brighter smile? Book a consultation and we'll find the right option for you.`,
-        ar: `من الشائع الشعور ببعض الحساسية أثناء التبييض أو بعده. تكون عادةً وخزات قصيرة مع المشروبات الباردة، وتزول خلال يوم أو يومين من التوقف. قد يساعد استخدام معجون للأسنان الحساسة لأسبوعين قبل البدء، ومع القوالب المنزلية يمكنك المباعدة بين الجلسات إذا شعرت بأن أسنانك حساسة. وإذا كنت تعاني أصلاً من [حساسية الأسنان](/services/tooth-sensitivity-treatment)، فأخبرنا قبل أن تبدأ.
+        ar: `من الشائع الشعور ببعض الحساسية أثناء التبييض أو بعده. تكون عادةً وخزات قصيرة مع المشروبات الباردة، وتزول خلال يوم أو يومين من التوقف. قد يساعد استخدام معجون للأسنان الحساسة لأسبوعين قبل البدء، ومع القوالب المنزلية يمكنك المباعدة بين الجلسات إذا شعرت بأن أسنانك حساسة. وإذا كنت تعاني أصلاً من حساسية الأسنان، فأخبرنا قبل أن تبدأ.
 
 للحفاظ على نتيجتك:
 

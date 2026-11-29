@@ -151,7 +151,7 @@ If you have active gum problems or cavities, we'll treat those first. Teeth shou
 - Always working, with nothing to remember
 - Often better for complex bites and big movements
 - Need some care with hard and sticky foods
-- Available as [metal braces](/services/metal-braces) or tooth-coloured [ceramic braces](/services/ceramic-braces)
+- Available as [metal braces](/services/metal-braces) or tooth-coloured ceramic braces
 
 Many aligner cases also use small tooth-coloured bumps called attachments, bonded to a few teeth. They give the trays something to grip so they can move teeth more precisely, and they're removed at the end.
 
@@ -170,7 +170,7 @@ If both would work for you, the choice is yours. If one would clearly give a bet
 - يعمل دائماً دون أن تحتاج إلى تذكّر شيء
 - غالباً أفضل للحالات المعقدة والحركات الكبيرة
 - يحتاج إلى بعض الحذر مع الأطعمة الصلبة واللزجة
-- متوفر بنوعين: [التقويم المعدني](/services/metal-braces) و[التقويم الخزفي](/services/ceramic-braces) بلون الأسنان
+- متوفر بنوعين: [التقويم المعدني](/services/metal-braces) والتقويم الخزفي بلون الأسنان
 
 تستخدم كثير من حالات التقويم الشفاف نتوءات صغيرة بلون الأسنان تُسمى الملحقات، تُثبّت على بعض الأسنان. تمنح القوالب نقطة إمساك لتحريك الأسنان بدقة أكبر، وتُزال في نهاية العلاج.
 
@@ -219,7 +219,7 @@ A few habits make treatment go smoothly:
 - **Brush before putting them back in.** Food trapped under a tray sits against your teeth for hours.
 - **Clean the trays gently** with a soft brush and cool water. Hot water can warp them.
 - **Always use the case.** Most lost aligners are wrapped in a napkin and thrown away by accident.
-- **Wear your retainer afterwards.** Teeth tend to drift back, especially in the first year, so retainers protect the result you've worked for. See [retainers](/services/retainers) for how they work.
+- **Wear your retainer afterwards.** Teeth tend to drift back, especially in the first year, so retainers protect the result you've worked for. See retainers for how they work.
 
 Patients choose Zaytoon for aligners because their treatment is planned by an orthodontist, Dr. Nishad Methar, rather than a remote lab. You see us in person through every stage, and if something isn't going to plan, we catch it early.
 
@@ -232,7 +232,7 @@ Thinking about straightening your teeth? Book a consultation and we'll show you 
 - **نظّف أسنانك قبل إعادتها.** الطعام العالق تحت القالب يبقى على أسنانك لساعات.
 - **نظّف القوالب بلطف** بفرشاة ناعمة وماء بارد، فالماء الساخن قد يشوهها.
 - **استخدم العلبة دائماً.** معظم القوالب المفقودة لُفّت في منديل ورُميت بالخطأ.
-- **ارتدِ المثبّت بعد العلاج.** تميل الأسنان إلى العودة، خاصة في السنة الأولى، والمثبتات تحمي النتيجة التي تعبت من أجلها. اطلع على [المثبتات](/services/retainers) لمعرفة طريقة عملها.
+- **ارتدِ المثبّت بعد العلاج.** تميل الأسنان إلى العودة، خاصة في السنة الأولى، والمثبتات تحمي النتيجة التي تعبت من أجلها. اطلع على المثبتات لمعرفة طريقة عملها.
 
 يختار المرضى زيتون للتقويم الشفاف لأن علاجهم يخطط له أخصائي تقويم، د. نشاد ميثار، وليس مختبراً عن بعد. نراك شخصياً في كل مرحلة، وإذا لم يسر شيء وفق الخطة فإننا نكتشفه مبكراً.
 

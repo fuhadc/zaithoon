@@ -181,7 +181,7 @@ We'll explain what we see, show you your gum measurements, and agree on a plan t
       body: {
         en: `Here's the usual path:
 
-- **Gum assessment:** we measure the depth of the space between each tooth and its gum, check for bleeding and movement, and take [digital X-rays](/technology/digital-x-rays) to see the bone level.
+- **Gum assessment:** we measure the depth of the space between each tooth and its gum, check for bleeding and movement, and take digital X-rays to see the bone level.
 - **Your plan:** we explain the stage of the disease, what treatment you need, how many visits it will take and the cost.
 - **Home care coaching:** we show you exactly how to clean your teeth and gums, using tools that suit your mouth. This is the foundation of everything else.
 - **Cleaning or deep cleaning:** done in one visit for mild cases, or over a few visits for deeper cleaning, usually one section of the mouth at a time.
@@ -191,7 +191,7 @@ We'll explain what we see, show you your gum measurements, and agree on a plan t
 Gingivitis often settles within a few weeks. Periodontitis takes longer, and the gums continue to heal for a few months after deep cleaning. We'll track your progress with measurements so you can see the change.`,
         ar: `هذا هو المسار المعتاد:
 
-- **تقييم اللثة:** نقيس عمق المسافة بين كل سن ولثتها، ونتحقق من النزيف والحركة، ونلتقط [صور أشعة رقمية](/technology/digital-x-rays) لرؤية مستوى العظم.
+- **تقييم اللثة:** نقيس عمق المسافة بين كل سن ولثتها، ونتحقق من النزيف والحركة، ونلتقط صور أشعة رقمية لرؤية مستوى العظم.
 - **خطتك:** نشرح لك مرحلة المرض، والعلاج الذي تحتاجه، وعدد الزيارات، والتكلفة.
 - **الإرشاد للعناية المنزلية:** نريك بالضبط كيف تنظف أسنانك ولثتك بأدوات تناسب فمك. وهذا هو أساس كل ما يليه.
 - **التنظيف أو التنظيف العميق:** في زيارة واحدة للحالات البسيطة، أو على عدة زيارات للتنظيف العميق، عادةً جزء من الفم في كل مرة.

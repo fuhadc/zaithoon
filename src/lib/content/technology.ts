@@ -246,7 +246,7 @@ The scan goes straight into our planning software, so it can be used for treatme
 - **Crowns and bridges:** we scan the prepared tooth and your bite so the crown fits closely. See [dental crowns](/services/dental-crowns).
 - **Veneers and smile design:** the scan helps us design your new smile and make a trial version. See [porcelain veneers](/services/porcelain-veneers).
 - **Retainers:** a scan at the end of orthodontic treatment, or for a replacement retainer. See [retainers](/services/retainers).
-- **Night guards and sports guards:** custom guards that fit snugly. See [night guards](/services/night-guards).
+- **Night guards and sports guards:** custom guards that fit snugly. See night guards.
 - **Tracking changes:** comparing scans over time to check wear, gum recession or tooth movement.
 
 For some dentures and complex cases, traditional impressions can still give a better result, and we'll use them where that's true.`,
@@ -256,7 +256,7 @@ For some dentures and complex cases, traditional impressions can still give a be
 - **التيجان والجسور:** نمسح السن المحضّرة وعضتك حتى يلائم التاج السن بدقة. اطلع على [تيجان الأسنان](/services/dental-crowns).
 - **القشور وتصميم الابتسامة:** يساعدنا المسح على تصميم ابتسامتك الجديدة وصنع نسخة تجريبية. اطلع على [قشور البورسلين](/services/porcelain-veneers).
 - **المثبتات:** مسح في نهاية علاج التقويم، أو لصنع مثبّت بديل. اطلع على [المثبتات](/services/retainers).
-- **الواقيات الليلية والرياضية:** واقيات مخصصة تلائم أسنانك بإحكام. اطلع على [الواقي الليلي](/services/night-guards).
+- **الواقيات الليلية والرياضية:** واقيات مخصصة تلائم أسنانك بإحكام. اطلع على الواقي الليلي.
 - **متابعة التغيرات:** مقارنة المسوحات مع الوقت للتحقق من التآكل أو انحسار اللثة أو تحرك الأسنان.
 
 في بعض حالات أطقم الأسنان والحالات المعقدة، ما زالت الطبعات التقليدية تعطي نتيجة أفضل، وسنستخدمها عندما يكون ذلك صحيحاً.`,
@@ -323,14 +323,14 @@ The tip of the wand is cleaned and disinfected between patients.
 
 Because there's no radiation, we can scan as often as needed, for example to check how aligners are tracking, without any concern about exposure.
 
-A scan doesn't replace X-rays, though. It shows the surface of your teeth and gums, not what's inside the tooth or under the gum. For that, we use [digital X-rays](/technology/digital-x-rays) or, when needed, a [CBCT 3D scan](/technology/cbct-3d-imaging).`,
+A scan doesn't replace X-rays, though. It shows the surface of your teeth and gums, not what's inside the tooth or under the gum. For that, we use digital X-rays or, when needed, a CBCT 3D scan.`,
           ar: `نعم. يستخدم الماسح الضوئي داخل الفم الضوء لالتقاط صور أسنانك، مثل الكاميرا تقريباً. ولا يستخدم الأشعة السينية أو الإشعاع، فهو آمن للأطفال والبالغين وأثناء الحمل.
 
 يُنظّف طرف العصا ويُعقّم بين المرضى.
 
 ولعدم وجود إشعاع، نستطيع إجراء المسح كلما احتجنا إليه، مثلاً للتحقق من سير التقويم الشفاف، دون أي قلق من التعرض للإشعاع.
 
-لكن المسح لا يغني عن الأشعة. فهو يُظهر سطح أسنانك ولثتك، وليس ما بداخل السن أو تحت اللثة. ولذلك نستخدم [الأشعة الرقمية](/technology/digital-x-rays)، أو [التصوير ثلاثي الأبعاد CBCT](/technology/cbct-3d-imaging) عند الحاجة.`,
+لكن المسح لا يغني عن الأشعة. فهو يُظهر سطح أسنانك ولثتك، وليس ما بداخل السن أو تحت اللثة. ولذلك نستخدم الأشعة الرقمية، أو التصوير ثلاثي الأبعاد CBCT عند الحاجة.`,
         },
       },
       {
@@ -899,9 +899,9 @@ Having this in the clinic gives us more control over how things are made, and me
 - **Surgical guides:** custom templates that fit over your teeth and guide the position and angle of implants during surgery, following the plan made on your 3D scan. See [dental implants](/services/dental-implants).
 - **Models for aligners and retainers:** printed models are used to form clear retainers and, in some cases, aligner trays. See [retainers](/services/retainers).
 - **Night guards and splints:** made to fit your teeth closely. See [night guards](/services/night-guards).
-- **Temporary crowns and bridges:** to protect prepared teeth while the final work is being made. See [dental crowns](/services/dental-crowns).
-- **Trial smiles and mock-ups:** printed models of your planned smile, used to create a temporary version you can try in your mouth. See [digital smile design](/technology/digital-smile-design).
-- **Custom trays:** for take-home [teeth whitening](/services/teeth-whitening) and other treatments.
+- **Temporary crowns and bridges:** to protect prepared teeth while the final work is being made. See dental crowns.
+- **Trial smiles and mock-ups:** printed models of your planned smile, used to create a temporary version you can try in your mouth. See digital smile design.
+- **Custom trays:** for take-home teeth whitening and other treatments.
 
 Some final restorations, such as certain porcelain crowns and veneers, may be made by a specialist dental lab. We'll tell you where your work is being made.`,
           ar: `هذه أكثر الأشياء التي نصنعها داخل العيادة:
@@ -910,9 +910,9 @@ Some final restorations, such as certain porcelain crowns and veneers, may be ma
 - **الأدلة الجراحية:** قوالب مخصصة تُركّب فوق أسنانك وتوجّه موضع الزرعات وزاويتها أثناء الجراحة، وفق الخطة المرسومة على تصويرك ثلاثي الأبعاد. اطلع على [زراعة الأسنان](/services/dental-implants).
 - **نماذج للتقويم الشفاف والمثبتات:** تُستخدم النماذج المطبوعة لتشكيل المثبتات الشفافة، وفي بعض الحالات قوالب التقويم الشفاف. اطلع على [المثبتات](/services/retainers).
 - **الواقيات الليلية والجبائر:** تُصنع لتلائم أسنانك بدقة. اطلع على [الواقي الليلي](/services/night-guards).
-- **التيجان والجسور المؤقتة:** لحماية الأسنان المحضّرة أثناء صنع العمل النهائي. اطلع على [تيجان الأسنان](/services/dental-crowns).
-- **الابتسامات التجريبية والنماذج:** نماذج مطبوعة لابتسامتك المخطط لها، تُستخدم لصنع نسخة مؤقتة تجربها في فمك. اطلع على [تصميم الابتسامة الرقمي](/technology/digital-smile-design).
-- **القوالب المخصصة:** لـ[تبييض الأسنان](/services/teeth-whitening) في المنزل وعلاجات أخرى.
+- **التيجان والجسور المؤقتة:** لحماية الأسنان المحضّرة أثناء صنع العمل النهائي. اطلع على تيجان الأسنان.
+- **الابتسامات التجريبية والنماذج:** نماذج مطبوعة لابتسامتك المخطط لها، تُستخدم لصنع نسخة مؤقتة تجربها في فمك. اطلع على تصميم الابتسامة الرقمي.
+- **القوالب المخصصة:** لـتبييض الأسنان في المنزل وعلاجات أخرى.
 
 قد يصنع مختبر أسنان متخصص بعض الترميمات النهائية، مثل بعض تيجان البورسلين والقشور. وسنخبرك أين يُصنع عملك.`,
         },
@@ -950,21 +950,21 @@ It also helps planning. For implant surgery, printing a guide from the 3D plan m
           en: `Most patients benefit from in-house printing at some point, often without noticing. Some examples:
 
 - **Implant patients:** a printed surgical guide helps place implants according to the 3D plan.
-- **Orthodontic patients:** retainers and models made from scans, with replacements easier to arrange. See [orthodontics](/services/orthodontics).
-- **Smile design patients:** a printed model helps create the trial smile you wear before committing. See [smile designing](/services/smile-designing).
+- **Orthodontic patients:** retainers and models made from scans, with replacements easier to arrange. See orthodontics.
+- **Smile design patients:** a printed model helps create the trial smile you wear before committing. See smile designing.
 - **Crown and bridge patients:** temporary crowns made from your scan protect your teeth while the final work is made.
 - **People who grind:** night guards made to fit closely.
-- **Children:** some appliances for [early orthodontic treatment](/services/early-orthodontic-treatment) can start from printed models, which saves young patients from impression trays.
+- **Children:** some appliances for early orthodontic treatment can start from printed models, which saves young patients from impression trays.
 
 If you've lost a retainer or guard and we have your scan on file, getting a new one is often simpler.`,
           ar: `يستفيد معظم المرضى من الطباعة داخل العيادة في مرحلة ما، وغالباً دون أن يلاحظوا. ومن الأمثلة:
 
 - **مرضى الزراعة:** يساعد الدليل الجراحي المطبوع على وضع الزرعات وفق الخطة ثلاثية الأبعاد.
-- **مرضى التقويم:** مثبتات ونماذج تُصنع من المسوحات، مع سهولة أكبر في ترتيب البدائل. اطلع على [تقويم الأسنان](/services/orthodontics).
-- **مرضى تصميم الابتسامة:** يساعد النموذج المطبوع في صنع الابتسامة التجريبية التي ترتديها قبل الالتزام. اطلع على [تصميم الابتسامة](/services/smile-designing).
+- **مرضى التقويم:** مثبتات ونماذج تُصنع من المسوحات، مع سهولة أكبر في ترتيب البدائل. اطلع على تقويم الأسنان.
+- **مرضى تصميم الابتسامة:** يساعد النموذج المطبوع في صنع الابتسامة التجريبية التي ترتديها قبل الالتزام. اطلع على تصميم الابتسامة.
 - **مرضى التيجان والجسور:** تحمي التيجان المؤقتة المصنوعة من مسحك أسنانك أثناء صنع العمل النهائي.
 - **من يصرون على أسنانهم:** واقيات ليلية تُصنع لتلائم أسنانهم بدقة.
-- **الأطفال:** يمكن أن تبدأ بعض أجهزة [علاج التقويم المبكر](/services/early-orthodontic-treatment) من نماذج مطبوعة، مما يجنب المرضى الصغار قوالب الطبعات.
+- **الأطفال:** يمكن أن تبدأ بعض أجهزة علاج التقويم المبكر من نماذج مطبوعة، مما يجنب المرضى الصغار قوالب الطبعات.
 
 إذا فقدت مثبّتاً أو واقياً وكان مسحك محفوظاً لدينا، فغالباً ما يكون الحصول على بديل أبسط.`,
         },
@@ -1142,7 +1142,7 @@ It's a good fit if you:
 - Are considering [porcelain veneers](/services/porcelain-veneers) or a [Hollywood smile](/services/hollywood-smile)
 - Want to change the shape, length or shade of your front teeth
 - Have a gummy or uneven smile and want to see how [gum contouring](/services/gum-contouring) could help
-- Are thinking about [clear aligners](/services/clear-aligners) and want to see how your teeth could line up, alone or before veneers
+- Are thinking about clear aligners and want to see how your teeth could line up, alone or before veneers
 - Have had cosmetic work before that didn't look natural, and want to plan more carefully this time
 - Find it hard to picture a result from a description alone
 
@@ -1156,7 +1156,7 @@ For a single small repair, like one chipped tooth, a full digital design may not
 - تفكر في [قشور البورسلين](/services/porcelain-veneers) أو [ابتسامة هوليود](/services/hollywood-smile)
 - تريد تغيير شكل أسنانك الأمامية أو طولها أو لونها
 - لديك ابتسامة لثوية أو غير متوازنة وتريد أن ترى كيف يمكن أن يساعد [تشكيل اللثة](/services/gum-contouring)
-- تفكر في [التقويم الشفاف](/services/clear-aligners) وتريد أن ترى كيف يمكن أن تصطف أسنانك، وحده أو قبل القشور
+- تفكر في التقويم الشفاف وتريد أن ترى كيف يمكن أن تصطف أسنانك، وحده أو قبل القشور
 - خضعت لعلاج تجميلي سابق لم يبدُ طبيعياً، وتريد التخطيط بعناية أكبر هذه المرة
 - تجد صعوبة في تخيل النتيجة من الوصف وحده
 
@@ -1176,9 +1176,9 @@ For a single small repair, like one chipped tooth, a full digital design may not
 
 **With gum contouring:** if the gum line is uneven, the design shows where it should sit. The gums are reshaped first, then the teeth are built to match.
 
-**With whitening and bonding:** the design helps decide whether whitening, [tooth bonding](/services/tooth-bonding) or veneers will get you the look you want, starting with the least invasive option.
+**With whitening and bonding:** the design helps decide whether whitening, tooth bonding or veneers will get you the look you want, starting with the least invasive option.
 
-The full plan, with every step, is part of [smile designing](/services/smile-designing) at Zaytoon.`,
+The full plan, with every step, is part of smile designing at Zaytoon.`,
           ar: `تصميم الابتسامة الرقمي هو الخطة التي توجّه العلاج الذي يليه.
 
 **مع القشور والتيجان:** يحدد التصميم الشكل والطول الدقيقين لكل سن. ويستخدم طبيبك النموذج المعتمد دليلاً عند تحضير أسنانك، مما يساعد على أن يقتصر التحضير على ما هو ضروري فعلاً. ثم يصنع المختبر، أو فريقنا لبعض المنتجات، البورسلين النهائي ليطابق التصميم.
@@ -1187,9 +1187,9 @@ The full plan, with every step, is part of [smile designing](/services/smile-des
 
 **مع تشكيل اللثة:** إذا كان خط اللثة غير متساوٍ، يُظهر التصميم المكان الذي يجب أن تكون فيه. فتُعاد تشكيل اللثة أولاً، ثم تُبنى الأسنان لتتناسق معها.
 
-**مع التبييض والترميم التجميلي:** يساعد التصميم على تحديد ما إذا كان التبييض أو [الترميم التجميلي](/services/tooth-bonding) أو القشور ستحقق لك المظهر الذي تريده، بدءاً بالخيار الأقل تدخلاً.
+**مع التبييض والترميم التجميلي:** يساعد التصميم على تحديد ما إذا كان التبييض أو الترميم التجميلي أو القشور ستحقق لك المظهر الذي تريده، بدءاً بالخيار الأقل تدخلاً.
 
-الخطة الكاملة بكل خطواتها جزء من [تصميم الابتسامة](/services/smile-designing) في زيتون.`,
+الخطة الكاملة بكل خطواتها جزء من تصميم الابتسامة في زيتون.`,
         },
       },
       {
@@ -1224,14 +1224,14 @@ It helps avoid the results people worry about most: teeth that look too white, t
 
 It also helps your dentist plan precisely. A clear design means more careful preparation and fewer surprises along the way.
 
-Curious what your smile could look like? Book a [smile designing](/services/smile-designing) consultation and we'll start with a design you can see and try.`,
+Curious what your smile could look like? Book a smile designing consultation and we'll start with a design you can see and try.`,
           ar: `العلاج التجميلي للأسنان أمر شخصي، وكثير منه دائم. ويمنحك تصميم الابتسامة الرقمي رأياً في شكل ابتسامتك الجديدة قبل أن نلمس أي سن.
 
 ويساعد على تجنب النتائج التي يقلق منها الناس أكثر من غيرها: أسنان شديدة البياض أو كبيرة أو مسطحة أو ببساطة لا تشبههم. ولأن التصميم يُبنى حول وجهك ويُختبر في فمك، فمن المرجح أكثر بكثير أن تشعر بأن النتيجة النهائية هي ابتسامتك أنت.
 
 كما يساعد طبيبك على التخطيط بدقة. فالتصميم الواضح يعني تحضيراً أكثر عناية ومفاجآت أقل خلال الطريق.
 
-تتساءل كيف يمكن أن تبدو ابتسامتك؟ احجز استشارة [تصميم الابتسامة](/services/smile-designing) وسنبدأ بتصميم يمكنك رؤيته وتجربته.`,
+تتساءل كيف يمكن أن تبدو ابتسامتك؟ احجز استشارة تصميم الابتسامة وسنبدأ بتصميم يمكنك رؤيته وتجربته.`,
         },
       },
     ],

@@ -4,6 +4,7 @@ import { Link } from "@/i18n/navigation";
 import { getDoctors, getMergedPageCopy } from "@/lib/content/db";
 import { pickLocale } from "@/lib/content/page-defaults";
 import { t as tl } from "@/lib/content";
+import { realDoctors } from "@/lib/content/doctor-links";
 import { Reveal } from "@/components/motion/reveal";
 import { Button } from "@/components/ui/button";
 
@@ -13,7 +14,8 @@ export async function DoctorIntroSection() {
     getMergedPageCopy(),
     getDoctors(),
   ]);
-  const lead = doctors.find((d) => d.featured) ?? doctors[0];
+  const real = realDoctors(doctors);
+  const lead = real.find((d) => d.featured) ?? real[0];
   if (!lead) return null;
 
   return (

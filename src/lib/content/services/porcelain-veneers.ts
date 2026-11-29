@@ -175,7 +175,7 @@ We'll show you the options that suit your teeth during the design stage, along w
         en: `Here's what to expect, step by step:
 
 - **Consultation:** we check your teeth, gums and bite, and talk through what you'd like to change.
-- **Design:** we take photos, a short video and a scan with our [intraoral 3D scanner](/technology/intraoral-3d-scanner), then design your new teeth with [digital smile design](/technology/digital-smile-design).
+- **Design:** we take photos, a short video and a scan with our intraoral 3D scanner, then design your new teeth with digital smile design.
 - **Trial smile:** a temporary mock-up goes over your teeth so you can see the shape and length in the mirror. We adjust until you're happy.
 - **Preparation:** the teeth are gently prepared, usually under local anaesthetic, and scanned again. You leave with temporary veneers so you're never without a smile.
 - **Fitting:** your porcelain veneers are checked for fit and shade, then bonded in place. We check your bite carefully and polish the edges.
@@ -185,7 +185,7 @@ Most veneer treatments take two to three visits over 2 to 3 weeks. If whitening,
         ar: `هذا ما يمكنك توقعه خطوة بخطوة:
 
 - **الاستشارة:** نفحص أسنانك ولثتك وعضتك، ونتحدث عما تريد تغييره.
-- **التصميم:** نلتقط صوراً وفيديو قصيراً ونأخذ مسحاً بـ[الماسح الفموي ثلاثي الأبعاد](/technology/intraoral-3d-scanner)، ثم نصمم أسنانك الجديدة بنظام [تصميم الابتسامة الرقمي](/technology/digital-smile-design).
+- **التصميم:** نلتقط صوراً وفيديو قصيراً ونأخذ مسحاً بـالماسح الفموي ثلاثي الأبعاد، ثم نصمم أسنانك الجديدة بنظام تصميم الابتسامة الرقمي.
 - **الابتسامة التجريبية:** نضع نموذجاً مؤقتاً فوق أسنانك لترى الشكل والطول في المرآة، ونعدّل حتى تكون راضياً.
 - **التحضير:** تُحضّر الأسنان بلطف، عادةً تحت التخدير الموضعي، ثم نمسحها مجدداً. وتغادر بقشور مؤقتة حتى لا تبقى دون ابتسامة.
 - **التركيب:** نتحقق من ملاءمة قشور البورسلين ولونها، ثم نلصقها في مكانها. نفحص عضتك بعناية ونلمّع الحواف.

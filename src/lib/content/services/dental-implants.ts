@@ -172,7 +172,7 @@ At your consultation we'll show you which of these suit your mouth and what each
       body: {
         en: `Implant treatment happens in stages, with healing time in between. Here's the usual path:
 
-- **Consultation and 3D scan:** we examine your mouth and take a [CBCT 3D scan](/technology/cbct-3d-imaging) of your jaw. This shows the bone in three dimensions so we can plan the implant's size, position and angle before any surgery.
+- **Consultation and 3D scan:** we examine your mouth and take a CBCT 3D scan of your jaw. This shows the bone in three dimensions so we can plan the implant's size, position and angle before any surgery.
 - **Your plan and price:** we go through the options, the timeline and the full cost, including any grafting. You decide when you're ready.
 - **Preparing the area:** if a tooth needs to come out, or bone needs to be added, this happens first.
 - **Placing the implant:** done under local anaesthetic, so the area is numb and you're awake. A single implant usually takes about an hour. Most people say it felt easier than they expected.
@@ -182,7 +182,7 @@ At your consultation we'll show you which of these suit your mouth and what each
 From start to finish, most single implants take 3 to 6 months. Grafting, an extraction or a full arch can make it longer. We'll give you a realistic timeline at the start, and you'll see us for short check-ups along the way.`,
         ar: `تتم الزراعة على مراحل، بينها فترات للشفاء. هذا هو المسار المعتاد:
 
-- **الاستشارة والتصوير ثلاثي الأبعاد:** نفحص فمك ونأخذ [تصويراً مقطعياً ثلاثي الأبعاد](/technology/cbct-3d-imaging) للفك. يُظهر هذا العظم بأبعاده الثلاثة، فنخطط لحجم الزرعة وموضعها وزاويتها قبل أي جراحة.
+- **الاستشارة والتصوير ثلاثي الأبعاد:** نفحص فمك ونأخذ تصويراً مقطعياً ثلاثي الأبعاد للفك. يُظهر هذا العظم بأبعاده الثلاثة، فنخطط لحجم الزرعة وموضعها وزاويتها قبل أي جراحة.
 - **خطتك وتكلفتها:** نراجع معك الخيارات والمدة والتكلفة الكاملة، بما فيها أي ترقيع عظمي. وتقرر أنت متى تكون مستعداً.
 - **تجهيز المكان:** إذا كانت هناك سن تحتاج إلى خلع أو عظم يحتاج إلى إضافة، يتم ذلك أولاً.
 - **وضع الزرعة:** يتم تحت التخدير الموضعي، فتكون المنطقة مخدرة وأنت مستيقظ. تستغرق الزرعة الواحدة عادةً نحو ساعة، ويقول معظم المرضى إنها كانت أسهل مما توقعوا.

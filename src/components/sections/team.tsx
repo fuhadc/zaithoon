@@ -4,6 +4,7 @@ import { Link } from "@/i18n/navigation";
 import { getMergedPageCopy, getDoctors } from "@/lib/content/db";
 import { pickLocale } from "@/lib/content/page-defaults";
 import { t as tl } from "@/lib/content";
+import { doctorPath, realDoctors } from "@/lib/content/doctor-links";
 import { SectionHeader } from "@/components/layout/section-header";
 import { Stagger, StaggerItem } from "@/components/motion/reveal";
 
@@ -25,9 +26,9 @@ export async function TeamSection() {
         />
 
         <Stagger className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
-          {doctors.map((doctor) => (
+          {realDoctors(doctors).map((doctor) => (
             <StaggerItem key={doctor.id}>
-              <Link href={`/doctors/${encodeURIComponent(doctor.slug)}`} className="group block">
+              <Link href={doctorPath(doctor)} className="group block">
                 <div className="relative aspect-[3/4] overflow-hidden rounded-2xl">
                   <Image
                     src={doctor.image}

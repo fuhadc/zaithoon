@@ -111,7 +111,7 @@ Catching a cracked tooth early often means a crown can save it. Left too long, t
 
 Before a crown, the tooth and gums need to be healthy. Decay underneath must be removed, and gum inflammation should be settled so the crown edge sits on healthy gum. If the tooth's nerve is infected, root canal treatment comes first.
 
-Sometimes a crown isn't needed at all. A smaller break might be fixed with [tooth bonding](/services/tooth-bonding) or an onlay, which covers only part of the tooth and keeps more of your natural structure. We'll suggest the most conservative option that will last.`,
+Sometimes a crown isn't needed at all. A smaller break might be fixed with tooth bonding or an onlay, which covers only part of the tooth and keeps more of your natural structure. We'll suggest the most conservative option that will last.`,
         ar: `التيجان مخصصة غالباً للبالغين، لأنها تُستخدم على الأسنان الدائمة التي تضررت أو خضعت لترميمات كثيرة مع الوقت.
 
 **البالغون:** هم الأكثر حاجة إليها، غالباً بسبب أسنان قديمة خضعت لعدة حشوات، أو أسنان تشققت بسبب الصرير.
@@ -122,7 +122,7 @@ Sometimes a crown isn't needed at all. A smaller break might be fixed with [toot
 
 قبل تركيب التاج يجب أن تكون السن واللثة سليمتين. يجب إزالة أي تسوس تحت التاج، وتهدئة التهاب اللثة حتى تستقر حافة التاج على لثة سليمة. وإذا كان عصب السن مصاباً بعدوى، فعلاج العصب يأتي أولاً.
 
-أحياناً لا تحتاج إلى تاج على الإطلاق. فقد يُصلح الكسر الأصغر بـ[الترميم التجميلي](/services/tooth-bonding) أو بحشوة جزئية تغطي جزءاً من السن فقط وتحافظ على قدر أكبر من بنيتها الطبيعية. سنقترح الخيار الأكثر محافظة الذي يدوم.`,
+أحياناً لا تحتاج إلى تاج على الإطلاق. فقد يُصلح الكسر الأصغر بـالترميم التجميلي أو بحشوة جزئية تغطي جزءاً من السن فقط وتحافظ على قدر أكبر من بنيتها الطبيعية. سنقترح الخيار الأكثر محافظة الذي يدوم.`,
       },
     },
     {
@@ -212,7 +212,7 @@ Day to day, a crown needs the same care as your other teeth:
 - Brush twice a day, paying attention to where the crown meets the gum
 - Clean between your teeth daily, since the tooth under the crown can still decay at the edge
 - Avoid biting ice, nails or hard objects
-- Wear a [night guard](/services/night-guards) if you grind your teeth
+- Wear a night guard if you grind your teeth
 
 With good care and regular check-ups, crowns usually last many years.
 
@@ -228,7 +228,7 @@ Have a cracked or heavily filled tooth? Book an appointment and we'll check it f
 - نظّف أسنانك مرتين يومياً، مع الاهتمام بمكان التقاء التاج باللثة
 - نظّف ما بين أسنانك يومياً، فالسن تحت التاج قد تتسوس عند الحافة
 - تجنب قضم الثلج أو الأظافر أو الأشياء الصلبة
-- ارتدِ [واقي الأسنان الليلي](/services/night-guards) إذا كنت تصر على أسنانك
+- ارتدِ واقي الأسنان الليلي إذا كنت تصر على أسنانك
 
 مع العناية الجيدة والمراجعات الدورية، تدوم التيجان عادةً سنوات طويلة.
 

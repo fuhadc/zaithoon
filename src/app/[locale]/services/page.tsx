@@ -6,6 +6,8 @@ import { getPageCopy, getServices } from "@/lib/content/db";
 import { pickLocale } from "@/lib/content/page-defaults";
 import { t as tl } from "@/lib/content";
 import { PageHero } from "@/components/layout/page-hero";
+import { buildMetadata } from "@/lib/seo/metadata";
+import { STATIC_SEO } from "@/lib/seo/pages";
 import { CtaBand } from "@/components/sections/cta-band";
 
 export async function generateMetadata({
@@ -14,11 +16,7 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
-  const copy = await getPageCopy("services");
-  return {
-    title: pickLocale(copy, "services.title", locale),
-    description: pickLocale(copy, "services.body", locale),
-  };
+  return buildMetadata({ locale, path: "/services", seo: STATIC_SEO.services });
 }
 
 export default async function ServicesPage({
@@ -38,8 +36,8 @@ export default async function ServicesPage({
     <>
       <PageHero
         eyebrow={pickLocale(copy, "services.eyebrow", locale)}
-        title={pickLocale(copy, "services.title", locale)}
-        body={pickLocale(copy, "services.body", locale)}
+        title={locale === "ar" ? STATIC_SEO.services.h1.ar : STATIC_SEO.services.h1.en}
+        body={`${locale === "ar" ? STATIC_SEO.services.intro.ar : STATIC_SEO.services.intro.en} ${pickLocale(copy, "services.body", locale)}`.trim()}
       />
       <section className="mx-auto max-w-7xl px-6 py-20 lg:px-8 lg:py-28">
         <div className="grid gap-8 md:grid-cols-2">

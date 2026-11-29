@@ -155,7 +155,7 @@ None of these rules you out for good. They just need sorting first, and we'll bu
 
 **Gum contouring:** reshaping the gum line so teeth look more even, or to reduce a gummy smile. See [gum contouring](/services/gum-contouring).
 
-**Clear aligners:** lining teeth up first can mean less tooth needs to be removed for veneers, or none at all. See [clear aligners](/services/clear-aligners).
+**Clear aligners:** lining teeth up first can mean less tooth needs to be removed for veneers, or none at all. See clear aligners.
 
 **Crowns:** for teeth that are heavily filled or weak, a crown can protect the tooth and improve how it looks.
 
@@ -170,7 +170,7 @@ We'll explain which mix suits you, what each part costs, and the trade-offs, so 
 
 **تشكيل اللثة:** إعادة تشكيل خط اللثة لتبدو الأسنان متناسقة أكثر، أو لتقليل الابتسامة اللثوية. اطلع على [تشكيل اللثة](/services/gum-contouring).
 
-**التقويم الشفاف:** ترتيب الأسنان أولاً قد يعني الحاجة إلى إزالة جزء أقل من السن للقشور، أو عدم الحاجة إلى ذلك أصلاً. اطلع على [التقويم الشفاف](/services/clear-aligners).
+**التقويم الشفاف:** ترتيب الأسنان أولاً قد يعني الحاجة إلى إزالة جزء أقل من السن للقشور، أو عدم الحاجة إلى ذلك أصلاً. اطلع على التقويم الشفاف.
 
 **التيجان:** للأسنان كثيرة الحشوات أو الضعيفة، يحمي التاج السن ويحسن مظهرها.
 
@@ -186,7 +186,7 @@ We'll explain which mix suits you, what each part costs, and the trade-offs, so 
         en: `Here's how a typical smile design goes:
 
 - **Consultation:** we talk about what you'd like to change and check your teeth, gums and bite.
-- **Photos, video and scan:** we take smile photos, a short video and a 3D scan with our [intraoral scanner](/technology/intraoral-3d-scanner). The video shows us how your teeth and lips move when you talk and laugh.
+- **Photos, video and scan:** we take smile photos, a short video and a 3D scan with our intraoral scanner. The video shows us how your teeth and lips move when you talk and laugh.
 - **Digital design:** our dentists design the new smile on screen, tooth by tooth, around your face.
 - **Trial smile:** we place a temporary mock-up over your teeth so you can see and feel the design. Smile, talk, take photos. If you'd like something changed, we adjust the design.
 - **Treatment:** once you approve, we carry out the plan. For bonding or whitening that can be a single visit or two. For veneers, it's usually two to three visits.
@@ -196,7 +196,7 @@ Most plans take 2 to 4 weeks from design to finish. If aligners or gum work come
         ar: `هكذا يسير تصميم الابتسامة عادةً:
 
 - **الاستشارة:** نتحدث عما تريد تغييره، ونفحص أسنانك ولثتك وعضتك.
-- **الصور والفيديو والمسح:** نلتقط صوراً لابتسامتك وفيديو قصيراً، ونأخذ مسحاً ثلاثي الأبعاد بـ[الماسح الفموي](/technology/intraoral-3d-scanner). ويُظهر لنا الفيديو حركة أسنانك وشفتيك عندما تتحدث وتضحك.
+- **الصور والفيديو والمسح:** نلتقط صوراً لابتسامتك وفيديو قصيراً، ونأخذ مسحاً ثلاثي الأبعاد بـالماسح الفموي. ويُظهر لنا الفيديو حركة أسنانك وشفتيك عندما تتحدث وتضحك.
 - **التصميم الرقمي:** يصمم أطباؤنا الابتسامة الجديدة على الشاشة، سناً بسن، بما يتناسب مع وجهك.
 - **الابتسامة التجريبية:** نضع نموذجاً مؤقتاً فوق أسنانك لترى التصميم وتشعر به. ابتسم وتحدث والتقط الصور، وإذا أردت تغيير شيء فسنعدّل التصميم.
 - **العلاج:** بعد موافقتك ننفذ الخطة. قد يحتاج الترميم التجميلي أو التبييض إلى زيارة أو زيارتين، أما القشور فتحتاج عادةً إلى زيارتين أو ثلاث.
@@ -216,7 +216,7 @@ Most plans take 2 to 4 weeks from design to finish. If aligners or gum work come
 - Brush twice a day with a non-abrasive toothpaste and clean between your teeth daily
 - Go easy on coffee, tea and smoking, which stain natural teeth and the edges of bonding
 - Don't bite hard things like ice, pens or bottle caps with your front teeth
-- Wear a [night guard](/services/night-guards) if you grind your teeth
+- Wear a night guard if you grind your teeth
 - Keep up your regular check-ups and cleanings so we can spot small issues early
 
 Bonding may need touching up every few years, and whitening fades slowly over time. Veneers last longer but aren't forever. We'll tell you what to expect from each part of your plan.
@@ -229,7 +229,7 @@ Curious what your smile could look like? Book a consultation and we'll start wit
 - نظّف أسنانك مرتين يومياً بمعجون غير خشن، ونظّف ما بين الأسنان يومياً
 - قلّل من القهوة والشاي والتدخين، فهي تصبغ الأسنان الطبيعية وحواف الترميمات
 - لا تقضم الأشياء الصلبة مثل الثلج أو الأقلام أو أغطية الزجاجات بأسنانك الأمامية
-- ارتدِ [واقي الأسنان الليلي](/services/night-guards) إذا كنت تصر على أسنانك
+- ارتدِ واقي الأسنان الليلي إذا كنت تصر على أسنانك
 - التزم بالفحوصات والتنظيف الدوري حتى نكتشف المشكلات الصغيرة مبكراً
 
 قد يحتاج الترميم التجميلي إلى تجديد كل بضع سنوات، ويخف أثر التبييض تدريجياً مع الوقت. تدوم القشور أطول لكنها ليست دائمة. سنخبرك بما تتوقعه من كل جزء في خطتك.

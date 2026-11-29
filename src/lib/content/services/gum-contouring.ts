@@ -147,22 +147,22 @@ We'll check how much gum and bone you have before recommending anything.`,
 
 **Crown lengthening:** when the gum line can't move higher without also reshaping a little bone underneath. This is a slightly bigger procedure that may need stitches and a longer healing time. It's sometimes needed before crowns or veneers, or for a more significant gummy smile.
 
-**Combined with other treatment:** gum contouring is often planned together with [porcelain veneers](/services/porcelain-veneers), [teeth whitening](/services/teeth-whitening) or [tooth bonding](/services/tooth-bonding) for a balanced result.
+**Combined with other treatment:** gum contouring is often planned together with [porcelain veneers](/services/porcelain-veneers), teeth whitening or tooth bonding for a balanced result.
 
 **Other options for a gummy smile:** if your gummy smile is mainly due to lip movement or jaw growth, contouring alone may not be enough. We'll explain the other approaches and, where needed, refer you to a specialist.
 
-We'll use [digital smile design](/technology/digital-smile-design) where it helps, so you can see the planned gum line before anything is changed.`,
+We'll use digital smile design where it helps, so you can see the planned gum line before anything is changed.`,
         ar: `**تشكيل اللثة بالليزر:** الطريقة الأكثر شيوعاً لإزالة كمية صغيرة من اللثة الزائدة. يقص الليزر النسيج ويغلقه، فيكون النزيف قليلاً عادةً، دون غرز، مع تعافٍ أسرع.
 
 **إعادة تشكيل اللثة التقليدية:** باستخدام أدوات جراحية دقيقة، وتُستخدم أحياناً إلى جانب الليزر حسب المنطقة.
 
 **إطالة التاج:** عندما لا يمكن رفع خط اللثة دون إعادة تشكيل قليل من العظم تحته أيضاً. هذا إجراء أكبر قليلاً قد يحتاج إلى غرز وفترة شفاء أطول، وتكون الحاجة إليه أحياناً قبل التيجان أو القشور، أو للابتسامة اللثوية الأكثر وضوحاً.
 
-**مع علاجات أخرى:** غالباً ما يُخطط لتشكيل اللثة مع [قشور البورسلين](/services/porcelain-veneers) أو [تبييض الأسنان](/services/teeth-whitening) أو [الترميم التجميلي](/services/tooth-bonding) للحصول على نتيجة متوازنة.
+**مع علاجات أخرى:** غالباً ما يُخطط لتشكيل اللثة مع [قشور البورسلين](/services/porcelain-veneers) أو تبييض الأسنان أو الترميم التجميلي للحصول على نتيجة متوازنة.
 
 **خيارات أخرى للابتسامة اللثوية:** إذا كانت ابتسامتك اللثوية ناتجة أساساً عن حركة الشفة أو نمو الفك، فقد لا يكفي التشكيل وحده. وسنشرح لك الطرق الأخرى، ونحيلك إلى أخصائي عند الحاجة.
 
-سنستخدم [تصميم الابتسامة الرقمي](/technology/digital-smile-design) حيث يفيد، حتى ترى خط اللثة المخطط له قبل تغيير أي شيء.`,
+سنستخدم تصميم الابتسامة الرقمي حيث يفيد، حتى ترى خط اللثة المخطط له قبل تغيير أي شيء.`,
       },
     },
     {

@@ -42,7 +42,11 @@
     "body": "Meet the doctors who guide diagnosis, planning, and every stage of treatment.",
     "viewAll": "Meet the team",
     "experience": "Years experience",
-    "languages": "Languages"
+    "languages": "Languages",
+    "treatments": "Treatments",
+    "yourDentist": "Your dentist",
+    "viewProfile": "View profile",
+    "qualifications": "Qualifications"
   },
   "team": {
     "eyebrow": "The Team",

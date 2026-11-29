@@ -42,7 +42,11 @@
     "body": "تعرّف على الأطباء الذين يقودون التشخيص والتخطيط وكل مرحلة من العلاج.",
     "viewAll": "تعرف على الفريق",
     "experience": "سنوات خبرة",
-    "languages": "اللغات"
+    "languages": "اللغات",
+    "treatments": "العلاجات",
+    "yourDentist": "طبيبك",
+    "viewProfile": "عرض الملف الشخصي",
+    "qualifications": "المؤهلات"
   },
   "team": {
     "eyebrow": "الفريق",

@@ -107,7 +107,7 @@ If only one or two things bother you, a full makeover may be more than you need.
 
 **Your bite:** if your teeth are significantly crooked or your bite is off, straightening them first with [clear aligners](/services/clear-aligners) can mean far less tooth needs to be prepared, and a better result.
 
-**Grinding:** people who grind or clench heavily can chip porcelain. You'll likely need a [night guard](/services/night-guards) to protect your new teeth.
+**Grinding:** people who grind or clench heavily can chip porcelain. You'll likely need a night guard to protect your new teeth.
 
 **Big occasions:** many patients plan a Hollywood smile before a wedding. Talk to us a few months ahead if you can. It gives time for any treatment that needs to happen first, without rushing the design.
 
@@ -120,7 +120,7 @@ We'll be honest if we think a full makeover isn't the right fit, or if a gentler
 
 **عضتك:** إذا كانت أسنانك معوجة بشكل واضح أو كانت عضتك غير متوازنة، فإن تعديلها أولاً بـ[التقويم الشفاف](/services/clear-aligners) قد يعني الحاجة إلى تحضير أقل بكثير للأسنان، ونتيجة أفضل.
 
-**صرير الأسنان:** من يصر على أسنانه أو يضغط عليها بشدة قد يتسبب في كسر البورسلين. وستحتاج غالباً إلى [واقي أسنان ليلي](/services/night-guards) لحماية أسنانك الجديدة.
+**صرير الأسنان:** من يصر على أسنانه أو يضغط عليها بشدة قد يتسبب في كسر البورسلين. وستحتاج غالباً إلى واقي أسنان ليلي لحماية أسنانك الجديدة.
 
 **المناسبات الكبيرة:** يخطط كثير من المرضى لابتسامة هوليود قبل الزفاف. تحدث معنا قبل بضعة أشهر إن أمكن، فهذا يتيح وقتاً لأي علاج يجب أن يسبقها، دون استعجال التصميم.
 
@@ -137,13 +137,13 @@ We'll be honest if we think a full makeover isn't the right fit, or if a gentler
 
 **Porcelain veneers:** thin ceramic shells bonded to the front of each tooth. The most common choice when the teeth underneath are reasonably healthy. They need the least tooth preparation of the permanent options.
 
-**Crowns:** full caps used on teeth that are heavily filled, cracked or have had root canal treatment. A smile can mix veneers and crowns, matched to the same shade so they look like one set. See [dental crowns](/services/dental-crowns).
+**Crowns:** full caps used on teeth that are heavily filled, cracked or have had root canal treatment. A smile can mix veneers and crowns, matched to the same shade so they look like one set. See dental crowns.
 
 **Upper only, or both arches:** many people only treat the upper teeth, since those show most. Others include the lower front teeth so the two match.
 
 **Shade choice:** this is where many makeovers go wrong. Very white, flat-looking teeth can look artificial in daylight. We'll show you a range of shades on your trial smile so you can pick one that's bright but still believable.
 
-**Gum shaping:** if your gum line is uneven or shows a lot, [gum contouring](/services/gum-contouring) before the veneers can make the final result look more balanced.
+**Gum shaping:** if your gum line is uneven or shows a lot, gum contouring before the veneers can make the final result look more balanced.
 
 **Whitening the lower teeth:** if you're treating only the upper teeth, whitening the lowers first helps them match.
 
@@ -152,13 +152,13 @@ We'll explain the options that suit your mouth and give you an itemised price fo
 
 **قشور البورسلين:** طبقات خزفية رقيقة تُلصق على واجهة كل سن. الخيار الأكثر شيوعاً عندما تكون الأسنان تحتها سليمة بشكل معقول، وتحتاج إلى أقل قدر من تحضير الأسنان بين الخيارات الدائمة.
 
-**التيجان:** أغطية كاملة تُستخدم على الأسنان الكثيرة الحشوات أو المشروخة أو التي عولج عصبها. يمكن أن تجمع الابتسامة بين القشور والتيجان بلون واحد حتى تبدو كمجموعة واحدة. اطلع على [تيجان الأسنان](/services/dental-crowns).
+**التيجان:** أغطية كاملة تُستخدم على الأسنان الكثيرة الحشوات أو المشروخة أو التي عولج عصبها. يمكن أن تجمع الابتسامة بين القشور والتيجان بلون واحد حتى تبدو كمجموعة واحدة. اطلع على تيجان الأسنان.
 
 **الفك العلوي فقط أو الفكان معاً:** يكتفي كثيرون بعلاج الأسنان العلوية لأنها الأكثر ظهوراً، بينما يضيف آخرون الأسنان الأمامية السفلية حتى تتطابق مع العلوية.
 
 **اختيار اللون:** هنا تفشل كثير من حالات التجميل. الأسنان شديدة البياض والمسطحة قد تبدو مصطنعة في ضوء النهار. سنعرض عليك مجموعة من الألوان على ابتسامتك التجريبية لتختار لوناً مشرقاً يبدو طبيعياً.
 
-**تشكيل اللثة:** إذا كان خط لثتك غير متساوٍ أو يظهر بشكل كبير، فإن [تشكيل اللثة](/services/gum-contouring) قبل القشور قد يجعل النتيجة النهائية أكثر توازناً.
+**تشكيل اللثة:** إذا كان خط لثتك غير متساوٍ أو يظهر بشكل كبير، فإن تشكيل اللثة قبل القشور قد يجعل النتيجة النهائية أكثر توازناً.
 
 **تبييض الأسنان السفلية:** إذا كنت ستعالج الأسنان العلوية فقط، فإن تبييض السفلية أولاً يساعد على تطابقها.
 
@@ -175,7 +175,7 @@ We'll explain the options that suit your mouth and give you an itemised price fo
 
 - **Consultation:** we talk about what you'd like, check your teeth, gums and bite, and take X-rays.
 - **Get healthy first:** any decay, gum problems or nerve issues are treated before the cosmetic work starts.
-- **Design:** we take photos, video and a scan with our [intraoral 3D scanner](/technology/intraoral-3d-scanner), and design your new smile on screen.
+- **Design:** we take photos, video and a scan with our intraoral 3D scanner, and design your new smile on screen.
 - **Trial smile:** a temporary mock-up goes over your teeth. Wear it, smile, talk and take photos. We adjust the shape, length and shade until you're happy.
 - **Preparation:** under local anaesthetic, the teeth are gently prepared and scanned again. You leave with temporary veneers or crowns based on your approved design.
 - **Fitting:** your final porcelain is tried in, checked for fit, shade and bite, then bonded in place.
@@ -186,7 +186,7 @@ Once your teeth and gums are healthy, most Hollywood smiles take 2 to 4 weeks fr
 
 - **الاستشارة:** نتحدث عما تريده، ونفحص أسنانك ولثتك وعضتك، ونلتقط صور الأشعة.
 - **الصحة أولاً:** نعالج أي تسوس أو مشكلات في اللثة أو الأعصاب قبل بدء العمل التجميلي.
-- **التصميم:** نلتقط الصور والفيديو ونأخذ مسحاً بـ[الماسح الفموي ثلاثي الأبعاد](/technology/intraoral-3d-scanner)، ثم نصمم ابتسامتك الجديدة على الشاشة.
+- **التصميم:** نلتقط الصور والفيديو ونأخذ مسحاً بـالماسح الفموي ثلاثي الأبعاد، ثم نصمم ابتسامتك الجديدة على الشاشة.
 - **الابتسامة التجريبية:** نضع نموذجاً مؤقتاً فوق أسنانك. ارتدِه وابتسم وتحدث والتقط الصور، ونعدّل الشكل والطول واللون حتى تكون راضياً.
 - **التحضير:** تحت التخدير الموضعي تُحضّر الأسنان بلطف ثم تُمسح مجدداً. وتغادر بقشور أو تيجان مؤقتة مبنية على التصميم الذي وافقت عليه.
 - **التركيب:** نجرب البورسلين النهائي، ونتحقق من الملاءمة واللون والعضة، ثم نلصقه في مكانه.

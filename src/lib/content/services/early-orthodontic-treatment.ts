@@ -182,7 +182,7 @@ After early treatment, a retainer often holds the result until the rest of the a
         en: `Here's what to expect:
 
 - **Orthodontic check:** Dr. Nishad Methar looks at your child's teeth, bite, jaws and face, and asks about habits like thumb sucking or mouth breathing.
-- **Records:** if treatment might help, we take a scan with our [intraoral 3D scanner](/technology/intraoral-3d-scanner), photos and any X-rays needed. The scan means no messy impression trays for your child.
+- **Records:** if treatment might help, we take a scan with our intraoral 3D scanner, photos and any X-rays needed. The scan means no messy impression trays for your child.
 - **Your plan:** we explain what we've found, what treatment would involve, how long it should take and the cost. We'll also tell you what would happen if you waited.
 - **Fitting:** appliances are fitted in a short visit, and we show you and your child how to look after them. For expanders, we teach you how to turn the screw.
 - **Check-ups:** every 4 to 8 weeks, depending on the appliance.
@@ -193,7 +193,7 @@ Most early treatment takes 6 to 18 months. Expanders often do their main work in
         ar: `هذا ما يمكنك توقعه:
 
 - **فحص التقويم:** يفحص د. نشاد ميثار أسنان طفلك وعضته وفكيه ووجهه، ويسأل عن عادات مثل مص الإبهام أو التنفس من الفم.
-- **السجلات:** إذا كان العلاج قد يفيد، نأخذ مسحاً بـ[الماسح الفموي ثلاثي الأبعاد](/technology/intraoral-3d-scanner) وصوراً وأي أشعة لازمة. والمسح يعني عدم الحاجة إلى قوالب الطبعات المزعجة لطفلك.
+- **السجلات:** إذا كان العلاج قد يفيد، نأخذ مسحاً بـالماسح الفموي ثلاثي الأبعاد وصوراً وأي أشعة لازمة. والمسح يعني عدم الحاجة إلى قوالب الطبعات المزعجة لطفلك.
 - **خطتك:** نشرح ما وجدناه، وما يتضمنه العلاج، والمدة المتوقعة، والتكلفة. وسنخبرك أيضاً بما قد يحدث إذا انتظرت.
 - **التركيب:** تُركّب الأجهزة في زيارة قصيرة، ونعلمك أنت وطفلك كيفية العناية بها. وبالنسبة لأجهزة التوسيع، نعلمك طريقة تدوير البرغي.
 - **المراجعات:** كل ٤ إلى ٨ أسابيع، حسب نوع الجهاز.

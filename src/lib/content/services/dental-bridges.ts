@@ -139,7 +139,7 @@ We'll compare a bridge with an implant and a denture for your case, and explain 
         ar: "أنواع الجسور",
       },
       body: {
-        en: `**Traditional bridge:** crowns on the teeth either side hold the false tooth in between. The most common type, and very strong. See [dental crowns](/services/dental-crowns).
+        en: `**Traditional bridge:** crowns on the teeth either side hold the false tooth in between. The most common type, and very strong. See dental crowns.
 
 **Cantilever bridge:** the false tooth is supported by a crown on one side only. Used in specific situations, usually toward the front of the mouth where chewing forces are lower.
 
@@ -150,7 +150,7 @@ We'll compare a bridge with an implant and a denture for your case, and explain 
 **Materials:** bridges are usually made from zirconia or porcelain, chosen for strength at the back and a natural look at the front. Metal-ceramic is also an option in some cases.
 
 We'll recommend the type that fits the size of your gap, the health of the teeth beside it, and what matters most to you.`,
-        ar: `**الجسر التقليدي:** تيجان على الأسنان المجاورة من الجهتين تحمل السن الصناعية بينها. النوع الأكثر شيوعاً، وقوي جداً. اطلع على [تيجان الأسنان](/services/dental-crowns).
+        ar: `**الجسر التقليدي:** تيجان على الأسنان المجاورة من الجهتين تحمل السن الصناعية بينها. النوع الأكثر شيوعاً، وقوي جداً. اطلع على تيجان الأسنان.
 
 **الجسر المعلّق:** تُحمل السن الصناعية بتاج من جهة واحدة فقط. يُستخدم في حالات محددة، عادةً في مقدمة الفم حيث تكون قوة المضغ أقل.
 
@@ -175,7 +175,7 @@ We'll recommend the type that fits the size of your gap, the health of the teeth
 
 - **Check:** we examine the gap and the supporting teeth, and take X-rays.
 - **Preparation:** under local anaesthetic, the teeth either side are shaped to take crowns.
-- **Scan:** we take a digital scan with our [intraoral 3D scanner](/technology/intraoral-3d-scanner), record your bite and choose the shade with you.
+- **Scan:** we take a digital scan with our intraoral 3D scanner, record your bite and choose the shade with you.
 - **Temporary bridge:** you leave with a temporary bridge so the gap is filled and the prepared teeth are protected.
 
 **Second visit, about 1 to 2 weeks later:**
@@ -191,7 +191,7 @@ Each visit usually takes about an hour. A bonded bridge may need less preparatio
 
 - **الفحص:** نفحص الفراغ والأسنان الداعمة، ونلتقط صور الأشعة.
 - **التحضير:** تحت التخدير الموضعي، تُشكّل الأسنان المجاورة لتحمل التيجان.
-- **المسح:** نأخذ مسحاً رقمياً بـ[الماسح الفموي ثلاثي الأبعاد](/technology/intraoral-3d-scanner)، ونسجل عضتك، ونختار اللون معك.
+- **المسح:** نأخذ مسحاً رقمياً بـالماسح الفموي ثلاثي الأبعاد، ونسجل عضتك، ونختار اللون معك.
 - **الجسر المؤقت:** تغادر بجسر مؤقت يملأ الفراغ ويحمي الأسنان المحضّرة.
 
 **الزيارة الثانية، بعد أسبوع إلى أسبوعين تقريباً:**

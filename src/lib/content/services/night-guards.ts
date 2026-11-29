@@ -163,7 +163,7 @@ We'll recommend the type that suits how heavily you grind and any dental work yo
 
 - **Assessment:** we check your teeth for wear, cracks and chips, look at your jaw muscles and joints, and ask about symptoms like headaches or jaw pain.
 - **Scan:** a quick digital scan with our intraoral scanner, plus a record of how your teeth meet. No messy impression trays.
-- **Making the guard:** your guard is designed from the scan. Where possible, models are produced in our [3D printing lab](/technology/3d-printing-lab), which helps with fit and speed.
+- **Making the guard:** your guard is designed from the scan. Where possible, models are produced in our 3D printing lab, which helps with fit and speed.
 - **Fitting:** we check the guard fits snugly, feels comfortable and lets your teeth meet evenly when you bite on it. We adjust it if needed.
 - **Instructions:** we show you how to put it in, take it out and clean it.
 - **Review:** a follow-up visit after a few weeks to check how it's working and adjust the bite if needed.
@@ -173,7 +173,7 @@ Most guards are ready within a short time of your scan, and fitting takes about 
 
 - **التقييم:** نفحص أسنانك بحثاً عن التآكل والشروخ والكسور، وننظر إلى عضلات فكك ومفاصله، ونسألك عن أعراض مثل الصداع أو ألم الفك.
 - **المسح:** مسح رقمي سريع بالماسح الفموي، مع تسجيل طريقة التقاء أسنانك، دون قوالب طبعات مزعجة.
-- **صنع الواقي:** يُصمم الواقي من المسح. وحيثما أمكن، تُنتج النماذج في [مختبر الطباعة ثلاثية الأبعاد](/technology/3d-printing-lab) لدينا، مما يساعد على دقة الملاءمة وسرعة التجهيز.
+- **صنع الواقي:** يُصمم الواقي من المسح. وحيثما أمكن، تُنتج النماذج في مختبر الطباعة ثلاثية الأبعاد لدينا، مما يساعد على دقة الملاءمة وسرعة التجهيز.
 - **التركيب:** نتحقق من أن الواقي يلائم أسنانك بإحكام، ومريح، ويتيح لأسنانك أن تلتقي بتوازن عند العض عليه، ونعدّله عند الحاجة.
 - **التعليمات:** نعلمك طريقة وضعه وخلعه وتنظيفه.
 - **المراجعة:** زيارة متابعة بعد بضعة أسابيع للتحقق من فعاليته وتعديل العضّة عند الحاجة.

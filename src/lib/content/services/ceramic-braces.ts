@@ -203,7 +203,7 @@ At your consultation, Dr. Nishad Methar will tell you which options suit your bi
 - **Settling in:** we show you how to clean around the brackets and give you wax for any rubbing.
 - **Adjustments:** every 6 to 10 weeks we check progress, change the wire and replace the elastic ties. Fresh ties also keep the braces looking clean.
 - **Removal:** brackets are carefully removed, and your teeth are polished.
-- **Retainers:** fitted at the end to hold your new smile in place. See [retainers](/services/retainers).
+- **Retainers:** fitted at the end to hold your new smile in place. See retainers.
 
 Most treatments take 12 to 24 months. Simpler cases can be quicker, and complex bite correction takes longer. Wearing elastics as instructed and keeping your appointments make the biggest difference to your timeline.`,
         ar: `هذه هي الرحلة المعتادة:
@@ -214,7 +214,7 @@ Most treatments take 12 to 24 months. Simpler cases can be quicker, and complex 
 - **الاعتياد:** نعلمك طريقة التنظيف حول الحاصرات، ونعطيك شمعاً لأي احتكاك.
 - **جلسات الضبط:** كل ٦ إلى ١٠ أسابيع نتابع التقدم، ونغير السلك والأربطة المطاطية. والأربطة الجديدة تحافظ أيضاً على مظهر التقويم نظيفاً.
 - **الإزالة:** تُزال الحاصرات بعناية وتُلمّع أسنانك.
-- **المثبتات:** تُركّب في النهاية لتحافظ على ابتسامتك الجديدة. اطلع على [المثبتات](/services/retainers).
+- **المثبتات:** تُركّب في النهاية لتحافظ على ابتسامتك الجديدة. اطلع على المثبتات.
 
 تستغرق معظم العلاجات من ١٢ إلى ٢٤ شهراً. قد تكون الحالات الأبسط أسرع، بينما يستغرق تصحيح العضّة المعقدة وقتاً أطول. وارتداء الأربطة المطاطية حسب التعليمات والالتزام بالمواعيد هما أكثر ما يؤثر على مدة علاجك.`,
       },

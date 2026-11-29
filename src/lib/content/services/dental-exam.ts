@@ -157,7 +157,7 @@ We'll recommend an interval based on your own mouth and risk, rather than a one-
 
 **Fluoride or sealants:** especially for children and adults at higher risk of decay. See [dental sealants and fluoride](/services/dental-sealants-fluoride).
 
-**3D scan:** in some cases, a scan with our [intraoral 3D scanner](/technology/intraoral-3d-scanner) gives a detailed record of your teeth, useful for tracking wear or planning treatment.
+**3D scan:** in some cases, a scan with our intraoral 3D scanner gives a detailed record of your teeth, useful for tracking wear or planning treatment.
 
 **Advice:** brushing, cleaning between teeth, diet and habits like grinding or smoking.
 
@@ -174,7 +174,7 @@ If we find anything that needs treatment, we'll explain the options and costs, a
 
 **الفلورايد أو السدادات:** خاصة للأطفال والبالغين الأكثر عرضة للتسوس. اطلع على [سدادات الأسنان والفلورايد](/services/dental-sealants-fluoride).
 
-**المسح ثلاثي الأبعاد:** في بعض الحالات يقدم مسح بـ[الماسح الفموي ثلاثي الأبعاد](/technology/intraoral-3d-scanner) سجلاً مفصلاً لأسنانك، يفيد في متابعة التآكل أو التخطيط للعلاج.
+**المسح ثلاثي الأبعاد:** في بعض الحالات يقدم مسح بـالماسح الفموي ثلاثي الأبعاد سجلاً مفصلاً لأسنانك، يفيد في متابعة التآكل أو التخطيط للعلاج.
 
 **النصائح:** حول التنظيف بالفرشاة وما بين الأسنان والنظام الغذائي وعادات مثل الصرير أو التدخين.
 
@@ -229,7 +229,7 @@ If you're nervous about the dentist, tell us when you book. We'll take things at
 - Keep sugary snacks and drinks to mealtimes
 - Drink water between meals
 - If you smoke, try to stop. It affects your gums, healing and your risk of mouth cancer
-- Wear a mouthguard for contact sports, and a [night guard](/services/night-guards) if you grind
+- Wear a mouthguard for contact sports, and a night guard if you grind
 
 Don't wait for your next check-up if something changes. Pain, swelling, a broken tooth or a sore that won't heal are all reasons to call us sooner.
 
@@ -244,7 +244,7 @@ Due a check-up? Book your dental exam and we'll make sure everything's on track.
 - اجعل الوجبات الخفيفة والمشروبات السكرية مع الوجبات الرئيسية
 - اشرب الماء بين الوجبات
 - إذا كنت تدخن، فحاول التوقف، فالتدخين يؤثر على لثتك وعلى الشفاء ويزيد خطر سرطان الفم
-- ارتدِ واقي الفم في الرياضات التي فيها احتكاك، و[واقي الأسنان الليلي](/services/night-guards) إذا كنت تصر على أسنانك
+- ارتدِ واقي الفم في الرياضات التي فيها احتكاك، وواقي الأسنان الليلي إذا كنت تصر على أسنانك
 
 لا تنتظر موعد فحصك التالي إذا تغير شيء. الألم أو التورم أو السن المكسورة أو القرحة التي لا تلتئم كلها أسباب للاتصال بنا في وقت أقرب.
 

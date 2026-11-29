@@ -69,8 +69,8 @@ At Zaytoon, our dentists plan each extraction carefully, using [digital X-rays](
 - **Infection that can't be treated:** or an abscess that keeps coming back despite treatment
 - **A cracked or split tooth:** especially when the crack runs down into the root
 - **Advanced gum disease:** teeth that have lost most of their bone support and are very loose
-- **Crowding:** sometimes a tooth needs to come out to make room for [orthodontics](/services/orthodontics)
-- **Wisdom teeth:** that are stuck, infected or damaging other teeth. See [wisdom tooth removal](/services/wisdom-tooth-removal).
+- **Crowding:** sometimes a tooth needs to come out to make room for orthodontics
+- **Wisdom teeth:** that are stuck, infected or damaging other teeth. See wisdom tooth removal.
 - **Baby teeth:** that haven't fallen out and are blocking adult teeth
 - **Injury:** a tooth badly damaged in an accident
 
@@ -82,15 +82,15 @@ Signs you should get a tooth checked:
 - A tooth that's broken below the gum line
 - Pain when you bite on a tooth
 
-If you have swelling that's spreading to your eye or neck, a fever, or difficulty swallowing or breathing, get help the same day. See [emergency dental care](/services/emergency-dental-care).`,
+If you have swelling that's spreading to your eye or neck, a fever, or difficulty swallowing or breathing, get help the same day. See emergency dental care.`,
         ar: `من الأسباب الشائعة للخلع:
 
 - **التسوس الشديد:** عندما لا يتبقى من السن جزء سليم كافٍ لإصلاحها
 - **عدوى لا يمكن علاجها:** أو خراج يعود باستمرار رغم العلاج
 - **سن مشروخة أو مشقوقة:** خاصة عندما يمتد الشرخ إلى الجذر
 - **أمراض اللثة المتقدمة:** أسنان فقدت معظم دعمها العظمي وأصبحت متخلخلة جداً
-- **التزاحم:** أحياناً تحتاج سن إلى الخلع لتوفير مساحة لـ[التقويم](/services/orthodontics)
-- **أضراس العقل:** المنطمرة أو الملتهبة أو التي تتلف أسناناً أخرى. اطلع على [خلع ضرس العقل](/services/wisdom-tooth-removal).
+- **التزاحم:** أحياناً تحتاج سن إلى الخلع لتوفير مساحة لـالتقويم
+- **أضراس العقل:** المنطمرة أو الملتهبة أو التي تتلف أسناناً أخرى. اطلع على خلع ضرس العقل.
 - **الأسنان اللبنية:** التي لم تسقط وتعيق ظهور الأسنان الدائمة
 - **الإصابة:** سن تضررت بشدة في حادث
 
@@ -102,7 +102,7 @@ If you have swelling that's spreading to your eye or neck, a fever, or difficult
 - سن مكسورة تحت مستوى اللثة
 - ألم عند العض على سن معينة
 
-إذا كان لديك تورم يمتد إلى العين أو الرقبة، أو حمى، أو صعوبة في البلع أو التنفس، فاطلب المساعدة في اليوم نفسه. اطلع على [علاج الأسنان الطارئ](/services/emergency-dental-care).`,
+إذا كان لديك تورم يمتد إلى العين أو الرقبة، أو حمى، أو صعوبة في البلع أو التنفس، فاطلب المساعدة في اليوم نفسه. اطلع على علاج الأسنان الطارئ.`,
       },
     },
     {
@@ -113,7 +113,7 @@ If you have swelling that's spreading to your eye or neck, a fever, or difficult
       body: {
         en: `Extractions can be done for children, teens and adults. The approach depends on the tooth, your health and what comes next.
 
-**Children:** baby teeth are usually simpler to remove. We only take them out when needed, such as when a tooth is badly decayed, infected or blocking an adult tooth. If a baby tooth is lost early, a space maintainer may be needed. See [pediatric dentistry](/services/pediatric-dentistry).
+**Children:** baby teeth are usually simpler to remove. We only take them out when needed, such as when a tooth is badly decayed, infected or blocking an adult tooth. If a baby tooth is lost early, a space maintainer may be needed. See pediatric dentistry.
 
 **Teens:** extractions are sometimes part of orthodontic planning, or for wisdom teeth.
 
@@ -127,10 +127,10 @@ Before an extraction, tell us about:
 - Whether you're pregnant or might be
 - Whether you smoke, since it affects healing
 
-**Planning the gap:** if the tooth is visible when you smile, or important for chewing, it's worth thinking about replacement before the extraction. Sometimes a [dental implant](/services/dental-implants) can be placed at the same visit, or we can prepare the socket to make a future implant easier. Other options include a [dental bridge](/services/dental-bridges) or a [denture](/services/dentures).`,
+**Planning the gap:** if the tooth is visible when you smile, or important for chewing, it's worth thinking about replacement before the extraction. Sometimes a dental implant can be placed at the same visit, or we can prepare the socket to make a future implant easier. Other options include a dental bridge or a denture.`,
         ar: `يمكن إجراء الخلع للأطفال والمراهقين والبالغين، وتعتمد الطريقة على السن وصحتك وما سيأتي بعد ذلك.
 
-**الأطفال:** يكون خلع الأسنان اللبنية أبسط عادةً. ولا نخلعها إلا عند الحاجة، مثل أن تكون السن متسوسة بشدة أو مصابة بعدوى أو تعيق ظهور سن دائمة. وإذا فُقدت سن لبنية مبكراً، فقد يحتاج الطفل إلى حافظ مسافة. اطلع على [طب أسنان الأطفال](/services/pediatric-dentistry).
+**الأطفال:** يكون خلع الأسنان اللبنية أبسط عادةً. ولا نخلعها إلا عند الحاجة، مثل أن تكون السن متسوسة بشدة أو مصابة بعدوى أو تعيق ظهور سن دائمة. وإذا فُقدت سن لبنية مبكراً، فقد يحتاج الطفل إلى حافظ مسافة. اطلع على طب أسنان الأطفال.
 
 **المراهقون:** يكون الخلع أحياناً جزءاً من التخطيط للتقويم، أو لأضراس العقل.
 
@@ -144,7 +144,7 @@ Before an extraction, tell us about:
 - ما إذا كنتِ حاملاً أو قد تكونين كذلك
 - ما إذا كنت تدخن، لأن التدخين يؤثر على الشفاء
 
-**التخطيط للفراغ:** إذا كانت السن ظاهرة عند الابتسام أو مهمة للمضغ، فمن المفيد التفكير في تعويضها قبل الخلع. أحياناً يمكن وضع [زرعة أسنان](/services/dental-implants) في الزيارة نفسها، أو تجهيز مكان الخلع لتسهيل الزراعة لاحقاً. ومن الخيارات الأخرى [الجسر](/services/dental-bridges) أو [طقم الأسنان](/services/dentures).`,
+**التخطيط للفراغ:** إذا كانت السن ظاهرة عند الابتسام أو مهمة للمضغ، فمن المفيد التفكير في تعويضها قبل الخلع. أحياناً يمكن وضع زرعة أسنان في الزيارة نفسها، أو تجهيز مكان الخلع لتسهيل الزراعة لاحقاً. ومن الخيارات الأخرى الجسر أو طقم الأسنان.`,
       },
     },
     {

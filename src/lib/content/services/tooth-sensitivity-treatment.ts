@@ -164,9 +164,9 @@ Whatever your age, you don't have to live with it. Most sensitivity can be eased
 
 **Desensitising treatments:** special liquids or gels applied to sensitive areas to seal the dentine.
 
-**Bonding over exposed roots:** tooth-coloured composite can cover worn areas or exposed root surfaces. See [tooth bonding](/services/tooth-bonding).
+**Bonding over exposed roots:** tooth-coloured composite can cover worn areas or exposed root surfaces. See tooth bonding.
 
-**Fillings or crowns:** if decay, a leaking filling or a crack is the cause, we fix the tooth itself with a [tooth-colored filling](/services/tooth-colored-fillings) or a crown.
+**Fillings or crowns:** if decay, a leaking filling or a crack is the cause, we fix the tooth itself with a tooth-colored filling or a crown.
 
 **Gum treatment:** for sensitivity linked to gum disease or recession.
 
@@ -183,9 +183,9 @@ We'll start with the simplest option that should work, and step up only if neede
 
 **علاجات إزالة الحساسية:** سوائل أو أجلاء خاصة توضع على المناطق الحساسة لإغلاق العاج.
 
-**ترميم الجذور المكشوفة:** يمكن لمادة الكومبوزيت بلون الأسنان أن تغطي المناطق المتآكلة أو أسطح الجذور المكشوفة. اطلع على [الترميم التجميلي](/services/tooth-bonding).
+**ترميم الجذور المكشوفة:** يمكن لمادة الكومبوزيت بلون الأسنان أن تغطي المناطق المتآكلة أو أسطح الجذور المكشوفة. اطلع على الترميم التجميلي.
 
-**الحشوات أو التيجان:** إذا كان السبب تسوساً أو حشوة متسربة أو شرخاً، فنعالج السن نفسها بـ[حشوة بلون الأسنان](/services/tooth-colored-fillings) أو تاج.
+**الحشوات أو التيجان:** إذا كان السبب تسوساً أو حشوة متسربة أو شرخاً، فنعالج السن نفسها بـحشوة بلون الأسنان أو تاج.
 
 **علاج اللثة:** للحساسية المرتبطة بأمراض اللثة أو انحسارها.
 
@@ -206,7 +206,7 @@ We'll start with the simplest option that should work, and step up only if neede
 
 - **Your story:** we ask what triggers the sensitivity, which teeth are affected, how long it lasts and how long it's been happening. We'll also ask about your diet, brushing and any grinding.
 - **Exam:** we check for worn enamel, gum recession, cracks, decay and leaking fillings. We may gently test the teeth with air or cold to find the source.
-- **X-rays if needed:** [digital X-rays](/technology/digital-x-rays) help check for decay or problems with the nerve.
+- **X-rays if needed:** digital X-rays help check for decay or problems with the nerve.
 - **Your plan:** we explain what's causing your sensitivity and the treatment options.
 - **In-clinic treatment:** if needed, we apply a desensitising treatment or varnish, which takes a few minutes. Bonding or fillings may be done the same day or at a separate visit.
 - **Home care advice:** we show you how to brush gently and recommend a toothpaste that suits you.
@@ -217,7 +217,7 @@ Many people notice an improvement within a few weeks of changing their toothpast
 
 - **قصتك:** نسألك عما يثير الحساسية، والأسنان المتأثرة، ومدة استمرارها، ومنذ متى تحدث. وسنسألك أيضاً عن نظامك الغذائي وطريقة تنظيفك وأي صرير.
 - **الفحص:** نتحقق من تآكل المينا وانحسار اللثة والشروخ والتسوس والحشوات المتسربة. وقد نختبر الأسنان بلطف بالهواء أو البارد لتحديد المصدر.
-- **الأشعة عند الحاجة:** تساعد [الأشعة الرقمية](/technology/digital-x-rays) في التحقق من التسوس أو مشكلات العصب.
+- **الأشعة عند الحاجة:** تساعد الأشعة الرقمية في التحقق من التسوس أو مشكلات العصب.
 - **خطتك:** نشرح لك سبب الحساسية وخيارات العلاج.
 - **العلاج في العيادة:** عند الحاجة، نضع علاجاً لإزالة الحساسية أو طلاءً، ويستغرق ذلك بضع دقائق. وقد يتم الترميم أو الحشو في اليوم نفسه أو في زيارة منفصلة.
 - **نصائح العناية المنزلية:** نريك طريقة التنظيف بلطف، ونوصي بمعجون يناسبك.

@@ -3,12 +3,6 @@
 import { useLocale } from "next-intl";
 import { t as tl } from "@/lib/content";
 import { SectionHeader } from "@/components/layout/section-header";
-import {
-  Accordion,
-  AccordionContent,
-  AccordionItem,
-  AccordionTrigger,
-} from "@/components/ui/accordion";
 import { Reveal } from "@/components/motion/reveal";
 import type { FaqItem } from "@/types";
 import { cn } from "@/lib/utils";
@@ -47,16 +41,21 @@ export function FaqSection({
           />
         </Reveal>
         <Reveal className="lg:col-span-7" delay={0.1}>
-          <Accordion type="single" collapsible className="w-full">
+          {/* Answers are always open and in the server HTML, so search engines and AI crawlers can read them. */}
+          <dl className="w-full divide-y divide-border border-y border-border">
             {list.map((item) => (
-              <AccordionItem key={item.id} value={item.id}>
-                <AccordionTrigger>
-                  {tl(item.question, locale)}
-                </AccordionTrigger>
-                <AccordionContent>{tl(item.answer, locale)}</AccordionContent>
-              </AccordionItem>
+              <div key={item.id} className="py-6">
+                <dt>
+                  <h3 className="font-display text-lg text-foreground">
+                    {tl(item.question, locale)}
+                  </h3>
+                </dt>
+                <dd className="mt-3 leading-relaxed text-muted">
+                  {tl(item.answer, locale)}
+                </dd>
+              </div>
             ))}
-          </Accordion>
+          </dl>
         </Reveal>
       </div>
     </section>

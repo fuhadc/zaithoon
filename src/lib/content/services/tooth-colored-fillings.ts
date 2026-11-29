@@ -149,7 +149,7 @@ We'll always tell you which option will last best for that tooth.`,
 
 **Replacing silver (amalgam) fillings:** when needed, we remove the old filling carefully and replace it with composite or an onlay.
 
-**Bonding for cosmetic repairs:** for chips and small shape changes on front teeth, the same composite is used in [tooth bonding](/services/tooth-bonding).
+**Bonding for cosmetic repairs:** for chips and small shape changes on front teeth, the same composite is used in tooth bonding.
 
 We'll explain which option suits each tooth, and the cost of each, before we start.`,
         ar: `**حشوات الكومبوزيت (بلون الأسنان):** خيارنا المعتاد لمعظم حالات التسوس. تبدو طبيعية، وتلتصق بالسن، ويمكن إصلاحها إذا تكسرت.
@@ -162,7 +162,7 @@ We'll explain which option suits each tooth, and the cost of each, before we sta
 
 **استبدال الحشوات الفضية (الأملغم):** عند الحاجة، نزيل الحشوة القديمة بعناية ونستبدلها بالكومبوزيت أو بحشوة جزئية.
 
-**الترميم التجميلي للإصلاحات الجمالية:** للكسور وتغييرات الشكل الصغيرة في الأسنان الأمامية، يُستخدم الكومبوزيت نفسه في [الترميم التجميلي](/services/tooth-bonding).
+**الترميم التجميلي للإصلاحات الجمالية:** للكسور وتغييرات الشكل الصغيرة في الأسنان الأمامية، يُستخدم الكومبوزيت نفسه في الترميم التجميلي.
 
 سنشرح لك الخيار المناسب لكل سن، وتكلفة كل منها، قبل أن نبدأ.`,
       },
@@ -175,7 +175,7 @@ We'll explain which option suits each tooth, and the cost of each, before we sta
       body: {
         en: `Here's what happens during a typical filling:
 
-- **Check:** we examine the tooth and, if needed, take a [digital X-ray](/technology/digital-x-rays) to see how deep the decay goes.
+- **Check:** we examine the tooth and, if needed, take a digital X-ray to see how deep the decay goes.
 - **Numbing:** we numb the tooth with local anaesthetic. For very small or shallow fillings, numbing may not be needed.
 - **Removing decay:** the decayed part of the tooth is removed carefully, keeping as much healthy tooth as possible.
 - **Preparing the surface:** the tooth is cleaned, kept dry and treated so the composite can bond.
@@ -187,7 +187,7 @@ Most fillings take 30 to 60 minutes, depending on the size and number of teeth. 
 If you're nervous about fillings, tell us. We'll explain each step, check you're comfortable throughout, and let you take a break whenever you need one.`,
         ar: `هذا ما يحدث في الحشوة المعتادة:
 
-- **الفحص:** نفحص السن، ونلتقط [صورة أشعة رقمية](/technology/digital-x-rays) عند الحاجة لنرى عمق التسوس.
+- **الفحص:** نفحص السن، ونلتقط صورة أشعة رقمية عند الحاجة لنرى عمق التسوس.
 - **التخدير:** نخدّر السن بالتخدير الموضعي. وفي الحشوات الصغيرة جداً أو السطحية قد لا نحتاج إلى التخدير.
 - **إزالة التسوس:** يُزال الجزء المتسوس من السن بعناية، مع الحفاظ على أكبر قدر ممكن من السن السليمة.
 - **تحضير السطح:** تُنظّف السن وتُبقى جافة وتُعالج حتى يلتصق بها الكومبوزيت.
@@ -220,7 +220,7 @@ To make your filling last:
 - Clean between your teeth daily, since decay often starts again at the edges of fillings
 - Cut down on sugary snacks and drinks between meals
 - Avoid biting very hard things like ice or bones on filled teeth
-- Wear a [night guard](/services/night-guards) if you grind
+- Wear a night guard if you grind
 - Keep your regular check-ups so we can check your fillings
 
 With good care, composite fillings usually last many years, and a small chip can often be repaired without replacing the whole filling.
@@ -243,7 +243,7 @@ Have sensitivity or a rough spot on a tooth? Book a check and we'll take a look.
 - نظّف ما بين أسنانك يومياً، فالتسوس غالباً ما يبدأ من جديد عند حواف الحشوات
 - قلّل من الوجبات الخفيفة والمشروبات السكرية بين الوجبات
 - تجنب قضم الأشياء الصلبة جداً مثل الثلج أو العظام بالأسنان المحشوة
-- ارتدِ [واقي الأسنان الليلي](/services/night-guards) إذا كنت تصر على أسنانك
+- ارتدِ واقي الأسنان الليلي إذا كنت تصر على أسنانك
 - التزم بفحوصاتك الدورية حتى نتحقق من حشواتك
 
 مع العناية الجيدة، تدوم حشوات الكومبوزيت عادةً سنوات طويلة، ويمكن غالباً إصلاح الكسر الصغير دون استبدال الحشوة كاملة.

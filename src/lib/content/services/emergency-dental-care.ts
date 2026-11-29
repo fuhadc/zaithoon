@@ -207,7 +207,7 @@ Sometimes the first visit is about getting you out of pain, with the full repair
 - **Call us:** ring +968 9280 0161 during opening hours, Saturday to Thursday, 9 AM to 1 PM and 4:30 PM to 9 PM. Tell us what happened, when it started and how much pain you're in.
 - **Advice on the phone:** we'll tell you what to do in the meantime and how soon you need to be seen.
 - **Your appointment:** we'll offer the earliest slot we can, often the same day for urgent problems.
-- **Exam and X-ray:** we look at the problem and take [digital X-rays](/technology/digital-x-rays) to see what's happening below the surface.
+- **Exam and X-ray:** we look at the problem and take digital X-rays to see what's happening below the surface.
 - **Relief first:** we numb the area and treat the immediate problem, whether that's easing pain, draining an infection or fixing a broken tooth.
 - **Next steps:** we explain what we've done, what still needs doing and the cost, then book any follow-up.
 
@@ -219,7 +219,7 @@ Our clinic is in Al Amerat, on Al Ghubra Road, Muscat.`,
 - **اتصل بنا:** على ‎+968 9280 0161‎ خلال ساعات العمل، من السبت إلى الخميس، من ٩ صباحاً إلى ١ ظهراً ومن ٤:٣٠ إلى ٩ مساءً. أخبرنا بما حدث ومتى بدأ ومدى شدة الألم.
 - **النصيحة عبر الهاتف:** سنخبرك بما تفعله في الأثناء، ومدى سرعة حاجتك إلى الفحص.
 - **موعدك:** سنعرض عليك أقرب موعد ممكن، وغالباً في اليوم نفسه للمشكلات العاجلة.
-- **الفحص والأشعة:** نفحص المشكلة ونلتقط [صور أشعة رقمية](/technology/digital-x-rays) لنرى ما يحدث تحت السطح.
+- **الفحص والأشعة:** نفحص المشكلة ونلتقط صور أشعة رقمية لنرى ما يحدث تحت السطح.
 - **تخفيف الألم أولاً:** نخدّر المنطقة ونعالج المشكلة الفورية، سواء كان ذلك تخفيف الألم أو تصريف العدوى أو إصلاح سن مكسورة.
 - **الخطوات التالية:** نشرح لك ما قمنا به، وما زال يحتاج إلى علاج، والتكلفة، ثم نحجز أي موعد متابعة.
 
@@ -236,10 +236,10 @@ Our clinic is in Al Amerat, on Al Ghubra Road, Muscat.`,
       body: {
         en: `Many dental emergencies start as small problems that were easy to fix early. A few habits help you avoid them:
 
-- **Keep up your check-ups:** a [dental exam](/services/dental-exam) every 6 months catches decay and cracks before they turn into toothache
+- **Keep up your check-ups:** a dental exam every 6 months catches decay and cracks before they turn into toothache
 - **Don't ignore early signs:** sensitivity, a rough edge or a filling that feels odd are worth getting checked
 - **Wear a mouthguard for sport:** especially for football, martial arts and other contact sports
-- **Protect against grinding:** a [night guard](/services/night-guards) helps prevent cracked teeth if you clench or grind
+- **Protect against grinding:** a night guard helps prevent cracked teeth if you clench or grind
 - **Don't use your teeth as tools:** opening bottles or packets is a common cause of broken teeth
 - **Avoid chewing ice and very hard sweets:** they can crack teeth and fillings
 
@@ -250,10 +250,10 @@ Patients come to us in an emergency because we give clear advice on the phone an
 In pain right now? Call us on +968 9280 0161.`,
         ar: `تبدأ كثير من حالات الأسنان الطارئة كمشكلات صغيرة كان من السهل علاجها مبكراً. بعض العادات تساعدك على تجنبها:
 
-- **التزم بالفحوصات:** [فحص الأسنان](/services/dental-exam) كل ٦ أشهر يكتشف التسوس والشروخ قبل أن تتحول إلى ألم
+- **التزم بالفحوصات:** فحص الأسنان كل ٦ أشهر يكتشف التسوس والشروخ قبل أن تتحول إلى ألم
 - **لا تتجاهل العلامات المبكرة:** الحساسية أو الحافة الخشنة أو الحشوة التي تشعر بغرابتها تستحق الفحص
 - **ارتدِ واقي الفم في الرياضة:** خاصة في كرة القدم والفنون القتالية والرياضات الأخرى التي فيها احتكاك
-- **احمِ أسنانك من الصرير:** يساعد [واقي الأسنان الليلي](/services/night-guards) على منع تشقق الأسنان إذا كنت تضغط عليها أو تصر عليها
+- **احمِ أسنانك من الصرير:** يساعد واقي الأسنان الليلي على منع تشقق الأسنان إذا كنت تضغط عليها أو تصر عليها
 - **لا تستخدم أسنانك كأداة:** فتح الزجاجات أو العبوات سبب شائع لكسر الأسنان
 - **تجنب مضغ الثلج والحلوى الصلبة جداً:** فقد تشق الأسنان والحشوات
 

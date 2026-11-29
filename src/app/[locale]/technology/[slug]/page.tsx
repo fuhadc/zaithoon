@@ -6,6 +6,30 @@ import { technologies } from "@/lib/content/technology";
 import { t as tl } from "@/lib/content";
 import { LongFormDetail } from "@/components/content/long-form-detail";
 import { CLINIC } from "@/constants/clinic";
+import { buildMetadata } from "@/lib/seo/metadata";
+import { TECHNOLOGY_SEO, type PageSeo } from "@/lib/seo/pages";
+
+function techSeo(tech: { slug: string; name: { en: string; ar: string } }): PageSeo {
+  const known = TECHNOLOGY_SEO[tech.slug];
+  if (known) return known;
+  const en = tech.name.en;
+  const ar = tech.name.ar || en;
+  return {
+    title: {
+      en: `Best ${en} in Al Amerat, Muscat | Zaytoon Dental`,
+      ar: `أفضل ${ar} في العامرات، مسقط | مركز زيتون لطب الأسنان والتقويم`,
+    },
+    description: {
+      en: `${en} at Zaytoon Dental & Orthodontic Center in Al Amerat, Muscat. See how it helps your treatment, then book a consultation.`,
+      ar: `${ar} في مركز زيتون لطب الأسنان والتقويم في العامرات، مسقط. تعرّف كيف يساعد علاجك، ثم احجز استشارتك.`,
+    },
+    h1: { en: `${en} in Al Amerat, Muscat`, ar: `${ar} في العامرات، مسقط` },
+    intro: {
+      en: `We use ${en} at our clinic in Al Amerat, Muscat.`,
+      ar: `نستخدم ${ar} في عيادتنا في العامرات، مسقط.`,
+    },
+  };
+}
 
 export function generateStaticParams() {
   return technologies.map((t) => ({ slug: t.slug }));
@@ -19,13 +43,12 @@ export async function generateMetadata({
   const { locale, slug } = await params;
   const tech = await getTechnologyBySlug(slug);
   if (!tech) return {};
-  return {
-    title: tl(tech.name, locale),
-    description: tl(tech.summary ?? tech.shortDescription, locale).slice(0, 160),
-    openGraph: {
-      images: [tech.image],
-    },
-  };
+  return buildMetadata({
+    locale,
+    path: `/technology/${tech.slug}`,
+    seo: techSeo(tech),
+    image: tech.image,
+  });
 }
 
 export default async function TechnologyDetailPage({
@@ -42,11 +65,14 @@ export default async function TechnologyDetailPage({
   const tt = await getTranslations("technology");
   const nav = await getTranslations("nav");
   const name = tl(tech.name, locale);
+  const seo = techSeo(tech);
 
   return (
     <LongFormDetail
       item={tech}
       locale={locale}
+      heading={locale === "ar" ? seo.h1.ar : seo.h1.en}
+      intro={locale === "ar" ? seo.intro.ar : seo.intro.en}
       labels={{
         eyebrow: tt("eyebrow"),
         atAGlance: t("atAGlance"),

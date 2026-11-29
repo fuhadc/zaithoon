@@ -174,7 +174,7 @@ We'll show you which options fit your bone, your health and your budget, and giv
         en: `Full-arch treatment is planned carefully, because the planning decides how well the final teeth fit and last.
 
 - **Consultation and records:** we examine your mouth, discuss your health and medicines, and take a [CBCT 3D scan](/technology/cbct-3d-imaging), photos and a digital scan.
-- **Digital plan:** our dentists plan each implant's position, angle and length on the 3D scan. Where helpful, a surgical guide made in our [3D printing lab](/technology/3d-printing-lab) transfers that plan to the surgery.
+- **Digital plan:** our dentists plan each implant's position, angle and length on the 3D scan. Where helpful, a surgical guide made in our 3D printing lab transfers that plan to the surgery.
 - **Your plan and price:** we go through the full timeline and cost in writing, including temporary and final teeth.
 - **Surgery day:** under local anaesthetic, any remaining teeth that can't be saved are removed and the implants are placed. Some patients also choose sedation, which we'll discuss with you.
 - **Temporary teeth:** a fixed temporary bridge is attached when the implants allow, often the same day or within a short time.
@@ -185,7 +185,7 @@ From surgery to final teeth usually takes about 3 to 6 months. We'll give you a 
         ar: `يُخطط لعلاج الفك الكامل بعناية، لأن التخطيط هو ما يحدد مدى ملاءمة الأسنان النهائية ودوامها.
 
 - **الاستشارة والسجلات:** نفحص فمك، ونناقش صحتك وأدويتك، ونأخذ [تصويراً ثلاثي الأبعاد CBCT](/technology/cbct-3d-imaging) وصوراً ومسحاً رقمياً.
-- **الخطة الرقمية:** يخطط أطباؤنا لموضع كل زرعة وزاويتها وطولها على التصوير ثلاثي الأبعاد. وعند الحاجة، ينقل دليل جراحي يُصنع في [مختبر الطباعة ثلاثية الأبعاد](/technology/3d-printing-lab) هذه الخطة إلى الجراحة.
+- **الخطة الرقمية:** يخطط أطباؤنا لموضع كل زرعة وزاويتها وطولها على التصوير ثلاثي الأبعاد. وعند الحاجة، ينقل دليل جراحي يُصنع في مختبر الطباعة ثلاثية الأبعاد هذه الخطة إلى الجراحة.
 - **خطتك وتكلفتها:** نراجع معك المدة الكاملة والتكلفة كتابياً، بما فيها الأسنان المؤقتة والنهائية.
 - **يوم الجراحة:** تحت التخدير الموضعي، تُخلع أي أسنان متبقية لا يمكن إنقاذها وتوضع الزرعات. ويختار بعض المرضى التهدئة أيضاً، وسنناقش ذلك معك.
 - **الأسنان المؤقتة:** يُثبّت جسر مؤقت ثابت عندما تسمح الزرعات بذلك، غالباً في اليوم نفسه أو خلال فترة قصيرة.

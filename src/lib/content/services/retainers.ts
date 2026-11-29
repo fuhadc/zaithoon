@@ -99,7 +99,7 @@ If your teeth have moved a little, a new retainer can sometimes gently bring the
 
 **Adults who had braces years ago:** if you've lost or stopped wearing your retainer and your teeth are still in a good position, a new one can help keep them there.
 
-**People with gum disease:** when gum and bone support has been lost, teeth can drift more easily. A fixed retainer is sometimes used to help stabilise them, alongside [gum disease treatment](/services/gum-disease-treatment).
+**People with gum disease:** when gum and bone support has been lost, teeth can drift more easily. A fixed retainer is sometimes used to help stabilise them, alongside gum disease treatment.
 
 **After some cosmetic work:** if teeth were lined up before veneers or bonding, a retainer may help keep them stable.
 
@@ -110,7 +110,7 @@ There's no age limit. As long as you have teeth that you want to stay where they
 
 **البالغون الذين ارتدوا التقويم قبل سنوات:** إذا فقدت مثبّتك أو توقفت عن ارتدائه وما زالت أسنانك في وضع جيد، فقد يساعدك مثبّت جديد على إبقائها كذلك.
 
-**مرضى اللثة:** عندما يُفقد جزء من دعم اللثة والعظم، تتحرك الأسنان بسهولة أكبر. ويُستخدم أحياناً مثبّت ثابت للمساعدة في تثبيتها، إلى جانب [علاج أمراض اللثة](/services/gum-disease-treatment).
+**مرضى اللثة:** عندما يُفقد جزء من دعم اللثة والعظم، تتحرك الأسنان بسهولة أكبر. ويُستخدم أحياناً مثبّت ثابت للمساعدة في تثبيتها، إلى جانب علاج أمراض اللثة.
 
 **بعد بعض العلاجات التجميلية:** إذا رُتبت الأسنان قبل القشور أو الترميم التجميلي، فقد يساعد المثبّت على الحفاظ على استقرارها.
 
@@ -167,9 +167,9 @@ Dr. Nishad Methar will recommend the type that suits your teeth, how much they m
       body: {
         en: `**After your orthodontic treatment:**
 
-- **Scan:** before or just after your braces come off, we take a scan with our [intraoral 3D scanner](/technology/intraoral-3d-scanner). No messy impression trays.
+- **Scan:** before or just after your braces come off, we take a scan with our intraoral 3D scanner. No messy impression trays.
 - **Fixed retainer:** if you're having one, it's bonded behind your front teeth, usually on the day your braces come off.
-- **Removable retainer:** made from your scan and fitted within a short time. Where possible, models are produced in our [3D printing lab](/technology/3d-printing-lab).
+- **Removable retainer:** made from your scan and fitted within a short time. Where possible, models are produced in our 3D printing lab.
 - **Instructions:** we explain how often to wear it, how to clean it and what to do if it's lost or damaged.
 - **Reviews:** we check your retainers and teeth at follow-up visits, then at your regular dental check-ups.
 
@@ -182,9 +182,9 @@ Dr. Nishad Methar will recommend the type that suits your teeth, how much they m
 Most people wear removable retainers full-time for a short period at first, then move to nights only. Dr. Nishad Methar will give you a wearing plan based on your case.`,
         ar: `**بعد علاج التقويم:**
 
-- **المسح:** قبل إزالة التقويم أو بعدها مباشرة، نأخذ مسحاً بـ[الماسح الفموي ثلاثي الأبعاد](/technology/intraoral-3d-scanner)، دون قوالب طبعات مزعجة.
+- **المسح:** قبل إزالة التقويم أو بعدها مباشرة، نأخذ مسحاً بـالماسح الفموي ثلاثي الأبعاد، دون قوالب طبعات مزعجة.
 - **المثبّت الثابت:** إذا كان ضمن خطتك، يُثبّت خلف أسنانك الأمامية، عادةً في يوم إزالة التقويم.
-- **المثبّت المتحرك:** يُصنع من المسح ويُركّب خلال فترة قصيرة. وحيثما أمكن، تُنتج النماذج في [مختبر الطباعة ثلاثية الأبعاد](/technology/3d-printing-lab) لدينا.
+- **المثبّت المتحرك:** يُصنع من المسح ويُركّب خلال فترة قصيرة. وحيثما أمكن، تُنتج النماذج في مختبر الطباعة ثلاثية الأبعاد لدينا.
 - **التعليمات:** نشرح لك عدد ساعات الارتداء، وطريقة التنظيف، وما تفعله إذا ضاع المثبّت أو تلف.
 - **المراجعات:** نفحص المثبتات وأسنانك في زيارات المتابعة، ثم في فحوصات الأسنان الدورية.
 

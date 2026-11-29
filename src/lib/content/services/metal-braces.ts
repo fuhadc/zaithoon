@@ -181,7 +181,7 @@ Dr. Nishad Methar will explain which parts your treatment needs and why, so ther
       body: {
         en: `Here's what to expect:
 
-- **Consultation:** Dr. Nishad Methar examines your teeth, jaws and face, and we take a scan with our [intraoral 3D scanner](/technology/intraoral-3d-scanner), photos and X-rays.
+- **Consultation:** Dr. Nishad Methar examines your teeth, jaws and face, and we take a scan with our intraoral 3D scanner, photos and X-rays.
 - **Your plan:** we explain what needs correcting, the options, how long it should take and the cost. Nothing starts until you're happy.
 - **Fitting day:** the teeth are cleaned, and brackets are bonded on one by one before the wire is placed. It takes about one to two hours and doesn't need an injection.
 - **Getting used to them:** we show you how to clean around the braces and give you wax for any rubbing.
@@ -192,7 +192,7 @@ Dr. Nishad Methar will explain which parts your treatment needs and why, so ther
 Most metal braces treatments take 12 to 24 months. Simple cases can be quicker, while complex bites or jaw correction take longer. Wearing elastics as instructed and keeping appointments are the two biggest things that keep you on track.`,
         ar: `هذا ما يمكنك توقعه:
 
-- **الاستشارة:** يفحص د. نشاد ميثار أسنانك وفكيك ووجهك، ونأخذ مسحاً بـ[الماسح الفموي ثلاثي الأبعاد](/technology/intraoral-3d-scanner) وصوراً وأشعة.
+- **الاستشارة:** يفحص د. نشاد ميثار أسنانك وفكيك ووجهك، ونأخذ مسحاً بـالماسح الفموي ثلاثي الأبعاد وصوراً وأشعة.
 - **خطتك:** نشرح ما يحتاج إلى تصحيح، والخيارات، والمدة المتوقعة، والتكلفة. ولا نبدأ شيئاً قبل أن تكون راضياً.
 - **يوم التركيب:** تُنظّف الأسنان، ثم تُثبّت الحاصرات واحدة تلو الأخرى قبل وضع السلك. يستغرق ذلك نحو ساعة إلى ساعتين ولا يحتاج إلى حقن.
 - **الاعتياد على التقويم:** نعلمك طريقة التنظيف حول التقويم، ونعطيك شمعاً لأي احتكاك.
