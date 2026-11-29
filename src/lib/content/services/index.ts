@@ -4,15 +4,20 @@ import { orthodonticsContent } from "./orthodontics";
 import { allOn4DentalImplantsContent } from "./all-on-4-dental-implants";
 import { ceramicBracesContent } from "./ceramic-braces";
 import { clearAlignersContent } from "./clear-aligners";
+import { deepCleaningContent } from "./deep-cleaning";
 import { dentalBridgesContent } from "./dental-bridges";
 import { dentalCrownsContent } from "./dental-crowns";
+import { dentalExamContent } from "./dental-exam";
 import { dentalImplantsContent } from "./dental-implants";
+import { dentalSealantsFluorideContent } from "./dental-sealants-fluoride";
 import { denturesContent } from "./dentures";
 import { earlyOrthodonticTreatmentContent } from "./early-orthodontic-treatment";
 import { emergencyDentalCareContent } from "./emergency-dental-care";
+import { gumContouringContent } from "./gum-contouring";
 import { gumDiseaseTreatmentContent } from "./gum-disease-treatment";
 import { hollywoodSmileContent } from "./hollywood-smile";
 import { metalBracesContent } from "./metal-braces";
+import { nightGuardsContent } from "./night-guards";
 import { pediatricDentistryContent } from "./pediatric-dentistry";
 import { porcelainVeneersContent } from "./porcelain-veneers";
 import { retainersContent } from "./retainers";
@@ -31,15 +36,20 @@ export const serviceLongForm: Record<string, LongFormContent> = {
   "all-on-4-dental-implants": allOn4DentalImplantsContent,
   "ceramic-braces": ceramicBracesContent,
   "clear-aligners": clearAlignersContent,
+  "deep-cleaning": deepCleaningContent,
   "dental-bridges": dentalBridgesContent,
   "dental-crowns": dentalCrownsContent,
+  "dental-exam": dentalExamContent,
   "dental-implants": dentalImplantsContent,
+  "dental-sealants-fluoride": dentalSealantsFluorideContent,
   dentures: denturesContent,
   "early-orthodontic-treatment": earlyOrthodonticTreatmentContent,
   "emergency-dental-care": emergencyDentalCareContent,
+  "gum-contouring": gumContouringContent,
   "gum-disease-treatment": gumDiseaseTreatmentContent,
   "hollywood-smile": hollywoodSmileContent,
   "metal-braces": metalBracesContent,
+  "night-guards": nightGuardsContent,
   "pediatric-dentistry": pediatricDentistryContent,
   "porcelain-veneers": porcelainVeneersContent,
   retainers: retainersContent,
