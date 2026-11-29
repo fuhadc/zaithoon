@@ -1,11 +1,16 @@
 import type { Service } from "@/types";
 import type { LongFormContent } from "./types";
 import { orthodonticsContent } from "./orthodontics";
-import { dentalImplantsContent } from "./dental-implants";
+import { allOn4DentalImplantsContent } from "./all-on-4-dental-implants";
 import { clearAlignersContent } from "./clear-aligners";
-import { smileDesigningContent } from "./smile-designing";
+import { dentalCrownsContent } from "./dental-crowns";
+import { dentalImplantsContent } from "./dental-implants";
+import { hollywoodSmileContent } from "./hollywood-smile";
 import { porcelainVeneersContent } from "./porcelain-veneers";
+import { rootCanalTreatmentContent } from "./root-canal-treatment";
+import { smileDesigningContent } from "./smile-designing";
 import { teethWhiteningContent } from "./teeth-whitening";
+import { wisdomToothRemovalContent } from "./wisdom-tooth-removal";
 
 /**
  * Built-in long-form copy, keyed by the service slug used on the live site.
@@ -13,11 +18,16 @@ import { teethWhiteningContent } from "./teeth-whitening";
  */
 export const serviceLongForm: Record<string, LongFormContent> = {
   orthodontics: orthodonticsContent,
-  "dental-implants": dentalImplantsContent,
+  "all-on-4-dental-implants": allOn4DentalImplantsContent,
   "clear-aligners": clearAlignersContent,
-  "smile-designing": smileDesigningContent,
+  "dental-crowns": dentalCrownsContent,
+  "dental-implants": dentalImplantsContent,
+  "hollywood-smile": hollywoodSmileContent,
   "porcelain-veneers": porcelainVeneersContent,
+  "root-canal-treatment": rootCanalTreatmentContent,
+  "smile-designing": smileDesigningContent,
   "teeth-whitening": teethWhiteningContent,
+  "wisdom-tooth-removal": wisdomToothRemovalContent,
 };
 
 /**
