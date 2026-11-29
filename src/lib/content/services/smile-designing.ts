@@ -186,7 +186,7 @@ We'll explain which mix suits you, what each part costs, and the trade-offs, so 
         en: `Here's how a typical smile design goes:
 
 - **Consultation:** we talk about what you'd like to change and check your teeth, gums and bite.
-- **Photos, video and scan:** we take smile photos, a short video and a 3D scan with our [intraoral scanner](/technology/intraoral-3d-scanner). These let us study your smile in motion, not just in a still picture.
+- **Photos, video and scan:** we take smile photos, a short video and a 3D scan with our [intraoral scanner](/technology/intraoral-3d-scanner). The video shows us how your teeth and lips move when you talk and laugh.
 - **Digital design:** our dentists design the new smile on screen, tooth by tooth, around your face.
 - **Trial smile:** we place a temporary mock-up over your teeth so you can see and feel the design. Smile, talk, take photos. If you'd like something changed, we adjust the design.
 - **Treatment:** once you approve, we carry out the plan. For bonding or whitening that can be a single visit or two. For veneers, it's usually two to three visits.
@@ -196,7 +196,7 @@ Most plans take 2 to 4 weeks from design to finish. If aligners or gum work come
         ar: `هكذا يسير تصميم الابتسامة عادةً:
 
 - **الاستشارة:** نتحدث عما تريد تغييره، ونفحص أسنانك ولثتك وعضتك.
-- **الصور والفيديو والمسح:** نلتقط صوراً لابتسامتك وفيديو قصيراً، ونأخذ مسحاً ثلاثي الأبعاد بـ[الماسح الفموي](/technology/intraoral-3d-scanner). يتيح لنا ذلك دراسة ابتسامتك وهي في حركة، وليس في صورة ثابتة فقط.
+- **الصور والفيديو والمسح:** نلتقط صوراً لابتسامتك وفيديو قصيراً، ونأخذ مسحاً ثلاثي الأبعاد بـ[الماسح الفموي](/technology/intraoral-3d-scanner). ويُظهر لنا الفيديو حركة أسنانك وشفتيك عندما تتحدث وتضحك.
 - **التصميم الرقمي:** يصمم أطباؤنا الابتسامة الجديدة على الشاشة، سناً بسن، بما يتناسب مع وجهك.
 - **الابتسامة التجريبية:** نضع نموذجاً مؤقتاً فوق أسنانك لترى التصميم وتشعر به. ابتسم وتحدث والتقط الصور، وإذا أردت تغيير شيء فسنعدّل التصميم.
 - **العلاج:** بعد موافقتك ننفذ الخطة. قد يحتاج الترميم التجميلي أو التبييض إلى زيارة أو زيارتين، أما القشور فتحتاج عادةً إلى زيارتين أو ثلاث.

@@ -71,7 +71,7 @@ Signs it might be worth exploring:
 - You hide your teeth when you smile or laugh
 - You've tried whitening and the colour still isn't right
 - You have a lot of old dental work that no longer matches
-- You'd like a noticeable change, not just a small touch-up
+- You'd like a noticeable change to your whole smile
 
 If only one or two things bother you, a full makeover may be more than you need. Whitening, a few veneers or [tooth bonding](/services/tooth-bonding) can sometimes get you most of the way there, and we'll tell you if that's the case.`,
         ar: `صُممت ابتسامة هوليود لمن يرغبون في تغيير عدة أمور في وقت واحد:
@@ -88,7 +88,7 @@ If only one or two things bother you, a full makeover may be more than you need.
 - تخفي أسنانك عندما تبتسم أو تضحك
 - جربت التبييض وما زال اللون غير مناسب
 - لديك ترميمات قديمة كثيرة لم تعد متناسقة
-- تريد تغييراً ملحوظاً، وليس لمسة بسيطة فقط
+- تريد تغييراً ملحوظاً في ابتسامتك كلها
 
 إذا كان ما يزعجك أمراً أو أمرين فقط، فقد يكون التجديد الكامل أكثر مما تحتاج. أحياناً يحقق لك التبييض أو بضع قشور أو [الترميم التجميلي](/services/tooth-bonding) معظم ما تريد، وسنخبرك إن كان الأمر كذلك.`,
       },

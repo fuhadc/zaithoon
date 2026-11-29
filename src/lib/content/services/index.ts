@@ -25,6 +25,10 @@ import { rootCanalTreatmentContent } from "./root-canal-treatment";
 import { smileDesigningContent } from "./smile-designing";
 import { teethScalingPolishingContent } from "./teeth-scaling-polishing";
 import { teethWhiteningContent } from "./teeth-whitening";
+import { toothBondingContent } from "./tooth-bonding";
+import { toothColoredFillingsContent } from "./tooth-colored-fillings";
+import { toothExtractionContent } from "./tooth-extraction";
+import { toothSensitivityTreatmentContent } from "./tooth-sensitivity-treatment";
 import { wisdomToothRemovalContent } from "./wisdom-tooth-removal";
 
 /**
@@ -57,6 +61,10 @@ export const serviceLongForm: Record<string, LongFormContent> = {
   "smile-designing": smileDesigningContent,
   "teeth-scaling-polishing": teethScalingPolishingContent,
   "teeth-whitening": teethWhiteningContent,
+  "tooth-bonding": toothBondingContent,
+  "tooth-colored-fillings": toothColoredFillingsContent,
+  "tooth-extraction": toothExtractionContent,
+  "tooth-sensitivity-treatment": toothSensitivityTreatmentContent,
   "wisdom-tooth-removal": wisdomToothRemovalContent,
 };
 

@@ -220,7 +220,7 @@ Most people wear removable retainers full-time for a short period at first, then
 
 If your removable retainer ever feels tight, wear it more often for a few days, and let us know. That tightness is a sign your teeth have started to move.
 
-Patients choose Zaytoon for retainers because they're part of the plan from the start, not an afterthought. Your retainers are made from a precise digital scan, checked by an orthodontist, and reviewed at your regular visits.
+Patients choose Zaytoon for retainers because they're planned in from the start of treatment. Your retainers are made from a precise digital scan, checked by an orthodontist, and reviewed at your regular visits.
 
 Lost your retainer or noticed your teeth moving? Book a check and we'll get you sorted.`,
         ar: `**المثبتات المتحركة:**
@@ -240,7 +240,7 @@ Lost your retainer or noticed your teeth moving? Book a check and we'll get you 
 
 إذا شعرت يوماً بأن مثبّتك المتحرك مشدود، فارتدِه أكثر لبضعة أيام وأخبرنا. فهذا الشد علامة على أن أسنانك بدأت تتحرك.
 
-يختار المرضى زيتون للمثبتات لأنها جزء من الخطة منذ البداية، وليست أمراً ثانوياً. تُصنع مثبتاتك من مسح رقمي دقيق، ويتحقق منها أخصائي تقويم، وتُراجع في زياراتك الدورية.
+يختار المرضى زيتون للمثبتات لأنها جزء من الخطة منذ بداية العلاج. تُصنع مثبتاتك من مسح رقمي دقيق، ويتحقق منها أخصائي تقويم، وتُراجع في زياراتك الدورية.
 
 فقدت مثبّتك أو لاحظت تحرك أسنانك؟ احجز فحصاً وسنتولى الأمر.`,
       },
