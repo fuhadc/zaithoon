@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { getLocale, getTranslations, setRequestLocale } from "next-intl/server";
 import { getServiceBySlug } from "@/lib/content/db";
 import { services, t as tl } from "@/lib/content";
+import { withLongForm } from "@/lib/content/services";
 import { LongFormDetail } from "@/components/content/long-form-detail";
 import { CLINIC } from "@/constants/clinic";
 
@@ -16,8 +17,9 @@ export async function generateMetadata({
   params: Promise<{ locale: string; slug: string }>;
 }): Promise<Metadata> {
   const { locale, slug } = await params;
-  const service = await getServiceBySlug(slug);
-  if (!service) return {};
+  const found = await getServiceBySlug(slug);
+  if (!found) return {};
+  const service = withLongForm(found);
   return {
     title: tl(service.name, locale),
     description: tl(service.summary ?? service.shortDescription, locale).slice(0, 160),
@@ -35,8 +37,9 @@ export default async function ServiceDetailPage({
   const { locale: loc, slug } = await params;
   setRequestLocale(loc);
   const locale = await getLocale();
-  const service = await getServiceBySlug(slug);
-  if (!service) notFound();
+  const found = await getServiceBySlug(slug);
+  if (!found) notFound();
+  const service = withLongForm(found);
   const t = await getTranslations("services");
   const nav = await getTranslations("nav");
   const name = tl(service.name, locale);

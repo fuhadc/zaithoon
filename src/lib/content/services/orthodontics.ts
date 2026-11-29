@@ -65,14 +65,14 @@ Teeth move when gentle, steady pressure is applied over time. The bone around ea
 
 At Zaytoon, every orthodontic case starts with a digital scan and a proper assessment of your teeth, jaws and face. From there we plan the movement tooth by tooth, show you what to expect, and only then start treatment.
 
-Our orthodontic care is led by Dr. Layla Hassan, who focuses on clear aligners and complex bite correction.`,
+Our orthodontic care is led by Dr. Nishad Methar, our orthodontist, who plans and oversees every case from the first scan to the final retainer.`,
         ar: `تقويم الأسنان هو فرع طب الأسنان الذي يحرّك الأسنان إلى أماكن أفضل ويوجّه طريقة اصطفاف الفكين. يراه كثيرون وسيلة للحصول على أسنان مستقيمة، وهذا جزء كبير منه. أما الهدف الأكبر فهو عضّة تعمل بشكل صحيح: أسنان تلتقي بتوازن، وفك يتحرك براحة، وابتسامة يسهل الحفاظ على نظافتها مدى الحياة.
 
 تتحرك الأسنان عند تطبيق ضغط لطيف وثابت على مدى فترة من الزمن. يعيد العظم المحيط بكل سن تشكيل نفسه ببطء مع تحرّكها، ولهذا يستغرق العلاج أشهراً. التسرّع ليس آمناً للجذور أو اللثة، لذلك تحرّك الخطة الجيدة الأسنان بالوتيرة التي يتحملها جسمك.
 
 في زيتون، تبدأ كل حالة تقويم بمسح رقمي وتقييم دقيق للأسنان والفكين والوجه. بعدها نخطط لحركة كل سن على حدة، ونوضح لك ما يمكن توقعه، ثم نبدأ العلاج.
 
-تقود رعاية التقويم لدينا د. ليلى حسن، المتخصصة في التقويم الشفاف وتصحيح حالات العضّة المعقدة.`,
+يشرف على رعاية التقويم لدينا د. نشاد ميثار، أخصائي التقويم في المركز، الذي يخطط لكل حالة ويتابعها من أول مسح حتى المثبّت النهائي.`,
       },
     },
     {

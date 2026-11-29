@@ -1,20 +1,37 @@
 import { Fragment, type ReactNode } from "react";
+import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
 
 /**
  * Renders the simple text format used for service sections in the admin:
- * blank line = new paragraph, lines starting with "- " = bullet list, **text** = bold.
+ * blank line = new paragraph, lines starting with "- " = bullet list, **text** = bold,
+ * [text](/path) = internal link (locale-aware, so /services/x opens /en/... or /ar/...).
  */
+const LINK = /^\[([^\]]+)\]\((\/[^)\s]*)\)$/;
+
 function inline(text: string): ReactNode[] {
-  return text.split(/(\*\*[^*]+\*\*)/g).map((part, i) =>
-    part.startsWith("**") && part.endsWith("**") ? (
-      <strong key={i} className="font-semibold text-foreground">
-        {part.slice(2, -2)}
-      </strong>
-    ) : (
-      <Fragment key={i}>{part}</Fragment>
-    )
-  );
+  return text.split(/(\*\*[^*]+\*\*|\[[^\]]+\]\(\/[^)\s]*\))/g).map((part, i) => {
+    if (part.startsWith("**") && part.endsWith("**")) {
+      return (
+        <strong key={i} className="font-semibold text-foreground">
+          {part.slice(2, -2)}
+        </strong>
+      );
+    }
+    const link = LINK.exec(part);
+    if (link) {
+      return (
+        <Link
+          key={i}
+          href={link[2]}
+          className="text-foreground underline decoration-gold underline-offset-4 transition-colors hover:text-gold"
+        >
+          {link[1]}
+        </Link>
+      );
+    }
+    return <Fragment key={i}>{part}</Fragment>;
+  });
 }
 
 type Block = { type: "p"; text: string } | { type: "ul"; items: string[] };
