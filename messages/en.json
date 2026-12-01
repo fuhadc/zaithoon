@@ -13,7 +13,9 @@
     "faq": "FAQ",
     "contact": "Contact",
     "book": "Book Appointment",
-    "home": "Home"
+    "home": "Home",
+    "journal": "Journal",
+    "bookNow": "Book now"
   },
   "hero": {
     "eyebrow": "Dental & Orthodontic Center",
@@ -22,7 +24,9 @@
     "book": "Book Appointment",
     "whatsapp": "WhatsApp",
     "call": "Call Now",
-    "scroll": "Scroll"
+    "scroll": "Scroll",
+    "bookCta": "Book your appointment",
+    "treatments": "See our treatments"
   },
   "about": {
     "eyebrow": "The Clinic",

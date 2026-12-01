@@ -15,7 +15,8 @@ import {
 import { pickLocale } from "@/lib/content/page-defaults";
 import type { Metadata } from "next";
 import { buildMetadata } from "@/lib/seo/metadata";
-import { STATIC_SEO } from "@/lib/seo/pages";
+import { HOME_HERO_H1, STATIC_SEO } from "@/lib/seo/pages";
+import { getTranslations } from "next-intl/server";
 import { faqJsonLd } from "@/lib/seo/json-ld";
 import { t as tl } from "@/lib/content";
 
@@ -64,6 +65,7 @@ export default async function HomePage({
   ]);
 
   const homeFaqs = faqs.slice(0, 5);
+  const heroT = await getTranslations({ locale, namespace: "hero" });
 
   return (
     <>
@@ -81,18 +83,14 @@ export default async function HomePage({
         }}
       />
       <HeroSection
-        whatsapp={settings.whatsapp}
+        locale={locale}
         copy={{
           eyebrow: pickLocale(copy, "hero.eyebrow", locale),
-          headline: locale === "ar" ? STATIC_SEO.home.h1.ar : STATIC_SEO.home.h1.en,
-          subhead: `${locale === "ar" ? STATIC_SEO.home.intro.ar : STATIC_SEO.home.intro.en} ${pickLocale(copy, "hero.subhead", locale)}`.trim(),
-          book: pickLocale(copy, "hero.book", locale),
-          whatsapp: pickLocale(copy, "hero.whatsapp", locale),
-          scroll: pickLocale(copy, "hero.scroll", locale),
-          imageAlt:
-            locale === "ar"
-              ? "مكتب الاستقبال في مركز زيتون لطب الأسنان والتقويم في العامرات، مسقط"
-              : "Reception desk at Zaytoon Dental & Orthodontic Center in Al Amerat, Muscat",
+          headline: HOME_HERO_H1[locale === "ar" ? "ar" : "en"][0],
+          headlineAccent: HOME_HERO_H1[locale === "ar" ? "ar" : "en"][1],
+          subhead: locale === "ar" ? STATIC_SEO.home.intro.ar : STATIC_SEO.home.intro.en,
+          book: heroT("bookCta"),
+          treatments: heroT("treatments"),
         }}
       />
       <AboutSection
