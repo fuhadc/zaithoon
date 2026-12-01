@@ -50,8 +50,8 @@ export const STATIC_SEO: Record<
       ar: "رعاية الأسنان والتقويم في العامرات، مسقط",
     },
     intro: {
-      en: "Zaytoon Dental & Orthodontic Center offers braces, clear aligners, implants and family dentistry in Al Amerat, Muscat, all under one roof.",
-      ar: "يقدم مركز زيتون لطب الأسنان والتقويم تقويم الأسنان والتقويم الشفاف والزراعة وطب أسنان العائلة في العامرات، مسقط، في مكان واحد.",
+      en: "Braces, implants and smile design in Al Amerat, Muscat. We put the plan and the price on the table before we touch a thing.",
+      ar: "تقويم الأسنان والزراعة وتصميم الابتسامة في العامرات، مسقط. نضع الخطة والسعر أمامك بوضوح قبل أن نلمس أي سن.",
     },
   },
   about: {
@@ -789,4 +789,10 @@ export const BLOG_SERVICE: Record<string, string> = {
   "invisible-orthodontics-guide": "clear-aligners",
   "dental-implants-explained": "dental-implants",
   "designing-a-natural-smile": "smile-designing",
+};
+
+/** Homepage hero H1, split over two lines (second line shown in gold). Same words as STATIC_SEO.home.h1. */
+export const HOME_HERO_H1: { en: [string, string]; ar: [string, string] } = {
+  en: ["Dental and Orthodontic Care", "in Al Amerat, Muscat"],
+  ar: ["رعاية الأسنان والتقويم", "في العامرات، مسقط"],
 };

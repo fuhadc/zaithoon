@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Syne, Manrope, Noto_Sans_Arabic } from "next/font/google";
+import { Syne, Manrope, Noto_Sans_Arabic, Plus_Jakarta_Sans } from "next/font/google";
 import { NextIntlClientProvider, hasLocale } from "next-intl";
 import { getMessages, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
@@ -20,6 +20,13 @@ const syne = Syne({
   variable: "--font-syne",
   display: "swap",
   weight: ["400", "500", "600", "700", "800"],
+});
+
+const jakarta = Plus_Jakarta_Sans({
+  subsets: ["latin"],
+  variable: "--font-jakarta",
+  weight: ["400", "500", "600", "700", "800"],
+  display: "swap",
 });
 
 const manrope = Manrope({
@@ -108,7 +115,7 @@ export default async function LocaleLayout({
       lang={locale}
       dir={dir}
       data-scroll-behavior="smooth"
-      className={`${syne.variable} ${manrope.variable} ${notoArabic.variable} h-full${isAr ? " font-ar" : ""}`}
+      className={`${syne.variable} ${manrope.variable} ${jakarta.variable} ${notoArabic.variable} h-full${isAr ? " font-ar" : ""}`}
       suppressHydrationWarning
     >
       <head>
