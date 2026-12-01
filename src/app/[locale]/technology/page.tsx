@@ -6,6 +6,8 @@ import { getPageCopy, getTechnologies } from "@/lib/content/db";
 import { pickLocale } from "@/lib/content/page-defaults";
 import { t as tl } from "@/lib/content";
 import { PageHero } from "@/components/layout/page-hero";
+import { buildMetadata } from "@/lib/seo/metadata";
+import { STATIC_SEO } from "@/lib/seo/pages";
 import { CtaBand } from "@/components/sections/cta-band";
 
 export async function generateMetadata({
@@ -14,11 +16,7 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
-  const copy = await getPageCopy("technology");
-  return {
-    title: pickLocale(copy, "technology.title", locale),
-    description: pickLocale(copy, "technology.body", locale),
-  };
+  return buildMetadata({ locale, path: "/technology", seo: STATIC_SEO.technology });
 }
 
 export default async function TechnologyPage({
@@ -38,8 +36,8 @@ export default async function TechnologyPage({
     <>
       <PageHero
         eyebrow={pickLocale(copy, "technology.eyebrow", locale)}
-        title={pickLocale(copy, "technology.title", locale)}
-        body={pickLocale(copy, "technology.body", locale)}
+        title={locale === "ar" ? STATIC_SEO.technology.h1.ar : STATIC_SEO.technology.h1.en}
+        body={`${locale === "ar" ? STATIC_SEO.technology.intro.ar : STATIC_SEO.technology.intro.en} ${pickLocale(copy, "technology.body", locale)}`.trim()}
       />
       <section className="mx-auto max-w-7xl px-6 py-20 lg:px-8 lg:py-28">
         <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">

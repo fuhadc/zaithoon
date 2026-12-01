@@ -14,6 +14,7 @@ export type HeroCopy = {
   book: string;
   whatsapp: string;
   scroll: string;
+  imageAlt: string;
 };
 
 export function HeroSection({
@@ -43,7 +44,7 @@ export function HeroSection({
       <div className="absolute inset-0">
         <Image
           src={heroMain}
-          alt=""
+          alt={copy.imageAlt}
           fill
           preload
           fetchPriority="high"

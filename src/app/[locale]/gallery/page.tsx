@@ -5,6 +5,8 @@ import { t as tl } from "@/lib/content";
 import { getGallery, getPageCopy } from "@/lib/content/db";
 import { pickLocale } from "@/lib/content/page-defaults";
 import { PageHero } from "@/components/layout/page-hero";
+import { buildMetadata } from "@/lib/seo/metadata";
+import { STATIC_SEO } from "@/lib/seo/pages";
 
 export async function generateMetadata({
   params,
@@ -12,11 +14,7 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
-  const copy = await getPageCopy("gallery");
-  return {
-    title: pickLocale(copy, "gallery.title", locale),
-    description: pickLocale(copy, "gallery.body", locale),
-  };
+  return buildMetadata({ locale, path: "/gallery", seo: STATIC_SEO.gallery });
 }
 
 export default async function GalleryPage({
@@ -36,8 +34,8 @@ export default async function GalleryPage({
     <>
       <PageHero
         eyebrow={pickLocale(copy, "gallery.eyebrow", locale)}
-        title={pickLocale(copy, "gallery.title", locale)}
-        body={pickLocale(copy, "gallery.body", locale)}
+        title={locale === "ar" ? STATIC_SEO.gallery.h1.ar : STATIC_SEO.gallery.h1.en}
+        body={`${locale === "ar" ? STATIC_SEO.gallery.intro.ar : STATIC_SEO.gallery.intro.en} ${pickLocale(copy, "gallery.body", locale)}`.trim()}
       />
       <section className="mx-auto max-w-7xl px-6 py-20 lg:px-8 lg:py-28">
         <div className="columns-1 gap-5 sm:columns-2 lg:columns-3">

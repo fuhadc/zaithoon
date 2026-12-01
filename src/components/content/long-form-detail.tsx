@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import Image from "next/image";
 import { Link } from "@/i18n/navigation";
 import { t as tl } from "@/lib/content";
@@ -43,6 +44,9 @@ export function LongFormDetail({
   labels,
   breadcrumb,
   extraFacts = [],
+  heading,
+  intro,
+  dentist,
 }: {
   item: LongFormItem;
   locale: string;
@@ -50,6 +54,12 @@ export function LongFormDetail({
   breadcrumb: { name: string; url: string }[];
   /** Shown when the item has no facts of its own, e.g. a service duration. */
   extraFacts?: { label: string; value: string }[];
+  /** H1 text. Defaults to the item name. */
+  heading?: string;
+  /** Opening sentence shown first under the H1 (what the page offers, and where). */
+  intro?: string;
+  /** Optional "Your dentist" box shown under the at-a-glance summary. */
+  dentist?: ReactNode;
 }) {
   const name = tl(item.name, locale);
   const sections = (item.sections ?? [])
@@ -89,8 +99,8 @@ export function LongFormDetail({
       />
       <PageHero
         eyebrow={labels.eyebrow}
-        title={name}
-        body={tl(item.shortDescription, locale)}
+        title={heading ?? name}
+        body={[intro, tl(item.shortDescription, locale)].filter(Boolean).join(" ")}
       />
 
       {/* Overview: image + at-a-glance summary */}
@@ -134,6 +144,7 @@ export function LongFormDetail({
               </Button>
             )}
           </div>
+          {dentist}
         </div>
       </section>
 

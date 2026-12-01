@@ -67,7 +67,8 @@ export async function generateMetadata({
     description,
     openGraph: {
       type: "website",
-      locale: locale === "ar" ? "ar_AE" : "en_AE",
+      locale: locale === "ar" ? "ar_OM" : "en_OM",
+      alternateLocale: locale === "ar" ? "en_OM" : "ar_OM",
       siteName: CLINIC.name,
       title,
       description,
@@ -78,12 +79,6 @@ export async function generateMetadata({
       title,
       description,
       images: ["/images/hero/hero-main.jpg"],
-    },
-    alternates: {
-      languages: {
-        en: "/en",
-        ar: "/ar",
-      },
     },
     robots: { index: true, follow: true },
     manifest: "/manifest.json",

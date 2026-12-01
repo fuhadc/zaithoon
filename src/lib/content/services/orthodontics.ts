@@ -65,14 +65,14 @@ Teeth move when gentle, steady pressure is applied over time. The bone around ea
 
 At Zaytoon, every orthodontic case starts with a digital scan and a proper assessment of your teeth, jaws and face. From there we plan the movement tooth by tooth, show you what to expect, and only then start treatment.
 
-Our orthodontic care is led by Dr. Layla Hassan, who focuses on clear aligners and complex bite correction.`,
+Our orthodontic care is led by Dr. Nishad Methar, our orthodontist, who plans and oversees every case from the first scan to the final retainer.`,
         ar: `تقويم الأسنان هو فرع طب الأسنان الذي يحرّك الأسنان إلى أماكن أفضل ويوجّه طريقة اصطفاف الفكين. يراه كثيرون وسيلة للحصول على أسنان مستقيمة، وهذا جزء كبير منه. أما الهدف الأكبر فهو عضّة تعمل بشكل صحيح: أسنان تلتقي بتوازن، وفك يتحرك براحة، وابتسامة يسهل الحفاظ على نظافتها مدى الحياة.
 
 تتحرك الأسنان عند تطبيق ضغط لطيف وثابت على مدى فترة من الزمن. يعيد العظم المحيط بكل سن تشكيل نفسه ببطء مع تحرّكها، ولهذا يستغرق العلاج أشهراً. التسرّع ليس آمناً للجذور أو اللثة، لذلك تحرّك الخطة الجيدة الأسنان بالوتيرة التي يتحملها جسمك.
 
 في زيتون، تبدأ كل حالة تقويم بمسح رقمي وتقييم دقيق للأسنان والفكين والوجه. بعدها نخطط لحركة كل سن على حدة، ونوضح لك ما يمكن توقعه، ثم نبدأ العلاج.
 
-تقود رعاية التقويم لدينا د. ليلى حسن، المتخصصة في التقويم الشفاف وتصحيح حالات العضّة المعقدة.`,
+يشرف على رعاية التقويم لدينا د. نشاد ميثار، أخصائي التقويم في المركز، الذي يخطط لكل حالة ويتابعها من أول مسح حتى المثبّت النهائي.`,
       },
     },
     {
@@ -143,7 +143,7 @@ None of these means you definitely need braces. They're simply good reasons to g
 
 **Early treatment (ages 7 to 10):** a small number of children benefit from a short first phase, for example to widen a narrow upper jaw or make room for adult teeth. This can make later treatment shorter or simpler. We'll only suggest it if it really helps.
 
-**Teens (ages 11 to 16):** the most common time for braces or aligners. Most adult teeth are in, the jaws are still growing, and teeth tend to move well.
+**Teens (ages 11 to 16):** the most common time for [braces](/services/metal-braces) or [aligners](/services/clear-aligners). Most adult teeth are in, the jaws are still growing, and teeth tend to move well.
 
 **Adults:** there's no upper age limit. As long as your teeth and gums are healthy, teeth can be moved at any age. Plenty of adults start treatment in their 30s, 40s and beyond, either because they never had the chance as teenagers or because their teeth shifted after earlier braces. Adult treatment can take a little longer, and we keep a closer eye on gum health along the way.
 
@@ -151,7 +151,7 @@ Orthodontics suits anyone who wants straighter teeth or a more comfortable bite 
 
 - Want to fix crowding, gaps or a bite problem
 - Had braces before and your teeth have moved back
-- Need teeth lined up before other work, like implants, crowns or veneers
+- Need teeth lined up before other work, like [implants](/services/dental-implants), crowns or [veneers](/services/smile-designing)
 - Have jaw discomfort linked to the way your teeth meet
 
 There are a few cases where we'll pause first. Active gum disease, untreated decay or loose teeth need to be sorted before teeth are moved. If that's you, we'll treat those first and start orthodontics once your mouth is ready. Some severe jaw problems in adults also need a combined plan with an oral surgeon, and we'll explain that clearly if it applies to you.`,
@@ -161,7 +161,7 @@ There are a few cases where we'll pause first. Active gum disease, untreated dec
 
 **العلاج المبكر (من ٧ إلى ١٠ سنوات):** يستفيد عدد قليل من الأطفال من مرحلة أولى قصيرة، مثل توسيع فك علوي ضيق أو توفير مساحة للأسنان الدائمة. قد يجعل ذلك العلاج اللاحق أقصر أو أبسط، ولن نقترحه إلا إذا كان مفيداً فعلاً.
 
-**المراهقون (من ١١ إلى ١٦ سنة):** الوقت الأكثر شيوعاً للتقويم الثابت أو الشفاف. تكون معظم الأسنان الدائمة قد ظهرت، والفكان ما زالا ينموان، والأسنان تستجيب للحركة بشكل جيد.
+**المراهقون (من ١١ إلى ١٦ سنة):** الوقت الأكثر شيوعاً لارتداء [التقويم الثابت](/services/metal-braces) أو [التقويم الشفاف](/services/clear-aligners). تكون معظم الأسنان الدائمة قد ظهرت، والفكان ما زالا ينموان، والأسنان تستجيب للحركة بشكل جيد.
 
 **البالغون:** لا يوجد حد أعلى للعمر. ما دامت أسنانك ولثتك بصحة جيدة يمكن تحريك الأسنان في أي عمر. كثير من البالغين يبدؤون العلاج في الثلاثينيات والأربعينيات وما بعدها، إما لأنهم لم تتح لهم الفرصة في المراهقة أو لأن أسنانهم تحركت بعد تقويم سابق. قد يستغرق علاج البالغين وقتاً أطول قليلاً، ونتابع صحة اللثة عن قرب طوال الفترة.
 
@@ -169,7 +169,7 @@ There are a few cases where we'll pause first. Active gum disease, untreated dec
 
 - تريد علاج التزاحم أو الفراغات أو مشكلة في العضّة
 - خضعت لتقويم سابقاً وعادت أسنانك إلى وضعها القديم
-- تحتاج إلى ترتيب الأسنان قبل علاج آخر مثل الزراعة أو التيجان أو القشور
+- تحتاج إلى ترتيب الأسنان قبل علاج آخر مثل [الزراعة](/services/dental-implants) أو التيجان أو [القشور](/services/smile-designing)
 - تعاني من انزعاج في الفك مرتبط بطريقة التقاء الأسنان
 
 في بعض الحالات نتوقف أولاً. أمراض اللثة النشطة أو التسوس غير المعالج أو الأسنان المتخلخلة يجب علاجها قبل تحريك الأسنان. إذا كانت هذه حالتك فسنعالجها أولاً ثم نبدأ التقويم عندما يكون فمك جاهزاً. كما تحتاج بعض مشكلات الفك الشديدة لدى البالغين إلى خطة مشتركة مع جراح الفم، وسنشرح لك ذلك بوضوح إن كان ينطبق عليك.`,
@@ -189,7 +189,7 @@ There are a few cases where we'll pause first. Active gum disease, untreated dec
 
 **Ceramic braces:** they work like metal braces, but the brackets are tooth-coloured so they blend in. A good middle ground if you want fixed braces that are less noticeable.
 
-**Retainers and early appliances:** for children we sometimes use simple appliances to guide jaw growth or hold space for adult teeth. Everyone who finishes treatment gets a retainer to keep their teeth in the new position.
+**Retainers and early appliances:** for children we sometimes use simple appliances to guide jaw growth or hold space for adult teeth. Everyone who finishes treatment gets a [retainer](/services/retainers) to keep their teeth in the new position.
 
 At your consultation we'll tell you which options suit your case and why. If more than one works, the choice is yours.`,
         ar: `لا يوجد جهاز واحد هو الأفضل للجميع. يعتمد الاختيار المناسب على عضّتك ونمط حياتك ومدى اهتمامك بظهور التقويم. هذه الخيارات التي نقدمها:
@@ -200,7 +200,7 @@ At your consultation we'll tell you which options suit your case and why. If mor
 
 **التقويم الخزفي:** يعمل مثل التقويم المعدني، لكن حاصراته بلون الأسنان فلا تكاد تُلاحظ. خيار وسط مناسب إذا أردت تقويماً ثابتاً أقل ظهوراً.
 
-**المثبتات والأجهزة المبكرة:** نستخدم أحياناً للأطفال أجهزة بسيطة لتوجيه نمو الفك أو حفظ المساحة للأسنان الدائمة. وكل من ينهي العلاج يحصل على مثبّت يحافظ على الأسنان في وضعها الجديد.
+**المثبتات والأجهزة المبكرة:** نستخدم أحياناً للأطفال أجهزة بسيطة لتوجيه نمو الفك أو حفظ المساحة للأسنان الدائمة. وكل من ينهي العلاج يحصل على [مثبّت](/services/retainers) يحافظ على الأسنان في وضعها الجديد.
 
 في الاستشارة سنخبرك بالخيارات المناسبة لحالتك وسبب ذلك. وإذا كان أكثر من خيار مناسباً فالقرار لك.`,
       },

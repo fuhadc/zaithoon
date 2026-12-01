@@ -1,11 +1,46 @@
 import { CLINIC } from "@/constants/clinic";
-import { blogPosts, doctors, services } from "@/lib/content";
-import { technologies } from "@/lib/content/technology";
+import {
+  getDoctors,
+  getPublishedPosts,
+  getServices,
+  getTechnologies,
+} from "@/lib/content/db";
+import { doctorSlug, realDoctors } from "@/lib/content/doctor-links";
 import type { MetadataRoute } from "next";
 
-export default function sitemap(): MetadataRoute.Sitemap {
+// Rebuilt hourly so services, doctors and posts added in the admin are listed.
+export const revalidate = 3600;
+
+const LOCALES = ["en", "ar"] as const;
+
+function entries(
+  path: string,
+  opts: { priority: number; changeFrequency: "weekly" | "monthly"; lastModified?: Date }
+): MetadataRoute.Sitemap {
   const base = CLINIC.url;
-  const locales = ["en", "ar"] as const;
+  return LOCALES.map((locale) => ({
+    url: `${base}/${locale}${path}`,
+    lastModified: opts.lastModified ?? new Date(),
+    changeFrequency: opts.changeFrequency,
+    priority: opts.priority,
+    alternates: {
+      languages: {
+        en: `${base}/en${path}`,
+        ar: `${base}/ar${path}`,
+        "x-default": `${base}/en${path}`,
+      },
+    },
+  }));
+}
+
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  const [services, technologies, doctors, posts] = await Promise.all([
+    getServices(),
+    getTechnologies(),
+    getDoctors(),
+    getPublishedPosts(),
+  ]);
+
   const staticPaths = [
     "",
     "/about",
@@ -18,42 +53,27 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/book",
   ];
 
-  return locales.flatMap((locale) => {
-    const staticEntries = staticPaths.map((path) => ({
-      url: `${base}/${locale}${path}`,
-      lastModified: new Date(),
-      changeFrequency: "weekly" as const,
-      priority: path === "" ? 1 : 0.7,
-    }));
-
-    const serviceEntries = services.map((s) => ({
-      url: `${base}/${locale}/services/${s.slug}`,
-      lastModified: new Date(),
-      changeFrequency: "monthly" as const,
-      priority: 0.8,
-    }));
-
-    const technologyEntries = technologies.map((t) => ({
-      url: `${base}/${locale}/technology/${t.slug}`,
-      lastModified: new Date(),
-      changeFrequency: "monthly" as const,
-      priority: 0.7,
-    }));
-
-    const doctorEntries = doctors.map((d) => ({
-      url: `${base}/${locale}/doctors/${encodeURIComponent(d.slug)}`,
-      lastModified: new Date(),
-      changeFrequency: "monthly" as const,
-      priority: 0.8,
-    }));
-
-    const blogEntries = blogPosts.map((p) => ({
-      url: `${base}/${locale}/blog/${p.slug}`,
-      lastModified: new Date(p.publishedAt),
-      changeFrequency: "monthly" as const,
-      priority: 0.6,
-    }));
-
-    return [...staticEntries, ...serviceEntries, ...technologyEntries, ...doctorEntries, ...blogEntries];
-  });
+  return [
+    ...staticPaths.flatMap((p) =>
+      entries(p, { priority: p === "" ? 1 : 0.7, changeFrequency: "weekly" })
+    ),
+    ...services.flatMap((s) =>
+      entries(`/services/${s.slug}`, { priority: 0.8, changeFrequency: "monthly" })
+    ),
+    ...technologies.flatMap((t) =>
+      entries(`/technology/${t.slug}`, { priority: 0.7, changeFrequency: "monthly" })
+    ),
+    // Real doctors only, on clean slugs such as /en/doctors/dr-nishad-methar.
+    ...realDoctors(doctors).flatMap((d) =>
+      entries(`/doctors/${doctorSlug(d)}`, { priority: 0.8, changeFrequency: "monthly" })
+    ),
+    ...posts.flatMap((p) => {
+      const date = new Date(p.publishedAt);
+      return entries(`/blog/${p.slug}`, {
+        priority: 0.6,
+        changeFrequency: "monthly",
+        lastModified: Number.isNaN(date.getTime()) ? undefined : date,
+      });
+    }),
+  ];
 }

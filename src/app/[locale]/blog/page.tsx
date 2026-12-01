@@ -7,6 +7,8 @@ import { pickLocale } from "@/lib/content/page-defaults";
 import { t as tl } from "@/lib/content";
 import { readingTime } from "@/lib/utils";
 import { PageHero } from "@/components/layout/page-hero";
+import { buildMetadata } from "@/lib/seo/metadata";
+import { STATIC_SEO } from "@/lib/seo/pages";
 
 export async function generateMetadata({
   params,
@@ -14,11 +16,7 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
-  const copy = await getPageCopy("blog");
-  return {
-    title: pickLocale(copy, "blog.title", locale),
-    description: pickLocale(copy, "blog.body", locale),
-  };
+  return buildMetadata({ locale, path: "/blog", seo: STATIC_SEO.blog });
 }
 
 export default async function BlogPage({
@@ -38,8 +36,8 @@ export default async function BlogPage({
     <>
       <PageHero
         eyebrow={pickLocale(copy, "blog.eyebrow", locale)}
-        title={pickLocale(copy, "blog.title", locale)}
-        body={pickLocale(copy, "blog.body", locale)}
+        title={locale === "ar" ? STATIC_SEO.blog.h1.ar : STATIC_SEO.blog.h1.en}
+        body={`${locale === "ar" ? STATIC_SEO.blog.intro.ar : STATIC_SEO.blog.intro.en} ${pickLocale(copy, "blog.body", locale)}`.trim()}
       />
       <section className="mx-auto max-w-7xl px-6 py-20 lg:px-8 lg:py-28">
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-3">
