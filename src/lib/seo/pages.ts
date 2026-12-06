@@ -38,7 +38,7 @@ export const STATIC_SEO: Record<
 > = {
   home: {
     title: {
-      en: "Best Dental & Orthodontic Clinic in Al Amerat, Muscat: Braces, Invisalign, Implants & Smile Design | Zaytoon Dental",
+      en: "Zaytoon Dental Clinic And Orthodontic Center - Amerat",
       ar: `أفضل عيادة أسنان وتقويم في العامرات، مسقط | ${AR_BRAND}`,
     },
     description: {
