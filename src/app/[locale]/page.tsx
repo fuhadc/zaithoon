@@ -85,7 +85,6 @@ export default async function HomePage({
       <HeroSection
         locale={locale}
         copy={{
-          eyebrow: pickLocale(copy, "hero.eyebrow", locale),
           headline: HOME_HERO_H1[locale === "ar" ? "ar" : "en"][0],
           headlineAccent: HOME_HERO_H1[locale === "ar" ? "ar" : "en"][1],
           subhead: locale === "ar" ? STATIC_SEO.home.intro.ar : STATIC_SEO.home.intro.en,

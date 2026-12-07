@@ -8,13 +8,26 @@ import { SectionHeader } from "@/components/layout/section-header";
 import { Reveal } from "@/components/motion/reveal";
 import { Button } from "@/components/ui/button";
 
+const POPULAR_SLUGS = [
+  "clear-aligners",
+  "hollywood-smile",
+  "porcelain-veneers",
+  "teeth-whitening",
+  "root-canal-treatment",
+  "emergency-dental-care",
+] as const;
+
 export async function ServicesSection() {
   const locale = await getLocale();
+  const isAr = locale === "ar";
   const [copy, services] = await Promise.all([
     getMergedPageCopy(),
     getServices(),
   ]);
   const featured = services.filter((s) => s.featured);
+  const popular = POPULAR_SLUGS.map((slug) =>
+    services.find((s) => s.slug === slug)
+  ).filter((s): s is NonNullable<typeof s> => Boolean(s));
 
   return (
     <section className="bg-[#150e0c] py-24 text-[#faf8f5] lg:py-32">
@@ -79,6 +92,23 @@ export async function ServicesSection() {
             </Reveal>
           ))}
         </div>
+
+        {popular.length > 0 && (
+          <div className="mt-12 flex flex-wrap items-center gap-3">
+            <span className="me-2 text-xs tracking-[0.18em] text-[#faf8f5]/50 uppercase">
+              {isAr ? "علاجات شائعة" : "More treatments"}
+            </span>
+            {popular.map((service) => (
+              <Link
+                key={service.id}
+                href={`/services/${service.slug}`}
+                className="rounded-full border border-[#faf8f5]/15 px-4 py-2 text-sm text-[#faf8f5]/85 transition hover:border-gold/60 hover:text-gold"
+              >
+                {tl(service.name, locale)}
+              </Link>
+            ))}
+          </div>
+        )}
       </div>
     </section>
   );

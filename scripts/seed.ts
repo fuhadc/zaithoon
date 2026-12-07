@@ -38,9 +38,9 @@ function siteSettingsDefaults() {
     social: { ...CLINIC.social },
     tagline: { ...CLINIC.tagline },
     stats: {
-      patients: "12,000+",
-      years: "18+",
-      specialists: "8",
+      patients: "3",
+      years: "30",
+      specialists: "6",
     },
   };
 }

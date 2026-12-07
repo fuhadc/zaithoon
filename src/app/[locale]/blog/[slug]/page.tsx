@@ -7,6 +7,7 @@ import { getPublishedPosts, getPostBySlug } from "@/lib/content/db";
 import { blogPosts, t as tl } from "@/lib/content";
 import { readingTime } from "@/lib/utils";
 import { PageHero } from "@/components/layout/page-hero";
+import { RichText } from "@/components/content/rich-text";
 import { buildMetadata } from "@/lib/seo/metadata";
 import { BLOG_SEO, BLOG_SERVICE, SERVICE_SEO, type PageSeo } from "@/lib/seo/pages";
 import type { BlogPost } from "@/types";
@@ -51,28 +52,46 @@ export async function generateMetadata({
 }
 
 function renderMarkdownLite(content: string, afterFirst?: React.ReactNode) {
-  const blocks = content.split("\n\n");
-  const firstP = blocks.findIndex((b) => !b.startsWith("## "));
-  return blocks.map((block, i) => {
-    const node = renderBlock(block, i);
-    // The related-treatment link sits right after the opening paragraph, where the reader needs it.
-    return i === firstP && afterFirst ? [node, <div key={`link-${i}`}>{afterFirst}</div>] : node;
-  });
-}
+  const sections = content.replace(/\r\n/g, "\n").split(/\n(?=## )/);
+  let inserted = false;
+  return sections.map((section, idx) => {
+    const trimmed = section.trim();
+    if (!trimmed) return null;
+    const lines = trimmed.split("\n");
+    const hasHeading = lines[0]?.startsWith("## ");
+    const heading = hasHeading ? lines[0].replace(/^##\s+/, "") : null;
+    const body = (hasHeading ? lines.slice(1).join("\n") : trimmed).trim();
 
-function renderBlock(block: string, i: number) {
-  if (block.startsWith("## ")) {
+    if (!inserted && afterFirst && body) {
+      inserted = true;
+      const [firstPara, ...restParas] = body.split(/\n\s*\n/);
+      return (
+        <div key={idx}>
+          {heading && (
+            <h2 className="mt-10 font-display text-2xl text-foreground">
+              {heading}
+            </h2>
+          )}
+          {firstPara && <RichText body={firstPara} className="mt-5" />}
+          <div>{afterFirst}</div>
+          {restParas.length > 0 && (
+            <RichText body={restParas.join("\n\n")} className="mt-5" />
+          )}
+        </div>
+      );
+    }
+
     return (
-      <h2 key={i} className="mt-10 font-display text-2xl text-foreground">
-        {block.replace("## ", "")}
-      </h2>
+      <div key={idx}>
+        {heading && (
+          <h2 className="mt-10 font-display text-2xl text-foreground">
+            {heading}
+          </h2>
+        )}
+        {body && <RichText body={body} className="mt-5" />}
+      </div>
     );
-  }
-  return (
-    <p key={i} className="mt-5 leading-relaxed text-muted">
-      {block}
-    </p>
-  );
+  });
 }
 
 export default async function BlogPostPage({

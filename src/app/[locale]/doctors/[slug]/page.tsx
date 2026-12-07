@@ -93,6 +93,12 @@ export default async function DoctorDetailPage({
   const seo = doctorSeo(doctor);
   const isAr = locale === "ar";
   const treatments = (DOCTOR_TREATMENTS[clean] ?? []).filter((s) => SERVICE_SEO[s]?.name);
+  const qualifications = doctor.qualifications.length
+    ? doctor.qualifications
+    : tl(doctor.title, locale)
+        .split("|")
+        .map((part) => part.trim())
+        .filter(Boolean);
 
   return (
     <>
@@ -114,7 +120,10 @@ export default async function DoctorDetailPage({
           />
         </div>
         <div className="lg:col-span-7">
-          <p className="text-lg leading-relaxed text-muted">
+          <h2 className="text-xs tracking-[0.25em] text-gold uppercase">
+            {isAr ? `عن ${tl(doctor.name, locale)}` : `About ${tl(doctor.name, locale)}`}
+          </h2>
+          <p className="mt-3 text-lg leading-relaxed text-muted">
             {tl(doctor.bio, locale)}
           </p>
           <div className="mt-10 grid gap-6 sm:grid-cols-2">
@@ -133,16 +142,18 @@ export default async function DoctorDetailPage({
               <p className="mt-2">{doctor.languages.join(" · ")}</p>
             </div>
           </div>
-          <div className="mt-10">
-            <p className="text-xs tracking-[0.25em] text-gold uppercase">
-              {t("qualifications")}
-            </p>
-            <ul className="mt-3 space-y-2 text-muted">
-              {doctor.qualifications.map((q) => (
-                <li key={q}>· {q}</li>
-              ))}
-            </ul>
-          </div>
+          {qualifications.length > 0 && (
+            <div className="mt-10">
+              <h2 className="text-xs tracking-[0.25em] text-gold uppercase">
+                {t("qualifications")}
+              </h2>
+              <ul className="mt-3 space-y-2 text-muted">
+                {qualifications.map((q) => (
+                  <li key={q}>· {q}</li>
+                ))}
+              </ul>
+            </div>
+          )}
           {treatments.length > 0 && (
             <div className="mt-10">
               <h2 className="text-xs tracking-[0.25em] text-gold uppercase">

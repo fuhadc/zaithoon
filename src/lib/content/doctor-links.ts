@@ -38,6 +38,23 @@ export const DOCTOR_TREATMENTS: Record<string, string[]> = {
     "early-orthodontic-treatment",
     "retainers",
   ],
+  "dr-amal-raj-a": [
+    "dental-exam",
+    "root-canal-treatment",
+    "tooth-extraction",
+    "wisdom-tooth-removal",
+    "tooth-colored-fillings",
+    "emergency-dental-care",
+  ],
+  "ashil-m-moithu": [
+    "dental-exam",
+    "teeth-scaling-polishing",
+    "pediatric-dentistry",
+    "root-canal-treatment",
+    "tooth-extraction",
+    "teeth-whitening",
+    "emergency-dental-care",
+  ],
 };
 
 /** Reverse lookup: the doctor (clean slug) who treats a given service, if known. */

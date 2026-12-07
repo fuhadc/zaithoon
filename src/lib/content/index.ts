@@ -12,66 +12,66 @@ import { orthodonticsContent } from "./services/orthodontics";
 export const doctors: Doctor[] = [
   {
     id: "1",
-    slug: "dr-layla-hassan",
-    name: { en: "Dr. Layla Hassan", ar: "د. ليلى حسن" },
+    slug: "dr-nishad-methar",
+    name: { en: "Dr. Nishad Methar", ar: "د. نشاد ميثار" },
     title: {
-      en: "Founder & Lead Orthodontist",
-      ar: "المؤسسة وأخصائية التقويم الرئيسية",
+      en: "Orthodontist and Managing Director",
+      ar: "أخصائي تقويم الأسنان والعضو المنتدب",
     },
     specialty: {
-      en: "Orthodontics & Smile Design",
-      ar: "تقويم الأسنان وتصميم الابتسامة",
+      en: "Orthodontist",
+      ar: "أخصائي تقويم الأسنان",
     },
     bio: {
-      en: "With over 15 years shaping confident smiles, Dr. Layla leads Zaytoon with a philosophy of precision, warmth, and invisible excellence. Trained internationally, she specializes in discreet aligners and complex bite correction.",
-      ar: "بخبرة تتجاوز ١٥ عاماً في صياغة الابتسامات الواثقة، تقود د. ليلى زيتون بفلسفة الدقة والدفء والتميز الهادئ. متخصصة في التقويم الشفاف وتصحيح العضة المعقدة.",
+      en: "Dr. Nishad Methar is the Orthodontist and Managing Director at Zaytoon Dental & Orthodontic Center in Al Amerat, Muscat. With over 15 years of clinical experience, he focuses on digital orthodontic planning, clear aligners, fixed braces, and bite correction for children, teens, and adults — using 3D intraoral scanning and CBCT imaging to map predictable tooth movement.",
+      ar: "د. نشاد ميثار هو أخصائي تقويم الأسنان والعضو المنتدب في مركز زيتون لطب الأسنان والتقويم في العامرات، مسقط. بخبرة سريرية تتجاوز ١٥ عاماً، يركز على التخطيط الرقمي لتقويم الأسنان والتقويم الشفاف والتقويم الثابت وتصحيح العضة للأطفال والمراهقين والبالغين، باستخدام الماسح الفموي ثلاثي الأبعاد والتصوير المقطعي CBCT.",
     },
-    qualifications: ["DDS", "MSc Orthodontics", "Invisalign Diamond Provider"],
+    qualifications: ["Specialist Orthodontist", "Managing Director"],
     experienceYears: 15,
-    languages: ["English", "Arabic", "French"],
-    image: "/images/doctors/doctor-2.jpg",
-    featured: true,
-  },
-  {
-    id: "2",
-    slug: "dr-omar-al-rashid",
-    name: { en: "Dr. Omar Al-Rashid", ar: "د. عمر الراشد" },
-    title: {
-      en: "Implantologist & Oral Surgeon",
-      ar: "أخصائي زراعة وجراحة الفم",
-    },
-    specialty: {
-      en: "Dental Implants & Restorative",
-      ar: "زراعة الأسنان والترميم",
-    },
-    bio: {
-      en: "Dr. Omar restores function and aesthetics with meticulous implant protocols and digital planning. His calm chairside manner makes complex surgery feel effortless.",
-      ar: "يعيد د. عمر الوظيفة والجمال عبر بروتوكولات زراعة دقيقة وتخطيط رقمي. أسلوبه الهادئ يجعل الجراحة المعقدة تبدو بسيطة.",
-    },
-    qualifications: ["DDS", "Oral Surgery Fellowship", "Digital Implantology"],
-    experienceYears: 12,
     languages: ["English", "Arabic"],
     image: "/images/doctors/doctor-1.jpg",
     featured: true,
   },
   {
-    id: "3",
-    slug: "dr-sara-nasser",
-    name: { en: "Dr. Sara Nasser", ar: "د. سارة ناصر" },
+    id: "2",
+    slug: "dr-amal-raj-a",
+    name: { en: "Dr. Amal Raj A", ar: "د. أمل راج أ" },
     title: {
-      en: "Cosmetic & Preventive Dentist",
-      ar: "طبيبة تجميل ووقاية الأسنان",
+      en: "General Dentist | BDS",
+      ar: "طبيب أسنان عام | بكالوريوس طب وجراحة الأسنان (BDS)",
     },
     specialty: {
-      en: "Smile Design & Whitening",
-      ar: "تصميم الابتسامة والتبييض",
+      en: "General Dentist | BDS",
+      ar: "طبيب أسنان عام | بكالوريوس طب وجراحة الأسنان (BDS)",
     },
     bio: {
-      en: "Dr. Sara crafts natural, luminous smiles through veneers, bonding, and preventive care — always prioritizing facial harmony over trends.",
-      ar: "تصمم د. سارة ابتسامات طبيعية مشرقة عبر القشور والتجميل والوقاية — مع أولوية لتناغم الوجه لا للموضة.",
+      en: "Dr. Amal Raj A is a General Dentist with over 8 years of clinical experience, including more than 3½ years in Oman. He has special expertise in surgical tooth extractions and advanced root canal treatments. Known for his calm and patient-centered approach, he is committed to providing precise, ethical, and personalized dental care while prioritizing patient comfort and long-term oral health.",
+      ar: "الدكتور أمل راج أ طبيب أسنان عام يتمتع بخبرة سريرية تزيد عن 8 سنوات، منها أكثر من 3 سنوات ونصف في سلطنة عُمان. يتمتع بخبرة خاصة في خلع الأسنان الجراحي وعلاجات جذور الأسنان المتقدمة. ويتميز بأسلوبه الهادئ ونهجه الذي يركز على المريض، مع حرصه على تقديم رعاية أسنان دقيقة وأخلاقية ومخصصة، مع إعطاء الأولوية لراحة المريض وصحة الفم والأسنان على المدى الطويل.",
     },
-    qualifications: ["BDS", "Aesthetic Dentistry Diploma"],
-    experienceYears: 9,
+    qualifications: ["BDS"],
+    experienceYears: 8,
+    languages: ["English", "Arabic"],
+    image: "/images/doctors/doctor-2.jpg",
+    featured: true,
+  },
+  {
+    id: "3",
+    slug: "ashil-m-moithu",
+    name: { en: "Ashil M Moithu", ar: "أشيل م. مويثو" },
+    title: {
+      en: "General Dentist | BDS",
+      ar: "طبيبة أسنان عامة | بكالوريوس طب وجراحة الأسنان (BDS)",
+    },
+    specialty: {
+      en: "General Dentist",
+      ar: "طبيبة أسنان عامة | BDS",
+    },
+    bio: {
+      en: "Dr. Ashil M. Moithu is a skilled General Dentist with 8 years of clinical experience, including over 6 years of experience in India. She provides comprehensive, evidence-based dental care with a gentle and patient-focused approach. Her clinical expertise includes preventive, restorative, aesthetic and pediatric dentistry, as well as root canal treatments, extractions, teeth whitening, and emergency dental care. She is committed to providing personalized, ethical treatment while prioritizing patient comfort and long-term oral health.",
+      ar: "الدكتورة أشيل م. مويثو طبيبة أسنان عامة تتمتع بخبرة سريرية تمتد إلى 8 سنوات، منها أكثر من 6 سنوات من الخبرة في الهند. تقدم رعاية شاملة للأسنان قائمة على الأدلة العلمية، بأسلوب هادئ يركز على راحة المريض واحتياجاته. تشمل خبرتها السريرية طب الأسنان الوقائي والترميمي والتجميلي وطب أسنان الأطفال، بالإضافة إلى علاج جذور الأسنان، وخلع الأسنان، وتبييض الأسنان، وعلاج حالات طوارئ الأسنان. وتحرص على تقديم علاج شخصي وأخلاقي مع الاهتمام بصحة الفم والأسنان على المدى الطويل.",
+    },
+    qualifications: ["BDS"],
+    experienceYears: 8,
     languages: ["English", "Arabic"],
     image: "/images/doctors/doctor-3.jpg",
     featured: true,
@@ -223,8 +223,8 @@ export const faqs: FaqItem[] = [
       ar: "هل تقدمون التقويم الشفاف؟",
     },
     answer: {
-      en: "Yes. Clear aligners are planned and overseen by our orthodontist, Dr. Nishad Methar, from a 3D scan of your teeth. [CONFIRM: which aligner brands you offer, e.g. Invisalign]",
-      ar: "نعم. يخطط للتقويم الشفاف ويشرف عليه أخصائي التقويم لدينا د. نشاد ميثار، بناءً على مسح ثلاثي الأبعاد لأسنانك. [CONFIRM: أنواع التقويم الشفاف المتوفرة]",
+      en: "Yes. Clear aligner treatment is planned and overseen by our orthodontist, Dr. Nishad Methar, using a 3D digital scan of your teeth.",
+      ar: "نعم. يخطط لعلاج التقويم الشفاف ويشرف عليه أخصائي التقويم لدينا د. نشاد ميثار باستخدام مسح رقمي ثلاثي الأبعاد لأسنانك.",
     },
     category: "orthodontics",
   },
@@ -235,8 +235,8 @@ export const faqs: FaqItem[] = [
       ar: "هل تتوفر مواقف سيارات؟",
     },
     answer: {
-      en: "[CONFIRM: parking details at the Al Amerat clinic]",
-      ar: "[CONFIRM: تفاصيل المواقف عند العيادة في العامرات]",
+      en: "Patient parking is available near the clinic on Al Amerat - Al Ghubra Road. Message us on WhatsApp or call +968 9280 0161 if you need directions.",
+      ar: "تتوفر مواقف قريبة من العيادة على طريق العامرات - الغبرة. راسلنا على واتساب أو اتصل على ‎+968 9280 0161‎ لأي إرشادات للوصول.",
     },
     category: "visit",
   },
@@ -247,8 +247,8 @@ export const faqs: FaqItem[] = [
       ar: "هل تقبلون التأمين؟",
     },
     answer: {
-      en: "[CONFIRM: which insurance plans you accept, or that you provide invoices for claims]",
-      ar: "[CONFIRM: شركات التأمين المقبولة، أو توفير فواتير للمطالبات]",
+      en: "We provide itemized treatment invoices and medical reports you can submit for insurance reimbursement. Contact reception on +968 9280 0161 to check your plan.",
+      ar: "نوفر فواتير علاجية مفصلة وتقارير طبية يمكنك تقديمها للمطالبة بالتأمين. تواصل مع الاستقبال على ‎+968 9280 0161‎ للاستفسار عن خطتك.",
     },
     category: "billing",
   },
@@ -259,8 +259,8 @@ export const faqs: FaqItem[] = [
       ar: "كم تستغرق الاستشارة؟",
     },
     answer: {
-      en: "[CONFIRM: how long a first consultation usually takes]",
-      ar: "[CONFIRM: مدة الاستشارة الأولى عادةً]",
+      en: "A first consultation typically takes 30–45 minutes, including an oral exam, any X-rays or 3D scans needed, and a clear treatment plan.",
+      ar: "تستغرق الاستشارة الأولى عادة ٣٠–٤٥ دقيقة، وتشمل فحص الفم وأي أشعة أو مسح ثلاثي الأبعاد لازم وخطة علاجية واضحة.",
     },
     category: "general",
   },
@@ -271,8 +271,8 @@ export const faqs: FaqItem[] = [
       ar: "هل العلاج مؤلم؟",
     },
     answer: {
-      en: "We prioritize comfort with gentle techniques, sedation options when needed, and a calm clinical environment.",
-      ar: "نولي الراحة أولوية عبر تقنيات لطيفة وخيارات التهدئة عند الحاجة وبيئة سريرية هادئة.",
+      en: "We prioritize comfort with gentle techniques, local anaesthetic when needed, and a calm clinical environment.",
+      ar: "نولي الراحة أولوية عبر تقنيات لطيفة والتخدير الموضعي عند الحاجة وبيئة سريرية هادئة.",
     },
     category: "care",
   },
@@ -291,39 +291,60 @@ export const blogPosts: BlogPost[] = [
       ar: "كيف يعيد التقويم الشفاف تشكيل ابتسامتك دون إزعاج حياتك.",
     },
     content: {
-      en: `Clear aligners have transformed modern orthodontics — offering discretion without sacrificing precision.
+      en: `Clear aligners have changed how adults and teenagers straighten their teeth in Al Amerat and across Muscat. Instead of fixed brackets and wires, treatment relies on a sequence of thin, transparent trays shaped specifically for your bite. At Zaytoon Dental & Orthodontic Center, our [clear aligners](/services/clear-aligners) cases are planned directly by our orthodontist, Dr. Nishad Methar, after a full clinical exam and digital scan.
 
-At Zaytoon, every aligner journey begins with a digital scan and facial analysis. We map tooth movement week by week, ensuring your bite, smile arc, and profile evolve in harmony.
+## Who clear aligners are built for
 
-## What to expect
+Many patients visit us thinking clear aligners only handle minor front-tooth crowding. In reality, modern staging allows us to address spacing, mild-to-moderate crowding, crossbites, deep bites, and relapse after childhood braces. During your assessment, we check both tooth alignment and jaw balance — and if fixed appliances will deliver a safer, faster, or more predictable correction, we explain why [metal braces](/services/metal-braces) or [ceramic braces](/services/ceramic-braces) might be the better fit.
 
-Treatment typically spans 6 to 18 months depending on complexity. You'll wear trays 20–22 hours a day, switching every 1–2 weeks as directed.
+The biggest deciding factor is not age; it is consistency. Because aligners are removable, they only move teeth while they sit in your mouth. Patients who wear their trays 20 to 22 hours every day — removing them only to eat, drink hot or coloured beverages, and brush — stay right on schedule. If you know you are likely to leave trays in a napkin at lunch or forget them during busy weeks, fixed braces remove that daily guesswork.
 
-## Why digital planning matters
+## How digital 3D planning works
 
-Three-dimensional prediction lets us preview outcomes before the first tray. That means fewer surprises and a finish that feels intentional — never rushed.
+We begin with a digital impression using our [intraoral 3D scanner](/technology/intraoral-3d-scanner) instead of traditional putty moulds. Within minutes, the scan produces an accurate 3D model of your upper and lower arches without gagging or messy trays. Where roots, bone support, or impacted teeth need closer evaluation, we pair that scan with [CBCT 3D imaging](/technology/cbct-3d-imaging) so no movement is planned blindly.
 
-## Caring for your aligners
+Using that model, Dr. Nishad maps each stage of tooth movement before your first tray is made. You can see the planned sequence on screen, understand whether small tooth-coloured attachments are needed to guide rotation or vertical control, and review whether minimal enamel polishing between tight contacts is helpful to create room without extractions. Before anything starts, we put the expected timeline and total treatment fee clearly on the table.
 
-Rinse after meals, brush gently, and store trays in their case. Avoid hot water, which can warp the material.
+## What everyday life feels like in aligners
 
-If you're considering a quieter path to alignment, book a consultation — we'll show you a preview of your future smile.`,
-      ar: `غيّر التقويم الشفاف طب الأسنان الحديث — مانحاً الخصوصية دون التضحية بالدقة.
+Most patients adjust to speaking with aligners within two or three days. Each new tray applies gentle, controlled pressure for the first 48 hours as teeth settle into the next micro-position, then feels neutral until the next switch — usually every one to two weeks depending on your case. Because there are no brackets or sharp wires, cheek and lip irritation is noticeably lower than with conventional braces.
 
-في زيتون، تبدأ كل رحلة بمسح رقمي وتحليل للوجه. نخطط حركة الأسنان أسبوعاً بأسبوع لضمان تناغم العضة وقوس الابتسامة والملامح.
+- **Eating without restrictions:** Take trays out for meals, enjoy normal foods without worrying about breaking a bracket, brush or rinse after eating, and put the trays back in.
+- **Simple hygiene:** Brush and floss normally without threading floss around wires, which makes keeping gums calm much easier during treatment.
+- **Predictable check-ups:** Brief review visits every 6 to 8 weeks allow us to verify that every tooth is tracking as planned, check gum health, and hand over your next set of trays.
+- **Travel-friendly routine:** If your work takes you outside Muscat for a few weeks, aligner check-ups can often be spaced neatly around your schedule once the fit is confirmed.
 
-## ماذا تتوقع
+## Clear aligners versus braces: making an honest choice
 
-يستمر العلاج عادة من ٦ إلى ١٨ شهراً حسب التعقيد. ترتدي القوالب ٢٠–٢٢ ساعة يومياً مع تبديلها كل ١–٢ أسبوع.
+Patients often ask whether clear aligners take longer than fixed braces. For straightforward spacing or mild crowding, aligners and braces frequently finish in a comparable timeframe of 6 to 14 months. For more complex bite shifts, rotated premolars, or significant vertical corrections, fixed braces sometimes move teeth more efficiently or provide finer root control. Having an orthodontist evaluate both options side by side protects you from choosing a method that looks appealing on paper but struggles with your specific bite.
 
-## لماذا يهم التخطيط الرقمي
+If your gums show bleeding or tartar build-up before orthodontic movement begins, we also recommend a quick session of [teeth scaling and polishing](/services/teeth-scaling-polishing) and a routine [dental exam](/services/dental-exam) first. Healthy bone and calm gums respond far better to gentle orthodontic forces than inflamed tissue.
 
-التنبؤ ثلاثي الأبعاد يتيح معاينة النتيجة قبل أول قالب. أقل مفاجآت ونهاية مدروسة.
+## Why retainers matter once alignment finishes
 
-إذا كنت تفكر في مسار أهدأ للاستقامة، احجز استشارة — سنعرض لك معاينة ابتسامتك المستقبلية.`,
+Teeth have elastic fibres around their roots and natural bite forces that continue long after orthodontic treatment ends. Without retention, front teeth tend to drift gradually back toward their starting positions over the months and years that follow. Regardless of whether you finish with clear aligners or braces, wearing custom [retainers](/services/retainers) protects the result you worked for. At the end of active movement, we take a fresh 3D scan of your finished smile and fabricate retainers designed to fit comfortably while you sleep.
+
+## Booking an orthodontic consultation in Al Amerat
+
+If you are weighing [orthodontics](/services/orthodontics) for yourself or your teenager, start with a clear diagnosis rather than guesswork. Book a consultation at our clinic on Al Amerat - Al Ghubra Road, Muscat, and we will inspect your bite, take any scans needed, and give you a transparent comparison of aligners, braces, expected duration, and total cost.`,
+      ar: `غيّر التقويم الشفاف طريقة تقويم الأسنان للبالغين والمراهقين في العامرات ومسقط. بدلاً من الحاصرات والأسلاك الثابتة، يعتمد العلاج على سلسلة من القوالب الشفافة الرقيقة المصممة خصيصاً لعضتك. في مركز زيتون لطب الأسنان والتقويم، يخطط د. نشاد ميثار لحالات [التقويم الشفاف](/services/clear-aligners) مباشرة بعد فحص سريري كامل ومسح رقمي.
+
+## لمن يناسب التقويم الشفاف
+
+يعتقد كثيرون أن التقويم الشفاف يعالج الفراغات البسيطة فقط، لكن التخطيط الرقمي الحديث يتيح علاج التزاحم البسيط والمتوسط والفراغات وبعض حالات العضة المعكوسة أو العميقة أو الانتكاس بعد تقويم سابق. وخلال التقييم نفحص توازن الأسنان والفكين، وإذا كان التقويم الثابت أدق لحالتك نوضح لك الخيارات مثل [التقويم المعدني](/services/metal-braces) أو [التقويم الخزفي](/services/ceramic-braces).
+
+العامل الأهم في نجاح التقويم الشفاف هو الالتزام بالارتداء من ٢٠ إلى ٢٢ ساعة يومياً، مع نزع القوالب فقط عند الأكل والشرب الساخن وتنظيف الأسنان.
+
+## كيف يعمل التخطيط ثلاثي الأبعاد
+
+نبدأ بأخذ طبعة رقمية عبر [الماسح الفموي ثلاثي الأبعاد](/technology/intraoral-3d-scanner) بدلاً من المعجون التقليدي. وعند الحاجة لفحص الجذور أو العظم نستخدم [التصوير ثلاثي الأبعاد CBCT](/technology/cbct-3d-imaging). وبناءً على هذا النموذج يضع الطبيب خطة حركة الأسنان أسبوعاً بأسبوع ويمكنك معاينة النتيجة المتوقعة والتكلفة الكاملة قبل البدء.
+
+## الحياة اليومية والمثبت بعد العلاج
+
+يتأقلم معظم المرضى خلال يومين أو ثلاثة، مع ضغط خفيف في أول ٤٨ ساعة من كل قالب جديد. وبعد انتهاء الحركة النشطة تبقى [المثبتات](/services/retainers) ضرورية للحفاظ على استقامة الأسنان ومنع تحركها مجدداً. احجز استشارة [تقويم الأسنان](/services/orthodontics) في العامرات لنضع لك خطة واضحة.`,
     },
     coverImage: "/images/blog/post-1.jpg",
-    author: "Dr. Layla Hassan",
+    author: "Dr. Nishad Methar",
     category: "Orthodontics",
     tags: ["aligners", "smile", "orthodontics"],
     publishedAt: "2026-06-12",
@@ -341,31 +362,64 @@ If you're considering a quieter path to alignment, book a consultation — we'll
       ar: "دليل واضح لتعويض الأسنان المفقودة بثقة دائمة.",
     },
     content: {
-      en: `Missing teeth affect more than appearance — they change how you chew, speak, and how bone supports your face over time.
+      en: `Losing a single tooth — or several teeth — changes far more than what shows when you smile. Neighbouring teeth gradually tilt into the open space, opposing teeth can drift downward into the gap, chewing shifts to one side, and the jawbone under the missing root begins to shrink from lack of stimulation. Understanding how [dental implants](/services/dental-implants) work helps you compare them calmly against bridges or removable dentures before deciding what feels right for your mouth.
 
-Implants are titanium roots placed into the jaw, topped with a custom ceramic crown. When planned digitally, the result feels and functions like a natural tooth.
+## What a dental implant actually is
 
-## The Zaytoon approach
+A dental implant replaces a missing tooth in three distinct parts rather than resting on neighbouring teeth or gums:
 
-We use CBCT imaging and guided surgery to place implants with millimetre accuracy. Healing is monitored carefully before the final restoration.
+- **The implant fixture:** a small biocompatible titanium post placed gently into the jawbone where the natural root used to sit. Over time, bone heals tightly against its surface.
+- **The abutment:** a precision connector attached once the bone has integrated securely around the post.
+- **The final crown:** a custom shade-matched restoration crafted to blend with your surrounding teeth — built to the same aesthetic and bite standards as our [dental crowns](/services/dental-crowns).
 
-## Longevity
+Unlike a traditional [dental bridge](/services/dental-bridges), an implant stands independently, so healthy teeth on either side of the gap do not need to be shaped down to carry the replacement. When several teeth or an entire arch are missing, fewer implants can sometimes support a fixed bridge or [All-on-4 dental implants](/services/all-on-4-dental-implants), avoiding loose removable plates.
 
-With excellent hygiene and regular reviews, implants can last decades. Think of them as a long-term investment in comfort and presence.
+## Checking bone volume with 3D CBCT imaging
 
-Ready to explore whether implants are right for you? Our team is here to walk you through every step.`,
-      ar: `الأسنان المفقودة تؤثر أكثر من المظهر — تغيّر المضغ والكلام ودعم العظم للوجه.
+Before recommending an implant, we evaluate both gum health and bone volume carefully. A flat two-dimensional X-ray shows vertical height, but it cannot measure bone thickness or show the exact three-dimensional path of nerves and sinus cavities. At Zaytoon, we use [CBCT 3D imaging](/technology/cbct-3d-imaging) combined with a digital scan from our [intraoral 3D scanner](/technology/intraoral-3d-scanner) so we can measure available bone to the millimetre and plan the safest implant position before your appointment day.
 
-الزراعة جذور تيتانيوم تُثبت في الفك مع تاج سيراميكي مخصص. بالتخطيط الرقمي تبدو وتعمل كالسن الطبيعي.
+If a tooth was lost years ago and the ridge has narrowed, we explain honestly whether bone grafting is advisable first, or whether a fixed bridge or well-fitted [dentures](/services/dentures) makes more practical sense for your health, budget, and timeline. Good medical history matters too: uncontrolled diabetes, heavy smoking, or active gum infection need to be addressed before implant placement so healing stays predictable.
 
-## نهج زيتون
+## Step by step: what the timeline looks like
 
-نستخدم التصوير المقطعي والجراحة الموجهة لدقة بالمليمتر. نراقب الشفاء بعناية قبل الترميم النهائي.
+Most single-implant cases follow a calm, staged sequence so the jawbone heals without premature chewing load:
 
-هل تريد معرفة إن كانت الزراعة مناسبة لك؟ فريقنا يرافقك في كل خطوة.`,
+- **Consultation and 3D planning:** a thorough exam, CBCT scan, review of medical history, and a written timeline and fee breakdown before any procedure is booked.
+- **Gentle placement:** performed under local anaesthetic; most patients compare the post-visit soreness over the next couple of days to a routine [tooth extraction](/services/tooth-extraction), easily managed with standard pain relief.
+- **Healing and integration:** typically 8 to 16 weeks while the surrounding bone bonds naturally to the titanium surface. Where a visible front tooth is involved, we discuss temporary aesthetic options so you do not have to walk out with an obvious gap.
+- **Digital scan and final crown:** once stability is confirmed, we scan the site digitally without messy impression paste and fit your custom ceramic crown, checking bite contacts carefully so you do not overload the new tooth.
+
+## Can an implant replace a failing tooth straight away?
+
+When a tooth has fractured or cannot be saved even with [root canal treatment](/services/root-canal-treatment), patients often ask whether an implant can go in on the same day as the extraction. In selected cases with thick bone and no acute infection, immediate placement is possible. Where infection is present or bone walls are thin, removing the tooth gently, letting the site calm down for a few weeks, and placing the implant into healthy bone gives a far steadier long-term foundation.
+
+## How implants compare with bridges and dentures
+
+Patients often ask why they should choose an implant if a bridge is quicker. A dental bridge can usually be finished in two to three weeks because it relies on crowns cemented onto the teeth next to the gap, which makes sense when those neighbouring teeth already need crowns. However, if the adjacent teeth are completely untouched, keeping them intact and placing an independent implant preserves their natural enamel and stimulates the bone underneath the missing tooth.
+
+Removable partial or full dentures remain a practical, non-surgical option when multiple teeth are missing or when bone or budget makes surgery unsuitable. For patients who struggle with a loose lower denture, placing implants to anchor an overdenture or fixed full-arch bridge restores far steadier biting comfort without adhesive.
+
+## Looking after your implant long term
+
+An implant crown cannot develop cavities, but the gums and bone supporting it still behave like natural tissues. Plaque left around the neck of an implant can irritate the gums just as it does around natural teeth. Daily brushing, flossing or interdental brushes, and regular professional [teeth scaling and polishing](/services/teeth-scaling-polishing) keep the surrounding tissue healthy. If you grind your teeth at night, wearing a protective night guard helps prevent chipped porcelain or excess force on the implant screw.
+
+With healthy gums and periodic check-ups, implants are built for long-term comfort and natural chewing. Book a consultation at our clinic on Al Amerat - Al Ghubra Road, Muscat, to review your scan and find out whether an implant is the right choice for your case.`,
+      ar: `فقدان سن واحدة أو عدة أسنان يؤثر في المضغ والنطق وتوازن الفك، إذ تميل الأسنان المجاورة نحو الفراغ ويتقلص العظم تدريجياً. يساعدك فهم [زراعة الأسنان](/services/dental-implants) على المقارنة الهادئة بينها وبين الجسور أو أطقم الأسنان.
+
+## مكونات الزرعة السنية
+
+تتكون الزرعة من جذر تيتانيوم يُثبت في عظم الفك، ودعامة تربط الجذر بالتاج، ثم تاج خزفي مخصص يشبه السن الطبيعي في الشكل والوظيفة — على غرار [تيجان الأسنان](/services/dental-crowns). وعلى عكس [جسور الأسنان](/services/dental-bridges)، لا تتطلب الزرعة برد الأسنان السليمة المجاورة.
+
+## التخطيط بالتصوير ثلاثي الأبعاد CBCT
+
+قبل البدء نقيّم اللثة وحجم العظم بدقة عبر [التصوير ثلاثي الأبعاد CBCT](/technology/cbct-3d-imaging) لمعرفة عرض العظم وموقع الأعصاب والجيوب الأنفية بالمليمتر. وإذا كان الفقد شاملاً لعدة أسنان نناقش خيارات مثل [زراعة All-on-4](/services/all-on-4-dental-implants) أو [أطقم الأسنان](/services/dentures).
+
+## مراحل العلاج والعناية
+
+تُجرى الزراعة تحت التخدير الموضعي، وتستغرق فترة التئام العظم عادة من ٨ إلى ١٦ أسبوعاً قبل تركيب التاج النهائي بعد مسح رقمي دقيق. ومع التنظيف اليومي وزيارات [تنظيف الأسنان وتلميعها](/services/teeth-scaling-polishing) الدورية، تدوم الزرعة لسنوات طويلة براحة وثبات.`,
     },
     coverImage: "/images/blog/post-2.jpg",
-    author: "Dr. Omar Al-Rashid",
+    author: "Dr. Amal Raj A",
     category: "Implants",
     tags: ["implants", "restorative"],
     publishedAt: "2026-05-28",
@@ -383,19 +437,59 @@ Ready to explore whether implants are right for you? Our team is here to walk yo
       ar: "لماذا أفضل تجميل للأسنان لا يبدو تجميلياً.",
     },
     content: {
-      en: `The finest smile design is invisible as work — visible only as confidence.
+      en: `Many patients hesitate before booking a cosmetic dental consultation because they do not want an artificial, overly opaque look. Natural teeth are never flat white rectangles — they have subtle translucency along the biting edges, gentle surface texture that catches light naturally, slight shade gradation from gumline to tip, and proportions that follow the curve of your lower lip. At Zaytoon Dental & Orthodontic Center, [smile designing](/services/smile-designing) starts by studying your face, speech, and bite first, rather than simply picking the brightest shade on a chart.
 
-We study lip dynamics, tooth proportions, and skin tone before recommending veneers, bonding, or whitening. Digital mockups let you approve the vision before anything is permanent.
+## Starting with healthy gums and enamel
 
-Natural always wins over dramatic. That is the Zaytoon standard.`,
-      ar: `أفضل تصميم ابتسامة يكون غير مرئي كعمل — ومرئياً فقط كثقة.
+A lasting cosmetic result depends on healthy foundations underneath. Before placing any ceramic or composite work, we complete a full [dental exam](/services/dental-exam) to check for decay, worn enamel, hidden gum inflammation, or night-time clenching habits. Placing veneers over bleeding gums or an unbalanced bite invites sensitivity and early chipping.
 
-ندرس حركة الشفاه ونسب الأسنان ولون البشرة قبل اقتراح القشور أو التجميل أو التبييض. النماذج الرقمية تتيح الموافقة قبل أي شيء دائم.
+Sometimes small preparatory steps remove the need for aggressive tooth preparation altogether. Thorough cleaning, calming uneven gum contours with gentle [gum contouring](/services/gum-contouring), or moving crowded front teeth into cleaner alignment with [clear aligners](/services/clear-aligners) first means any cosmetic enhancement afterward stays far more conservative and preserves your natural enamel.
 
-الطبيعي يتفوق دائماً على المبالغ فيه. هذا معيار زيتون.`,
+## Choosing the most conservative option
+
+Different concerns call for different levels of treatment, and we walk through the least invasive path that still achieves what you want to see in the mirror:
+
+- **Colour alone:** if tooth shape, spacing, and alignment are already balanced, in-clinic or custom tray [teeth whitening](/services/teeth-whitening) can lift deep stains and brighten your natural enamel without altering tooth structure at all. Existing fillings or crowns do not whiten, so we always check whether any front-tooth restorations need matching afterward.
+- **Small chips, worn edges, or narrow gaps:** conservative [tooth bonding](/services/tooth-bonding) layers tooth-coloured composite directly onto enamel, often in a single visit with little or no drilling. It blends seamlessly when sculpted with care and can be refreshed or polished years later.
+- **Shape, surface wear, and deeper discolouration:** handcrafted [porcelain veneers](/services/porcelain-veneers) or comprehensive [Hollywood smile](/services/hollywood-smile) planning allow precise control over contour, edge translucency, and bite harmony. When a tooth has already lost substantial structure from old fillings or trauma, a full-coverage ceramic [dental crown](/services/dental-crowns) may protect it better than a thin veneer.
+
+## Previewing the smile before anything permanent
+
+Uncertainty is the main reason people put off smile work. Using [digital smile design](/technology/digital-smile-design) alongside a 3D intraoral scan, we take facial and dental photographs and build a proportion plan around your lip line, midlines, and facial symmetry. Where veneers or multi-tooth smile cases are planned, you can preview the proportions on screen and review a trial mock-up before any final ceramics are crafted.
+
+This trial stage lets you see length, shape, and brightness in real light and request subtle adjustments — slightly softer corners, a touch more natural texture, or a warmer shade — so the finished smile still feels unmistakably like yours.
+
+## Natural shade choices that age well
+
+Very chalky, uniform shades often draw attention for the wrong reasons and look out of place against skin tone and eye sclera. Most patients who ask for a fresh, bright smile feel happiest with a clean natural shade that brightens the face without looking painted on. We check shades in natural daylight rather than under harsh operatory lamps alone, and discuss how translucency at the biting edge keeps teeth looking lifelike in conversation and photographs.
+
+## How long smile design usually takes
+
+Timelines depend entirely on which steps are involved. Simple whitening or single-visit composite bonding can often be completed in one or two appointments. Where porcelain veneers or full smile cases are planned, expect one visit for photos, scans, and digital planning, a second appointment to preview the trial mock-up and prepare minimal enamel if needed, and a third visit roughly one to two weeks later to bond the finished ceramics once you are happy with the shape and shade in real light.
+
+## Keeping the result comfortable for years
+
+Cosmetic dentistry works best when everyday maintenance feels straightforward. Brush twice daily with a non-abrasive toothpaste, floss gently along veneer and bonding margins, and attend regular check-ups and gentle polishing so stains do not settle around margins. If you clench or grind while sleeping, even strong ceramics or composite bonding can chip under repeated night-time force — in those cases, a custom protective [night guard](/services/night-guards) made from your 3D scan keeps both your natural teeth and your restorations safe.
+
+If you are thinking about refreshing your smile in Al Amerat or Muscat, book a consultation at our clinic on Al Amerat - Al Ghubra Road. We will examine your teeth and gums, review your digital photos and 3D scan, compare conservative options such as whitening, composite bonding, and veneers honestly, and show you what is realistic for your bite and facial balance before you commit to treatment.`,
+      ar: `يتردد الكثيرون قبل استشارة تجميل الأسنان خوفاً من المظهر المصطنع شديد البياض. الأسنان الطبيعية تتميز بشفافية لطيفة عند الحواف ونسب متناغمة مع خط الشفاه. في مركز زيتون، يبدأ [تصميم الابتسامة](/services/smile-designing) بدراسة ملامح الوجه والعضة أولاً لا باختيار أفتح درجة لون.
+
+## الأساس السليم قبل التجميل
+
+نفحص اللثة والمينا وعادات الجز على الأسنان قبل أي إجراء تجميلي. وأحياناً يكفي [تحديد اللثة](/services/gum-contouring) أو تقويم بسيط بـ[التقويم الشفاف](/services/clear-aligners) لتجنب برد الأسنان السليمة.
+
+## اختيار الحل الأقل تدخلاً
+
+- **تغيير اللون فقط:** يكفي [تبييض الأسنان](/services/teeth-whitening) دون أي تعديل في بنية السن.
+- **كسور بسيطة أو فراغات صغيرة:** يعالجها [الترميم التجميلي](/services/tooth-bonding) في زيارة واحدة غالباً.
+- **تعديل الشكل والتصبغات العميقة:** تمنح [قشور البورسلين](/services/porcelain-veneers) أو [ابتسامة هوليوود](/services/hollywood-smile) تحكماً دقيقاً في الشكل والشفافية.
+
+## معاينة النتيجة وحمايتها
+
+عبر [تصميم الابتسامة الرقمي](/technology/digital-smile-design) نعاين التناسب قبل التنفيذ النهائي، ونوصي عند وجود صرير ليلي بارتداء [واقي الأسنان الليلي](/services/night-guards) لحماية النتيجة. احجز استشارة في العامرات لمناقشة الأنسب لابتسامتك.`,
     },
     coverImage: "/images/gallery/smile-1.jpg",
-    author: "Dr. Sara Nasser",
+    author: "Dr. Ashil M. Moithu",
     category: "Cosmetic",
     tags: ["veneers", "smile-design"],
     publishedAt: "2026-04-15",
