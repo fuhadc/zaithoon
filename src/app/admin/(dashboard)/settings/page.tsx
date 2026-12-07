@@ -226,9 +226,14 @@ export default function AdminSettingsPage() {
       </div>
 
       <div className="space-y-4 rounded-2xl border border-white/15 bg-[#2a2119] p-5 sm:p-8">
-        <h2 className="font-display text-xl">Homepage stats</h2>
         <div>
-          <Label>Patients treated</Label>
+          <h2 className="font-display text-xl">Homepage stats</h2>
+          <p className="mt-1 text-xs text-white/50">
+            Edit the stat labels in Pages → Home (The Clinic) or About.
+          </p>
+        </div>
+        <div>
+          <Label>Stat 1 value</Label>
           <Input
             value={form.patients}
             onChange={(e) => setForm({ ...form, patients: e.target.value })}
@@ -236,7 +241,7 @@ export default function AdminSettingsPage() {
           />
         </div>
         <div>
-          <Label>Years in practice</Label>
+          <Label>Stat 2 value</Label>
           <Input
             value={form.years}
             onChange={(e) => setForm({ ...form, years: e.target.value })}
@@ -244,7 +249,7 @@ export default function AdminSettingsPage() {
           />
         </div>
         <div>
-          <Label>Specialists</Label>
+          <Label>Stat 3 value</Label>
           <Input
             value={form.specialists}
             onChange={(e) => setForm({ ...form, specialists: e.target.value })}

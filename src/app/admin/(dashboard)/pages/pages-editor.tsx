@@ -1,8 +1,9 @@
 "use client";
 
-import { useEffect, useMemo, useState, useTransition } from "react";
+import { useMemo, useState, useTransition } from "react";
 import { useRouter } from "next/navigation";
 import { Button } from "@/components/ui/button";
+import { Input, Label } from "@/components/ui/form-fields";
 import { BilingualField } from "@/components/admin/bilingual-field";
 import {
   PAGE_EDITORS,
@@ -14,11 +15,19 @@ import {
 import { cn } from "@/lib/utils";
 
 type StoredPages = Record<string, Record<string, LocalizedField>>;
+type ClinicStats = { patients: string; years: string; specialists: string };
 
-export function PagesEditor({ initialPages }: { initialPages: StoredPages }) {
+export function PagesEditor({
+  initialPages,
+  initialStats,
+}: {
+  initialPages: StoredPages;
+  initialStats: ClinicStats;
+}) {
   const router = useRouter();
   const [activeId, setActiveId] = useState(PAGE_EDITORS[0].id);
   const [stored, setStored] = useState<StoredPages>(initialPages);
+  const [stats, setStats] = useState<ClinicStats>(initialStats);
   const [fields, setFields] = useState<Record<string, LocalizedField>>(() =>
     mergeEditorFields(PAGE_EDITORS[0], initialPages)
   );
@@ -31,12 +40,16 @@ export function PagesEditor({ initialPages }: { initialPages: StoredPages }) {
     [activeId]
   );
 
-  useEffect(() => {
+  const [prevProps, setPrevProps] = useState({ initialPages, initialStats });
+  if (
+    prevProps.initialPages !== initialPages ||
+    prevProps.initialStats !== initialStats
+  ) {
+    setPrevProps({ initialPages, initialStats });
     setStored(initialPages);
+    setStats(initialStats);
     setFields(mergeEditorFields(editor, initialPages));
-    // Keep the selected tab; only refresh values from the server.
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [initialPages]);
+  }
 
   function applyEditor(nextEditor: PageEditorDef, pages: StoredPages) {
     setFields(mergeEditorFields(nextEditor, pages));
@@ -63,7 +76,7 @@ export function PagesEditor({ initialPages }: { initialPages: StoredPages }) {
       setMessage("");
       setError("");
       const grouped = groupFieldsByPage(editor, fields);
-      const results = await Promise.all(
+      const requests: Promise<{ success: boolean; data?: { page?: string; fields?: Record<string, LocalizedField> } }>[] =
         Object.entries(grouped).map(async ([page, pageFields]) => {
           const res = await fetch("/api/v1/page-content", {
             method: "PATCH",
@@ -72,8 +85,20 @@ export function PagesEditor({ initialPages }: { initialPages: StoredPages }) {
             body: JSON.stringify({ page, fields: pageFields }),
           });
           return res.json();
-        })
-      );
+        });
+
+      if (editor.id === "home" || editor.id === "about") {
+        requests.push(
+          fetch("/api/v1/site-settings", {
+            method: "PATCH",
+            headers: { "Content-Type": "application/json" },
+            credentials: "include",
+            body: JSON.stringify({ stats }),
+          }).then((res) => res.json())
+        );
+      }
+
+      const results = await Promise.all(requests);
       if (results.some((json) => !json.success)) {
         setError("Could not save. Check your session and try again.");
         return;
@@ -150,6 +175,40 @@ export function PagesEditor({ initialPages }: { initialPages: StoredPages }) {
             <h3 className="border-b border-white/10 pb-2 text-sm font-medium text-white/70">
               {section.label}
             </h3>
+            {(section.id === "home-clinic" || section.id === "about-stats") && (
+              <div className="grid gap-4 rounded-xl border border-white/10 bg-[#221a14] p-4 sm:grid-cols-3">
+                <div>
+                  <Label>Stat 1 number</Label>
+                  <Input
+                    value={stats.patients}
+                    onChange={(e) =>
+                      setStats((s) => ({ ...s, patients: e.target.value }))
+                    }
+                    required
+                  />
+                </div>
+                <div>
+                  <Label>Stat 2 number</Label>
+                  <Input
+                    value={stats.years}
+                    onChange={(e) =>
+                      setStats((s) => ({ ...s, years: e.target.value }))
+                    }
+                    required
+                  />
+                </div>
+                <div>
+                  <Label>Stat 3 number</Label>
+                  <Input
+                    value={stats.specialists}
+                    onChange={(e) =>
+                      setStats((s) => ({ ...s, specialists: e.target.value }))
+                    }
+                    required
+                  />
+                </div>
+              </div>
+            )}
             {section.fields.map((field) => {
               const value = fields[field.key] ?? { en: "", ar: "" };
               return (

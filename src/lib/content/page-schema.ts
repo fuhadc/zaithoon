@@ -54,6 +54,18 @@ export const PAGE_EDITORS: PageEditorDef[] = [
         ],
       },
       {
+        id: "home-clinic",
+        label: "The Clinic",
+        page: "about",
+        fields: [
+          ...headingFields("about"),
+          f("about.cta", "Button"),
+          f("about.statPatients", "Stat 1 label"),
+          f("about.statYears", "Stat 2 label"),
+          f("about.statSpecialists", "Stat 3 label"),
+        ],
+      },
+      {
         id: "team",
         label: "Team",
         page: "home",
@@ -117,9 +129,9 @@ export const PAGE_EDITORS: PageEditorDef[] = [
         label: "Stats",
         page: "about",
         fields: [
-          f("about.statPatients", "Patients"),
-          f("about.statYears", "Years"),
-          f("about.statSpecialists", "Specialists"),
+          f("about.statPatients", "Stat 1 label"),
+          f("about.statYears", "Stat 2 label"),
+          f("about.statSpecialists", "Stat 3 label"),
         ],
       },
     ],

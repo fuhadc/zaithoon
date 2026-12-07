@@ -31,6 +31,10 @@ const settingsSchema = z.object({
   }),
 });
 
+const statsPatchSchema = z.object({
+  stats: settingsSchema.shape.stats,
+});
+
 function extractMapUrl(input: string): string {
   if (!input) return "";
   const match = input.match(/src=["']([^"']+)["']/);
@@ -51,9 +55,9 @@ function defaults() {
     social: { ...CLINIC.social },
     tagline: { ...CLINIC.tagline },
     stats: {
-      patients: "12,000+",
-      years: "18+",
-      specialists: "8",
+      patients: "3",
+      years: "30",
+      specialists: "6",
     },
   };
 }
@@ -77,19 +81,29 @@ export async function PATCH(req: NextRequest) {
   const auth = await requireAuth(req, "settings:update");
   if (isResponse(auth)) return auth;
 
-  const parsed = settingsSchema.safeParse(await req.json());
-  if (!parsed.success) return jsonError("Validation failed", 400);
+  const body = await req.json();
+  const statsOnly = statsPatchSchema.safeParse(body);
+  const full = settingsSchema.safeParse(body);
+
+  if (!full.success && !statsOnly.success) {
+    return jsonError("Validation failed", 400);
+  }
 
   await connectDB();
+  const update = full.success
+    ? {
+        ...full.data,
+        mapEmbedUrl: extractMapUrl(full.data.mapEmbedUrl),
+        key: "default",
+      }
+    : {
+        stats: statsOnly.data!.stats,
+        key: "default",
+      };
+
   const doc = await SiteSettings.findOneAndUpdate(
     { key: "default" },
-    {
-      $set: {
-        ...parsed.data,
-        mapEmbedUrl: extractMapUrl(parsed.data.mapEmbedUrl),
-        key: "default",
-      },
-    },
+    { $set: update },
     { upsert: true, new: true }
   );
   revalidatePublicContent(["site-settings"]);
