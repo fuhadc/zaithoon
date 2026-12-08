@@ -76,7 +76,7 @@ export default async function ContactPage({
           </ul>
         </div>
         <div className="lg:col-span-7">
-          <ContactForm />
+          <ContactForm whatsapp={settings.whatsapp} />
         </div>
       </section>
       <LocationSection />

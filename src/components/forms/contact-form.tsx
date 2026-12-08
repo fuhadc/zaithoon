@@ -3,15 +3,19 @@
 import { useState, useTransition } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { contactSchema, type ContactInput } from "@/schemas/forms";
 import { sendContactMessage } from "@/server/actions/forms";
+import { buildWhatsAppUrl, redirectToWhatsApp } from "@/lib/whatsapp";
 import { Button } from "@/components/ui/button";
 import { Input, Label, Textarea } from "@/components/ui/form-fields";
 
-export function ContactForm() {
+export function ContactForm({ whatsapp }: { whatsapp?: string }) {
   const t = useTranslations("contact");
+  const locale = useLocale();
+  const isAr = locale === "ar";
   const [done, setDone] = useState(false);
+  const [whatsappUrl, setWhatsappUrl] = useState("");
   const [pending, startTransition] = useTransition();
 
   const {
@@ -23,16 +27,39 @@ export function ContactForm() {
   });
 
   const onSubmit = handleSubmit((data) => {
+    const waUrl = buildWhatsAppUrl(whatsapp, [
+      isAr
+        ? "رسالة تواصل جديدة — مركز زيتون لطب الأسنان والتقويم"
+        : "New Contact Message — Zaytoon Dental",
+      `${t("name")}: ${data.name}`,
+      `${t("email")}: ${data.email}`,
+      `${t("message")}: ${data.message}`,
+    ]);
+
     startTransition(async () => {
       const result = await sendContactMessage(data);
-      if (result.success) setDone(true);
+      if (result.success) {
+        setWhatsappUrl(waUrl);
+        setDone(true);
+        redirectToWhatsApp(waUrl);
+      }
     });
   });
 
   if (done) {
     return (
-      <div className="rounded-[2rem] border border-gold/30 bg-cream p-10 text-center dark:bg-card">
+      <div className="space-y-5 rounded-[2rem] border border-gold/30 bg-cream p-10 text-center dark:bg-card">
         <p className="font-display text-2xl">{t("success")}</p>
+        {whatsappUrl && (
+          <a
+            href={whatsappUrl}
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center justify-center rounded-full bg-[#25D366] px-6 py-3 text-sm font-medium text-white transition hover:opacity-90"
+          >
+            {isAr ? "إرسال عبر واتساب" : "Send on WhatsApp"}
+          </a>
+        )}
       </div>
     );
   }

@@ -7,6 +7,7 @@ import { useLocale, useTranslations } from "next-intl";
 import { appointmentSchema, type AppointmentInput } from "@/schemas/forms";
 import { bookAppointment } from "@/server/actions/forms";
 import { doctors as seedDoctors, services as seedServices, t as tl } from "@/lib/content";
+import { buildWhatsAppUrl, redirectToWhatsApp } from "@/lib/whatsapp";
 import { Button } from "@/components/ui/button";
 import { Input, Label, Select, Textarea } from "@/components/ui/form-fields";
 
@@ -25,10 +26,12 @@ const times = [
 
 type Option = { id: string; name: { en: string; ar: string } };
 
-export function AppointmentForm() {
+export function AppointmentForm({ whatsapp }: { whatsapp?: string }) {
   const t = useTranslations("book");
   const locale = useLocale();
+  const isAr = locale === "ar";
   const [done, setDone] = useState(false);
+  const [whatsappUrl, setWhatsappUrl] = useState("");
   const [pending, startTransition] = useTransition();
   const [doctorOptions, setDoctorOptions] = useState<Option[]>(
     seedDoctors.map((d) => ({ id: d.id, name: d.name }))
@@ -86,16 +89,53 @@ export function AppointmentForm() {
   });
 
   const onSubmit = handleSubmit((data) => {
+    const selectedDoctor = doctorOptions.find((d) => d.id === data.doctorId);
+    const selectedService = serviceOptions.find((s) => s.id === data.serviceId);
+    const doctorLabel = selectedDoctor
+      ? tl(selectedDoctor.name, locale)
+      : t("anyDoctor");
+    const serviceLabel = selectedService
+      ? tl(selectedService.name, locale)
+      : t("anyService");
+
+    const waUrl = buildWhatsAppUrl(whatsapp, [
+      isAr
+        ? "طلب موعد جديد — مركز زيتون لطب الأسنان والتقويم"
+        : "New Appointment Request — Zaytoon Dental",
+      `${t("name")}: ${data.name}`,
+      `${t("phone")}: ${data.phone}`,
+      `${t("email")}: ${data.email}`,
+      `${t("doctor")}: ${doctorLabel}`,
+      `${t("service")}: ${serviceLabel}`,
+      `${t("date")}: ${data.date}`,
+      `${t("time")}: ${data.time}`,
+      data.notes?.trim() ? `${t("notes")}: ${data.notes.trim()}` : "",
+    ]);
+
     startTransition(async () => {
       const result = await bookAppointment(data);
-      if (result.success) setDone(true);
+      if (result.success) {
+        setWhatsappUrl(waUrl);
+        setDone(true);
+        redirectToWhatsApp(waUrl);
+      }
     });
   });
 
   if (done) {
     return (
-      <div className="rounded-[2rem] border border-gold/30 bg-cream p-10 text-center dark:bg-card">
+      <div className="space-y-5 rounded-[2rem] border border-gold/30 bg-cream p-10 text-center dark:bg-card">
         <p className="font-display text-2xl text-foreground">{t("success")}</p>
+        {whatsappUrl && (
+          <a
+            href={whatsappUrl}
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center justify-center rounded-full bg-[#25D366] px-6 py-3 text-sm font-medium text-white transition hover:opacity-90"
+          >
+            {isAr ? "إرسال عبر واتساب" : "Send on WhatsApp"}
+          </a>
+        )}
       </div>
     );
   }

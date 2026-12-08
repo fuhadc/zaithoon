@@ -4,7 +4,7 @@ import { PageHero } from "@/components/layout/page-hero";
 import { buildMetadata } from "@/lib/seo/metadata";
 import { STATIC_SEO } from "@/lib/seo/pages";
 import { AppointmentForm } from "@/components/forms/appointment-form";
-import { getPageCopy } from "@/lib/content/db";
+import { getPageCopy, getSiteSettings } from "@/lib/content/db";
 import { pickLocale } from "@/lib/content/page-defaults";
 
 export async function generateMetadata({
@@ -23,7 +23,10 @@ export default async function BookPage({
 }) {
   const { locale } = await params;
   setRequestLocale(locale);
-  const copy = await getPageCopy("book");
+  const [copy, settings] = await Promise.all([
+    getPageCopy("book"),
+    getSiteSettings(),
+  ]);
 
   return (
     <>
@@ -32,7 +35,7 @@ export default async function BookPage({
         body={`${locale === "ar" ? STATIC_SEO.book.intro.ar : STATIC_SEO.book.intro.en} ${pickLocale(copy, "book.subtitle", locale)}`.trim()}
       />
       <section className="mx-auto max-w-2xl px-6 py-16 lg:px-8 lg:py-24">
-        <AppointmentForm />
+        <AppointmentForm whatsapp={settings.whatsapp} />
       </section>
     </>
   );
