@@ -15,6 +15,10 @@ export default function middleware(req: NextRequest) {
     return NextResponse.next();
   }
 
+  if (pathname === "/") {
+    return NextResponse.rewrite(new URL("/en", req.url));
+  }
+
   const res = intlMiddleware(req);
   // Use permanent 301 redirects for GET/HEAD locale redirects (e.g. / -> /en)
   // so search engines consolidate / and /en instead of indexing both.

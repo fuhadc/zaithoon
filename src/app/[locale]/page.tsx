@@ -30,7 +30,7 @@ export async function generateMetadata({
     ...buildMetadata({ locale, path: "", seo: STATIC_SEO.home }),
     other: {
       "business-profile-verification":
-        "zs5zB5HtdYGPP4fmrAtwFY-7t1ogWLBOZTjdJ_MHd60",
+        "a5GPmtK2LGJ2u2hM-oKb3q5ALwcM1HFfI42JyAozBX4",
     },
   };
 }
