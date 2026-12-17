@@ -26,7 +26,13 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
-  return buildMetadata({ locale, path: "", seo: STATIC_SEO.home });
+  return {
+    ...buildMetadata({ locale, path: "", seo: STATIC_SEO.home }),
+    other: {
+      "business-profile-verification":
+        "zs5zB5HtdYGPP4fmrAtwFY-7t1ogWLBOZTjdJ_MHd60",
+    },
+  };
 }
 
 const BeforeAfterSection = dynamic(() =>
