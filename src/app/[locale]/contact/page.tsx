@@ -5,6 +5,7 @@ import { buildMetadata } from "@/lib/seo/metadata";
 import { STATIC_SEO } from "@/lib/seo/pages";
 import { ContactForm } from "@/components/forms/contact-form";
 import { LocationSection } from "@/components/sections/location";
+import { CLINIC } from "@/constants/clinic";
 import { getPageCopy, getSiteSettings } from "@/lib/content/db";
 import { pickLocale } from "@/lib/content/page-defaults";
 
@@ -65,7 +66,7 @@ export default async function ContactPage({
                 WhatsApp
               </p>
               <a
-                href={`https://wa.me/${settings.whatsapp}`}
+                href={`https://wa.me/${(settings.whatsapp || CLINIC.whatsapp).replace(/\D/g, "")}`}
                 target="_blank"
                 rel="noreferrer"
                 className="mt-2 block text-lg hover:text-gold"

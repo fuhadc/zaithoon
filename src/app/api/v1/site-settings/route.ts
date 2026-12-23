@@ -12,7 +12,10 @@ const localized = z.object({ en: z.string().min(1), ar: z.string().min(1) });
 const settingsSchema = z.object({
   phone: z.string().min(1),
   phoneDisplay: z.string().min(1),
-  whatsapp: z.string().min(1),
+  whatsapp: z
+    .string()
+    .transform((v) => v.replace(/\D/g, ""))
+    .refine((v) => v.length > 0, "Invalid WhatsApp number"),
   email: z.string().email(),
   address: localized,
   city: localized,

@@ -144,7 +144,7 @@ export default function AdminSettingsPage() {
         <h2 className="font-display text-xl">Contact</h2>
         {(
           [
-            ["phone", "Phone (E.164, e.g. +9715…)"],
+            ["phone", "Phone (E.164, e.g. +9689…)"],
             ["phoneDisplay", "Phone display"],
             ["whatsapp", "WhatsApp number (no +)"],
             ["email", "Email"],

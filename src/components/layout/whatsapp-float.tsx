@@ -2,12 +2,13 @@
 
 import { MessageCircle } from "lucide-react";
 import { useTranslations } from "next-intl";
+import { buildWhatsAppUrl } from "@/lib/whatsapp";
 
 export function WhatsAppFloat({ whatsapp }: { whatsapp: string }) {
   const t = useTranslations("common");
-  const href = `https://wa.me/${whatsapp}?text=${encodeURIComponent(
-    "Hello Zaytoon Dental, I would like to book a consultation."
-  )}`;
+  const href = buildWhatsAppUrl(whatsapp, [
+    "Hello Zaytoon Dental, I would like to book a consultation.",
+  ]);
 
   return (
     <a
