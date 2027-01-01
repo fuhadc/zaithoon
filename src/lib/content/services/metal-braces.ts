@@ -217,7 +217,7 @@ Most metal braces treatments take 12 to 24 months. Simple cases can be quicker, 
 
 **Sport:** wear an orthodontic mouthguard for contact sports.
 
-**If something breaks:** a loose bracket or poking wire isn't usually an emergency. Cover it with wax and call us to arrange a repair.
+**If something breaks:** a loose bracket or poking wire isn't usually an [emergency](/services/emergency-dental-care). Cover it with wax and call us to arrange a repair.
 
 **After braces:** wear your retainers exactly as told. Teeth naturally try to drift back, especially in the first year.
 

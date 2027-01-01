@@ -151,7 +151,7 @@ Orthodontics suits anyone who wants straighter teeth or a more comfortable bite 
 
 - Want to fix crowding, gaps or a bite problem
 - Had braces before and your teeth have moved back
-- Need teeth lined up before other work, like [implants](/services/dental-implants), crowns or [veneers](/services/smile-designing)
+- Need teeth lined up before other work, like [implants](/services/dental-implants), crowns or [veneers](/services/porcelain-veneers)
 - Have jaw discomfort linked to the way your teeth meet
 
 There are a few cases where we'll pause first. Active gum disease, untreated decay or loose teeth need to be sorted before teeth are moved. If that's you, we'll treat those first and start orthodontics once your mouth is ready. Some severe jaw problems in adults also need a combined plan with an oral surgeon, and we'll explain that clearly if it applies to you.`,

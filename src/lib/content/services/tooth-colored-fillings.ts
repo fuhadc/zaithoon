@@ -149,7 +149,7 @@ We'll always tell you which option will last best for that tooth.`,
 
 **Replacing silver (amalgam) fillings:** when needed, we remove the old filling carefully and replace it with composite or an onlay.
 
-**Bonding for cosmetic repairs:** for chips and small shape changes on front teeth, the same composite is used in tooth bonding.
+**Bonding for cosmetic repairs:** for chips and small shape changes on front teeth, the same composite is used in [tooth bonding](/services/tooth-bonding).
 
 We'll explain which option suits each tooth, and the cost of each, before we start.`,
         ar: `**حشوات الكومبوزيت (بلون الأسنان):** خيارنا المعتاد لمعظم حالات التسوس. تبدو طبيعية، وتلتصق بالسن، ويمكن إصلاحها إذا تكسرت.

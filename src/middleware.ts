@@ -15,6 +15,15 @@ export default function middleware(req: NextRequest) {
     return NextResponse.next();
   }
 
+  // One site version: send www to the main address, keeping the path and query.
+  const host = (req.headers.get("host") ?? "").toLowerCase();
+  if (host.startsWith("www.")) {
+    return NextResponse.redirect(
+      `https://${host.slice(4)}${pathname}${req.nextUrl.search}`,
+      308
+    );
+  }
+
   if (pathname === "/") {
     return NextResponse.rewrite(new URL("/en", req.url));
   }

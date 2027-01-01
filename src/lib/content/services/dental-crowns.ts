@@ -65,7 +65,7 @@ At Zaytoon we take the measurements for your crown with our [intraoral 3D scanne
 - **A broken or worn tooth:** from an accident, grinding or years of wear
 - **On top of an implant:** the visible tooth on a [dental implant](/services/dental-implants) is a crown
 - **As part of a bridge:** crowns on the teeth either side hold a [dental bridge](/services/dental-bridges) in place
-- **Cosmetic reasons:** a badly discoloured or misshapen tooth that bonding or veneers can't fix well
+- **Cosmetic reasons:** a badly discoloured or misshapen tooth that [bonding](/services/tooth-bonding) or veneers can't fix well
 
 Signs worth getting checked:
 
@@ -83,7 +83,7 @@ Catching a cracked tooth early often means a crown can save it. Left too long, t
 - **سن مكسورة أو متآكلة:** بسبب حادث أو صرير الأسنان أو سنوات من الاستخدام
 - **فوق الزرعة:** السن الظاهرة فوق [زرعة الأسنان](/services/dental-implants) هي تاج
 - **كجزء من جسر:** التيجان على الأسنان المجاورة تثبّت [الجسر](/services/dental-bridges) في مكانه
-- **لأسباب تجميلية:** سن متغيرة اللون بشدة أو مشوهة لا يعالجها الترميم التجميلي أو القشور جيداً
+- **لأسباب تجميلية:** سن متغيرة اللون بشدة أو مشوهة لا يعالجها [الترميم التجميلي](/services/tooth-bonding) أو القشور جيداً
 
 علامات تستحق الفحص:
 

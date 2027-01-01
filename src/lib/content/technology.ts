@@ -246,7 +246,7 @@ The scan goes straight into our planning software, so it can be used for treatme
 - **Crowns and bridges:** we scan the prepared tooth and your bite so the crown fits closely. See [dental crowns](/services/dental-crowns).
 - **Veneers and smile design:** the scan helps us design your new smile and make a trial version. See [porcelain veneers](/services/porcelain-veneers).
 - **Retainers:** a scan at the end of orthodontic treatment, or for a replacement retainer. See [retainers](/services/retainers).
-- **Night guards and sports guards:** custom guards that fit snugly. See night guards.
+- **Night guards and sports guards:** custom guards that fit snugly. See [night guards](/services/night-guards).
 - **Tracking changes:** comparing scans over time to check wear, gum recession or tooth movement.
 
 For some dentures and complex cases, traditional impressions can still give a better result, and we'll use them where that's true.`,
@@ -256,7 +256,7 @@ For some dentures and complex cases, traditional impressions can still give a be
 - **التيجان والجسور:** نمسح السن المحضّرة وعضتك حتى يلائم التاج السن بدقة. اطلع على [تيجان الأسنان](/services/dental-crowns).
 - **القشور وتصميم الابتسامة:** يساعدنا المسح على تصميم ابتسامتك الجديدة وصنع نسخة تجريبية. اطلع على [قشور البورسلين](/services/porcelain-veneers).
 - **المثبتات:** مسح في نهاية علاج التقويم، أو لصنع مثبّت بديل. اطلع على [المثبتات](/services/retainers).
-- **الواقيات الليلية والرياضية:** واقيات مخصصة تلائم أسنانك بإحكام. اطلع على الواقي الليلي.
+- **الواقيات الليلية والرياضية:** واقيات مخصصة تلائم أسنانك بإحكام. اطلع على [الواقي الليلي](/services/night-guards).
 - **متابعة التغيرات:** مقارنة المسوحات مع الوقت للتحقق من التآكل أو انحسار اللثة أو تحرك الأسنان.
 
 في بعض حالات أطقم الأسنان والحالات المعقدة، ما زالت الطبعات التقليدية تعطي نتيجة أفضل، وسنستخدمها عندما يكون ذلك صحيحاً.`,
@@ -899,8 +899,8 @@ Having this in the clinic gives us more control over how things are made, and me
 - **Surgical guides:** custom templates that fit over your teeth and guide the position and angle of implants during surgery, following the plan made on your 3D scan. See [dental implants](/services/dental-implants).
 - **Models for aligners and retainers:** printed models are used to form clear retainers and, in some cases, aligner trays. See [retainers](/services/retainers).
 - **Night guards and splints:** made to fit your teeth closely. See [night guards](/services/night-guards).
-- **Temporary crowns and bridges:** to protect prepared teeth while the final work is being made. See dental crowns.
-- **Trial smiles and mock-ups:** printed models of your planned smile, used to create a temporary version you can try in your mouth. See digital smile design.
+- **Temporary crowns and bridges:** to protect prepared teeth while the final work is being made. See [dental crowns](/services/dental-crowns).
+- **Trial smiles and mock-ups:** printed models of your planned smile, used to create a temporary version you can try in your mouth. See [digital smile design](/technology/digital-smile-design).
 - **Custom trays:** for take-home teeth whitening and other treatments.
 
 Some final restorations, such as certain porcelain crowns and veneers, may be made by a specialist dental lab. We'll tell you where your work is being made.`,
@@ -910,8 +910,8 @@ Some final restorations, such as certain porcelain crowns and veneers, may be ma
 - **الأدلة الجراحية:** قوالب مخصصة تُركّب فوق أسنانك وتوجّه موضع الزرعات وزاويتها أثناء الجراحة، وفق الخطة المرسومة على تصويرك ثلاثي الأبعاد. اطلع على [زراعة الأسنان](/services/dental-implants).
 - **نماذج للتقويم الشفاف والمثبتات:** تُستخدم النماذج المطبوعة لتشكيل المثبتات الشفافة، وفي بعض الحالات قوالب التقويم الشفاف. اطلع على [المثبتات](/services/retainers).
 - **الواقيات الليلية والجبائر:** تُصنع لتلائم أسنانك بدقة. اطلع على [الواقي الليلي](/services/night-guards).
-- **التيجان والجسور المؤقتة:** لحماية الأسنان المحضّرة أثناء صنع العمل النهائي. اطلع على تيجان الأسنان.
-- **الابتسامات التجريبية والنماذج:** نماذج مطبوعة لابتسامتك المخطط لها، تُستخدم لصنع نسخة مؤقتة تجربها في فمك. اطلع على تصميم الابتسامة الرقمي.
+- **التيجان والجسور المؤقتة:** لحماية الأسنان المحضّرة أثناء صنع العمل النهائي. اطلع على [تيجان الأسنان](/services/dental-crowns).
+- **الابتسامات التجريبية والنماذج:** نماذج مطبوعة لابتسامتك المخطط لها، تُستخدم لصنع نسخة مؤقتة تجربها في فمك. اطلع على [تصميم الابتسامة الرقمي](/technology/digital-smile-design).
 - **القوالب المخصصة:** لـتبييض الأسنان في المنزل وعلاجات أخرى.
 
 قد يصنع مختبر أسنان متخصص بعض الترميمات النهائية، مثل بعض تيجان البورسلين والقشور. وسنخبرك أين يُصنع عملك.`,
@@ -950,8 +950,8 @@ It also helps planning. For implant surgery, printing a guide from the 3D plan m
           en: `Most patients benefit from in-house printing at some point, often without noticing. Some examples:
 
 - **Implant patients:** a printed surgical guide helps place implants according to the 3D plan.
-- **Orthodontic patients:** retainers and models made from scans, with replacements easier to arrange. See orthodontics.
-- **Smile design patients:** a printed model helps create the trial smile you wear before committing. See smile designing.
+- **Orthodontic patients:** retainers and models made from scans, with replacements easier to arrange. See [orthodontics](/services/orthodontics).
+- **Smile design patients:** a printed model helps create the trial smile you wear before committing. See [smile designing](/services/smile-designing).
 - **Crown and bridge patients:** temporary crowns made from your scan protect your teeth while the final work is made.
 - **People who grind:** night guards made to fit closely.
 - **Children:** some appliances for early orthodontic treatment can start from printed models, which saves young patients from impression trays.
@@ -960,8 +960,8 @@ If you've lost a retainer or guard and we have your scan on file, getting a new 
           ar: `يستفيد معظم المرضى من الطباعة داخل العيادة في مرحلة ما، وغالباً دون أن يلاحظوا. ومن الأمثلة:
 
 - **مرضى الزراعة:** يساعد الدليل الجراحي المطبوع على وضع الزرعات وفق الخطة ثلاثية الأبعاد.
-- **مرضى التقويم:** مثبتات ونماذج تُصنع من المسوحات، مع سهولة أكبر في ترتيب البدائل. اطلع على تقويم الأسنان.
-- **مرضى تصميم الابتسامة:** يساعد النموذج المطبوع في صنع الابتسامة التجريبية التي ترتديها قبل الالتزام. اطلع على تصميم الابتسامة.
+- **مرضى التقويم:** مثبتات ونماذج تُصنع من المسوحات، مع سهولة أكبر في ترتيب البدائل. اطلع على [تقويم الأسنان](/services/orthodontics).
+- **مرضى تصميم الابتسامة:** يساعد النموذج المطبوع في صنع الابتسامة التجريبية التي ترتديها قبل الالتزام. اطلع على [تصميم الابتسامة](/services/smile-designing).
 - **مرضى التيجان والجسور:** تحمي التيجان المؤقتة المصنوعة من مسحك أسنانك أثناء صنع العمل النهائي.
 - **من يصرون على أسنانهم:** واقيات ليلية تُصنع لتلائم أسنانهم بدقة.
 - **الأطفال:** يمكن أن تبدأ بعض أجهزة علاج التقويم المبكر من نماذج مطبوعة، مما يجنب المرضى الصغار قوالب الطبعات.

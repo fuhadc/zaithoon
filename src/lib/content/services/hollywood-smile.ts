@@ -137,7 +137,7 @@ We'll be honest if we think a full makeover isn't the right fit, or if a gentler
 
 **Porcelain veneers:** thin ceramic shells bonded to the front of each tooth. The most common choice when the teeth underneath are reasonably healthy. They need the least tooth preparation of the permanent options.
 
-**Crowns:** full caps used on teeth that are heavily filled, cracked or have had root canal treatment. A smile can mix veneers and crowns, matched to the same shade so they look like one set. See dental crowns.
+**Crowns:** full caps used on teeth that are heavily filled, cracked or have had root canal treatment. A smile can mix veneers and crowns, matched to the same shade so they look like one set. See [dental crowns](/services/dental-crowns).
 
 **Upper only, or both arches:** many people only treat the upper teeth, since those show most. Others include the lower front teeth so the two match.
 
@@ -152,7 +152,7 @@ We'll explain the options that suit your mouth and give you an itemised price fo
 
 **قشور البورسلين:** طبقات خزفية رقيقة تُلصق على واجهة كل سن. الخيار الأكثر شيوعاً عندما تكون الأسنان تحتها سليمة بشكل معقول، وتحتاج إلى أقل قدر من تحضير الأسنان بين الخيارات الدائمة.
 
-**التيجان:** أغطية كاملة تُستخدم على الأسنان الكثيرة الحشوات أو المشروخة أو التي عولج عصبها. يمكن أن تجمع الابتسامة بين القشور والتيجان بلون واحد حتى تبدو كمجموعة واحدة. اطلع على تيجان الأسنان.
+**التيجان:** أغطية كاملة تُستخدم على الأسنان الكثيرة الحشوات أو المشروخة أو التي عولج عصبها. يمكن أن تجمع الابتسامة بين القشور والتيجان بلون واحد حتى تبدو كمجموعة واحدة. اطلع على [تيجان الأسنان](/services/dental-crowns).
 
 **الفك العلوي فقط أو الفكان معاً:** يكتفي كثيرون بعلاج الأسنان العلوية لأنها الأكثر ظهوراً، بينما يضيف آخرون الأسنان الأمامية السفلية حتى تتطابق مع العلوية.
 

@@ -164,7 +164,7 @@ Whatever your age, you don't have to live with it. Most sensitivity can be eased
 
 **Desensitising treatments:** special liquids or gels applied to sensitive areas to seal the dentine.
 
-**Bonding over exposed roots:** tooth-coloured composite can cover worn areas or exposed root surfaces. See tooth bonding.
+**Bonding over exposed roots:** tooth-coloured composite can cover worn areas or exposed root surfaces. See [tooth bonding](/services/tooth-bonding).
 
 **Fillings or crowns:** if decay, a leaking filling or a crack is the cause, we fix the tooth itself with a tooth-colored filling or a crown.
 
@@ -183,7 +183,7 @@ We'll start with the simplest option that should work, and step up only if neede
 
 **علاجات إزالة الحساسية:** سوائل أو أجلاء خاصة توضع على المناطق الحساسة لإغلاق العاج.
 
-**ترميم الجذور المكشوفة:** يمكن لمادة الكومبوزيت بلون الأسنان أن تغطي المناطق المتآكلة أو أسطح الجذور المكشوفة. اطلع على الترميم التجميلي.
+**ترميم الجذور المكشوفة:** يمكن لمادة الكومبوزيت بلون الأسنان أن تغطي المناطق المتآكلة أو أسطح الجذور المكشوفة. اطلع على [الترميم التجميلي](/services/tooth-bonding).
 
 **الحشوات أو التيجان:** إذا كان السبب تسوساً أو حشوة متسربة أو شرخاً، فنعالج السن نفسها بـحشوة بلون الأسنان أو تاج.
 

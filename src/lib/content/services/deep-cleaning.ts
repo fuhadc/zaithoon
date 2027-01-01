@@ -209,7 +209,7 @@ Each session usually takes about 45 to 90 minutes. The gums keep healing for a f
 
 - **Numbness:** wears off in a few hours. Avoid hot drinks and chewing until it does, so you don't bite your cheek.
 - **Tenderness:** your gums may feel sore for a few days. Regular pain relief helps.
-- **Sensitivity:** teeth may be sensitive to cold for a while, as the cleaned roots are more exposed. A sensitivity toothpaste can help. See tooth sensitivity treatment.
+- **Sensitivity:** teeth may be sensitive to cold for a while, as the cleaned roots are more exposed. A sensitivity toothpaste can help. See [tooth sensitivity treatment](/services/tooth-sensitivity-treatment).
 - **Gum changes:** as the swelling goes down, the gums may tighten and shrink back slightly. Teeth can look a little longer, and gaps between them may be more noticeable. This is a sign the inflammation is settling.
 - **Light bleeding:** for a day or two is normal.
 
@@ -227,7 +227,7 @@ Told you need a deep clean, or worried about your gums? Book a gum assessment an
 
 - **التخدير:** يزول خلال بضع ساعات. تجنب المشروبات الساخنة والمضغ حتى يزول، حتى لا تعض خدك.
 - **الألم الخفيف:** قد تشعر بألم في لثتك لبضعة أيام، وتساعد المسكنات العادية.
-- **الحساسية:** قد تكون الأسنان حساسة للبارد لفترة، لأن الجذور المنظفة تصبح أكثر انكشافاً. وقد يساعد معجون الأسنان الحساسة. اطلع على علاج حساسية الأسنان.
+- **الحساسية:** قد تكون الأسنان حساسة للبارد لفترة، لأن الجذور المنظفة تصبح أكثر انكشافاً. وقد يساعد معجون الأسنان الحساسة. اطلع على [علاج حساسية الأسنان](/services/tooth-sensitivity-treatment).
 - **تغيرات اللثة:** مع زوال الانتفاخ، قد تشتد اللثة وتنكمش قليلاً. وقد تبدو الأسنان أطول بعض الشيء، والفراغات بينها أوضح. وهذه علامة على أن الالتهاب بدأ يهدأ.
 - **نزيف خفيف:** ليوم أو يومين أمر طبيعي.
 

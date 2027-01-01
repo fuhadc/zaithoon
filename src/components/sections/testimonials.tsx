@@ -76,8 +76,6 @@ export function TestimonialsSection({
 
   const safeIndex = activeIndex % items.length;
   const current = items[safeIndex];
-  const avg =
-    items.reduce((sum, item) => sum + (item.rating || 5), 0) / items.length;
   const quote = tl(current.quote, locale).trim();
   const role = tl(current.role, locale).trim();
   const initial = (current.name.trim()[0] || "Z").toUpperCase();
@@ -112,10 +110,10 @@ export function TestimonialsSection({
               </span>
             </div>
             <div className="mt-1.5 flex items-center justify-center gap-2.5 sm:justify-start">
-              <span className="text-xl font-bold tabular-nums text-foreground">
-                {avg.toFixed(1)}
+              {/* No average here: these are hand-picked reviews, not the clinic's Google rating. */}
+              <span className="text-sm text-muted">
+                {isAr ? "من مراجعات مرضانا على جوجل" : "From our patients on Google"}
               </span>
-              <StarRow rating={avg} />
             </div>
           </div>
 
