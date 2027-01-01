@@ -37,7 +37,7 @@ export default async function AboutPage({
         <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem]">
           <Image
             src="/images/clinic/interior-1.jpg"
-            alt={locale === "ar" ? "داخل مركز زيتون لطب الأسنان والتقويم في العامرات، مسقط" : "Inside Zaytoon Dental & Orthodontic Center in Al Amerat, Muscat"}
+            alt={locale === "ar" ? "داخل مركز زيتون لطب الأسنان والتقويم في العامرات، مسقط" : "Inside Zaytoon Dental Clinic And Orthodontic Center in Al Amerat, Muscat"}
             fill
             className="object-cover"
             sizes="(max-width: 1024px) 100vw, 50vw"

@@ -69,7 +69,7 @@ At Zaytoon, our dentists take the time to explain what they see. You'll leave kn
 
 Tell us if you've noticed:
 
-- Pain or sensitivity to hot, cold or sweet
+- Pain or [sensitivity](/services/tooth-sensitivity-treatment) to hot, cold or sweet
 - Bleeding gums when brushing
 - Bad breath or a bad taste that doesn't go away
 - A sore, lump or patch in your mouth that hasn't healed in two weeks

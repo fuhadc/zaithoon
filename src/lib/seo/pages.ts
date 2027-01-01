@@ -2,7 +2,9 @@
  * Hand-written SEO copy for every public page: <title>, meta description,
  * H1 and the opening line under the H1, in English and Arabic.
  *
- * Titles follow: "Best [Service] in Al Amerat, Muscat: [sub-services] | Zaytoon Dental"
+ * The homepage owns "dental clinic" and /doctors owns "dentist". Other static pages and
+ * blog guides use their own words, so they don't compete with those pages.
+ * Service titles follow: "Best [Service] in Al Amerat, Muscat: [sub-services] | Zaytoon Dental"
  * Arabic titles: "أفضل [الخدمة] في العامرات، مسقط | مركز زيتون لطب الأسنان والتقويم"
  * H1: "[Service] in Al Amerat, Muscat" / "[الخدمة] في العامرات، مسقط"
  *
@@ -38,16 +40,16 @@ export const STATIC_SEO: Record<
 > = {
   home: {
     title: {
-      en: "Best Dentist & Orthodontist in Al Amerat, Muscat: Braces, Clear Aligners, Implants & Smile Design | Zaytoon Dental",
+      en: "Best Dental Clinic & Orthodontics in Al Amerat, Muscat: Braces, Clear Aligners, Implants & Smile Design | Zaytoon Dental",
       ar: `أفضل عيادة أسنان وتقويم في العامرات، مسقط | ${AR_BRAND}`,
     },
     description: {
-      en: "Braces, clear aligners, implants and smile design in Al Amerat, Muscat. Zaytoon Dental plans every case with 3D scans. Book your consultation today.",
+      en: "Dental clinic in Al Amerat, Muscat for braces, clear aligners, implants and smile design. Every case is planned with 3D scans. Book your visit today.",
       ar: "تقويم الأسنان والتقويم الشفاف والزراعة وتصميم الابتسامة في العامرات، مسقط. نخطط لكل حالة بالتصوير ثلاثي الأبعاد في مركز زيتون. احجز استشارتك اليوم.",
     },
     h1: {
-      en: "Dental and Orthodontic Care in Al Amerat, Muscat",
-      ar: "رعاية الأسنان والتقويم في العامرات، مسقط",
+      en: "Dental Clinic & Orthodontics in Al Amerat, Muscat",
+      ar: "عيادة أسنان وتقويم في العامرات، مسقط",
     },
     intro: {
       en: "Braces, implants and smile design in Al Amerat, Muscat. We put the plan and the price on the table before we touch a thing.",
@@ -56,16 +58,16 @@ export const STATIC_SEO: Record<
   },
   about: {
     title: {
-      en: "Best Dental Clinic in Al Amerat, Muscat: Our Team, Clinic & Approach | Zaytoon Dental",
-      ar: arTitle("عيادة أسنان"),
+      en: "About Zaytoon Dental Clinic And Orthodontic Center in Al Amerat, Muscat: Our Team, Clinic & Approach",
+      ar: `من نحن: أطباؤنا وعيادتنا في العامرات، مسقط | ${AR_BRAND}`,
     },
     description: {
-      en: "Meet Zaytoon Dental & Orthodontic Center in Al Amerat, Muscat: our dentists, our orthodontist and how we plan care. Visit us on Al Ghubra Road.",
+      en: "Meet Zaytoon Dental Clinic And Orthodontic Center in Al Amerat, Muscat: our dentists, our orthodontist and how we plan care. Visit us on Al Ghubra Road.",
       ar: "تعرّف على مركز زيتون لطب الأسنان والتقويم في العامرات، مسقط: أطباؤنا وأخصائي التقويم لدينا وطريقتنا في التخطيط للعلاج. زورونا على طريق العامرات الغبرة.",
     },
     h1: { en: "About Our Dental Clinic in Al Amerat, Muscat", ar: "عن عيادتنا في العامرات، مسقط" },
     intro: {
-      en: "Zaytoon Dental & Orthodontic Center is a dental and orthodontic clinic on Al Amerat - Al Ghubra Road in Muscat, caring for children, teens and adults.",
+      en: "Zaytoon Dental Clinic And Orthodontic Center is a dental and orthodontic clinic on Al Amerat - Al Ghubra Road in Muscat, caring for children, teens and adults.",
       ar: "مركز زيتون لطب الأسنان والتقويم عيادة أسنان وتقويم على طريق العامرات الغبرة في مسقط، نرعى الأطفال والمراهقين والبالغين.",
     },
   },
@@ -101,7 +103,7 @@ export const STATIC_SEO: Record<
   },
   doctors: {
     title: {
-      en: "Best Dentists & Orthodontist in Al Amerat, Muscat: Meet Our Team | Zaytoon Dental",
+      en: "Best Dentist in Al Amerat, Muscat: Meet Our Dentists & Orthodontist | Zaytoon Dental",
       ar: arTitle("أطباء أسنان وأخصائي تقويم"),
     },
     description: {
@@ -116,8 +118,8 @@ export const STATIC_SEO: Record<
   },
   gallery: {
     title: {
-      en: "Best Dental Clinic in Al Amerat, Muscat: Clinic Photos & Smile Results | Zaytoon Dental",
-      ar: arTitle("عيادة أسنان"),
+      en: "Zaytoon Dental Gallery in Al Amerat, Muscat: Clinic Photos & Smile Results",
+      ar: `صور العيادة ونتائج الابتسامة في العامرات، مسقط | ${AR_BRAND}`,
     },
     description: {
       en: "Look inside Zaytoon Dental in Al Amerat, Muscat: our treatment rooms, our equipment and real patient results. Like what you see? Book a consultation.",
@@ -146,8 +148,8 @@ export const STATIC_SEO: Record<
   },
   contact: {
     title: {
-      en: "Best Dental Clinic in Al Amerat, Muscat: Address, Phone, Hours & Map | Zaytoon Dental",
-      ar: arTitle("عيادة أسنان"),
+      en: "Contact Zaytoon Dental in Al Amerat, Muscat: Address, Phone, Hours & Map",
+      ar: `تواصل معنا في العامرات، مسقط: العنوان والهاتف وساعات العمل | ${AR_BRAND}`,
     },
     description: {
       en: "Find Zaytoon Dental on Al Amerat - Al Ghubra Road, Muscat. Call +968 9280 0161. Open Sat to Thu, 9:00 to 13:00 and 16:30 to 21:00. Friday closed.",
@@ -155,14 +157,14 @@ export const STATIC_SEO: Record<
     },
     h1: { en: "Contact Our Clinic in Al Amerat, Muscat", ar: "تواصل مع عيادتنا في العامرات، مسقط" },
     intro: {
-      en: "Call, message or visit Zaytoon Dental & Orthodontic Center on Al Amerat - Al Ghubra Road, Muscat.",
+      en: "Call, message or visit Zaytoon Dental Clinic And Orthodontic Center on Al Amerat - Al Ghubra Road, Muscat.",
       ar: "اتصل بمركز زيتون لطب الأسنان والتقويم أو راسله أو زره على طريق العامرات الغبرة، مسقط.",
     },
   },
   book: {
     title: {
-      en: "Best Dental Clinic in Al Amerat, Muscat: Book a Check-up, Braces or Implant Consultation | Zaytoon Dental",
-      ar: arTitle("عيادة أسنان"),
+      en: "Book a Dental Appointment in Al Amerat, Muscat: Check-up, Braces or Implant Consultation | Zaytoon Dental",
+      ar: `احجز موعد أسنان في العامرات، مسقط: فحص أو تقويم أو زراعة | ${AR_BRAND}`,
     },
     description: {
       en: "Book a dental or orthodontic visit at Zaytoon in Al Amerat, Muscat. Pick your treatment and time online, or call +968 9280 0161 and we'll confirm.",
@@ -222,7 +224,7 @@ export const SERVICE_SEO: Record<string, PageSeo> = {
   "dental-implants": service({
     name: { en: "Dental Implants", ar: "زراعة الأسنان" },
     subs: "",
-    titleEn: "Best Dental Implants in Al Amerat, Muscat | Zaytoon Dental & Orthodontic Center",
+    titleEn: "Best Dental Implants in Al Amerat, Muscat | Zaytoon Dental Clinic And Orthodontic Center",
     description: {
       en: "Replace missing teeth with dental implants in Al Amerat, Muscat. Every implant at Zaytoon is planned on a 3D CBCT scan first. Book your implant consultation.",
       ar: "عوّض أسنانك المفقودة بزراعة الأسنان في العامرات، مسقط. نخطط لكل زرعة في مركز زيتون على تصوير CBCT ثلاثي الأبعاد أولاً. احجز استشارة الزراعة.",
@@ -681,7 +683,7 @@ export const DOCTOR_SEO: Record<string, PageSeo> = {
       ar: "د. نشاد ميثار، أخصائي التقويم في العامرات، مسقط",
     },
     intro: {
-      en: "Dr. Nishad Methar is the orthodontist at Zaytoon Dental & Orthodontic Center in Al Amerat, Muscat.",
+      en: "Dr. Nishad Methar is the orthodontist at Zaytoon Dental Clinic And Orthodontic Center in Al Amerat, Muscat.",
       ar: "د. نشاد ميثار أخصائي التقويم في مركز زيتون لطب الأسنان والتقويم في العامرات، مسقط.",
     },
   },
@@ -691,7 +693,7 @@ export const DOCTOR_SEO: Record<string, PageSeo> = {
       ar: `أفضل طبيب أسنان عام في العامرات، مسقط: د. أمل راج | ${AR_BRAND}`,
     },
     description: {
-      en: "Dr. Amal Raj A (BDS) is a general dentist at Zaytoon Dental & Orthodontic Center in Al Amerat, Muscat. Book a check-up or treatment with our team.",
+      en: "Dr. Amal Raj A (BDS) is a general dentist at Zaytoon Dental Clinic And Orthodontic Center in Al Amerat, Muscat. Book a check-up or treatment with our team.",
       ar: "د. أمل راج (بكالوريوس طب الأسنان) طبيب أسنان عام في مركز زيتون لطب الأسنان والتقويم في العامرات، مسقط. احجز فحصاً أو علاجاً مع فريقنا.",
     },
     h1: {
@@ -699,7 +701,7 @@ export const DOCTOR_SEO: Record<string, PageSeo> = {
       ar: "د. أمل راج، طبيب أسنان عام في العامرات، مسقط",
     },
     intro: {
-      en: "Dr. Amal Raj A is a general dentist (BDS) at Zaytoon Dental & Orthodontic Center in Al Amerat, Muscat.",
+      en: "Dr. Amal Raj A is a general dentist (BDS) at Zaytoon Dental Clinic And Orthodontic Center in Al Amerat, Muscat.",
       ar: "د. أمل راج طبيب أسنان عام (بكالوريوس طب الأسنان) في مركز زيتون لطب الأسنان والتقويم في العامرات، مسقط.",
     },
   },
@@ -709,7 +711,7 @@ export const DOCTOR_SEO: Record<string, PageSeo> = {
       ar: `أفضل طبيب أسنان عام في العامرات، مسقط: أشيل م. مويثو | ${AR_BRAND}`,
     },
     description: {
-      en: "Ashil M Moithu is a general dentist at Zaytoon Dental & Orthodontic Center in Al Amerat, Muscat. Book a check-up or treatment with our team today.",
+      en: "Ashil M Moithu is a general dentist at Zaytoon Dental Clinic And Orthodontic Center in Al Amerat, Muscat. Book a check-up or treatment with our team today.",
       ar: "أشيل م. مويثو طبيب أسنان عام في مركز زيتون لطب الأسنان والتقويم في العامرات، مسقط. احجز فحصاً أو علاجاً مع فريقنا اليوم.",
     },
     h1: {
@@ -717,7 +719,7 @@ export const DOCTOR_SEO: Record<string, PageSeo> = {
       ar: "أشيل م. مويثو، طبيب أسنان عام في العامرات، مسقط",
     },
     intro: {
-      en: "Ashil M Moithu is a general dentist at Zaytoon Dental & Orthodontic Center in Al Amerat, Muscat.",
+      en: "Ashil M Moithu is a general dentist at Zaytoon Dental Clinic And Orthodontic Center in Al Amerat, Muscat.",
       ar: "أشيل م. مويثو طبيب أسنان عام في مركز زيتون لطب الأسنان والتقويم في العامرات، مسقط.",
     },
   },
@@ -730,8 +732,8 @@ export const DOCTOR_SEO: Record<string, PageSeo> = {
 export const BLOG_SEO: Record<string, PageSeo> = {
   "invisible-orthodontics-guide": {
     title: {
-      en: "Best Clear Aligners in Al Amerat, Muscat: A Guide to Invisible Orthodontics | Zaytoon Dental",
-      ar: arTitle("التقويم الشفاف"),
+      en: "Clear Aligners Guide: How They Work, Who They Suit & How Long They Take | Zaytoon Dental, Muscat",
+      ar: `دليل التقويم الشفاف: كيف يعمل ولمن يناسب وكم يستغرق | ${AR_BRAND}`,
     },
     description: {
       en: "How clear aligners work, who they suit and how long they take, from the orthodontic team at Zaytoon Dental in Al Amerat, Muscat. Read the full guide.",
@@ -748,8 +750,8 @@ export const BLOG_SEO: Record<string, PageSeo> = {
   },
   "dental-implants-explained": {
     title: {
-      en: "Best Dental Implants in Al Amerat, Muscat: Implants Explained, Step by Step | Zaytoon Dental",
-      ar: arTitle("زراعة الأسنان"),
+      en: "Dental Implants Guide: What They Are, Who They Suit & Each Step Explained | Zaytoon Dental, Muscat",
+      ar: `دليل زراعة الأسنان: ما هي ولمن تناسب وخطوات العلاج | ${AR_BRAND}`,
     },
     description: {
       en: "What a dental implant is, who it suits and what each step involves, explained by the team at Zaytoon Dental in Al Amerat, Muscat. Read it before you decide.",
@@ -766,8 +768,8 @@ export const BLOG_SEO: Record<string, PageSeo> = {
   },
   "designing-a-natural-smile": {
     title: {
-      en: "Best Smile Design in Al Amerat, Muscat: How We Keep a New Smile Natural | Zaytoon Dental",
-      ar: arTitle("تصميم الابتسامة"),
+      en: "Smile Design Guide: How We Keep a New Smile Looking Natural | Zaytoon Dental, Muscat",
+      ar: `دليل تصميم الابتسامة: كيف نحافظ على مظهر طبيعي | ${AR_BRAND}`,
     },
     description: {
       en: "How we design a new smile that still looks like you, with veneers, whitening or bonding, at Zaytoon Dental in Al Amerat, Muscat. Read the guide here.",
@@ -793,6 +795,6 @@ export const BLOG_SERVICE: Record<string, string> = {
 
 /** Homepage hero H1, split over two lines (second line shown in gold). Same words as STATIC_SEO.home.h1. */
 export const HOME_HERO_H1: { en: [string, string]; ar: [string, string] } = {
-  en: ["Dental and Orthodontic Care", "in Al Amerat, Muscat"],
-  ar: ["رعاية الأسنان والتقويم", "في العامرات، مسقط"],
+  en: ["Dental Clinic & Orthodontics", "in Al Amerat, Muscat"],
+  ar: ["عيادة أسنان وتقويم", "في العامرات، مسقط"],
 };

@@ -139,7 +139,7 @@ We'll compare a bridge with an implant and a denture for your case, and explain 
         ar: "أنواع الجسور",
       },
       body: {
-        en: `**Traditional bridge:** crowns on the teeth either side hold the false tooth in between. The most common type, and very strong. See dental crowns.
+        en: `**Traditional bridge:** crowns on the teeth either side hold the false tooth in between. The most common type, and very strong. See [dental crowns](/services/dental-crowns).
 
 **Cantilever bridge:** the false tooth is supported by a crown on one side only. Used in specific situations, usually toward the front of the mouth where chewing forces are lower.
 
@@ -150,7 +150,7 @@ We'll compare a bridge with an implant and a denture for your case, and explain 
 **Materials:** bridges are usually made from zirconia or porcelain, chosen for strength at the back and a natural look at the front. Metal-ceramic is also an option in some cases.
 
 We'll recommend the type that fits the size of your gap, the health of the teeth beside it, and what matters most to you.`,
-        ar: `**الجسر التقليدي:** تيجان على الأسنان المجاورة من الجهتين تحمل السن الصناعية بينها. النوع الأكثر شيوعاً، وقوي جداً. اطلع على تيجان الأسنان.
+        ar: `**الجسر التقليدي:** تيجان على الأسنان المجاورة من الجهتين تحمل السن الصناعية بينها. النوع الأكثر شيوعاً، وقوي جداً. اطلع على [تيجان الأسنان](/services/dental-crowns).
 
 **الجسر المعلّق:** تُحمل السن الصناعية بتاج من جهة واحدة فقط. يُستخدم في حالات محددة، عادةً في مقدمة الفم حيث تكون قوة المضغ أقل.
 

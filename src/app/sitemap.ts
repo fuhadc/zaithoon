@@ -20,7 +20,8 @@ function entries(
   const base = CLINIC.url;
   return LOCALES.map((locale) => ({
     url: `${base}/${locale}${path}`,
-    lastModified: opts.lastModified ?? new Date(),
+    // Only set when we know the real date. Stamping "now" on every page makes Google ignore it.
+    lastModified: opts.lastModified,
     changeFrequency: opts.changeFrequency,
     priority: opts.priority,
     alternates: {

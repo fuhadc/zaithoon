@@ -20,7 +20,7 @@ function techSeo(tech: { slug: string; name: { en: string; ar: string } }): Page
       ar: `أفضل ${ar} في العامرات، مسقط | مركز زيتون لطب الأسنان والتقويم`,
     },
     description: {
-      en: `${en} at Zaytoon Dental & Orthodontic Center in Al Amerat, Muscat. See how it helps your treatment, then book a consultation.`,
+      en: `${en} at Zaytoon Dental Clinic And Orthodontic Center in Al Amerat, Muscat. See how it helps your treatment, then book a consultation.`,
       ar: `${ar} في مركز زيتون لطب الأسنان والتقويم في العامرات، مسقط. تعرّف كيف يساعد علاجك، ثم احجز استشارتك.`,
     },
     h1: { en: `${en} in Al Amerat, Muscat`, ar: `${ar} في العامرات، مسقط` },

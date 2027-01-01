@@ -219,7 +219,7 @@ A few habits make treatment go smoothly:
 - **Brush before putting them back in.** Food trapped under a tray sits against your teeth for hours.
 - **Clean the trays gently** with a soft brush and cool water. Hot water can warp them.
 - **Always use the case.** Most lost aligners are wrapped in a napkin and thrown away by accident.
-- **Wear your retainer afterwards.** Teeth tend to drift back, especially in the first year, so retainers protect the result you've worked for. See retainers for how they work.
+- **Wear your retainer afterwards.** Teeth tend to drift back, especially in the first year, so retainers protect the result you've worked for. See [retainers](/services/retainers) for how they work.
 
 Patients choose Zaytoon for aligners because their treatment is planned by an orthodontist, Dr. Nishad Methar, rather than a remote lab. You see us in person through every stage, and if something isn't going to plan, we catch it early.
 
@@ -232,7 +232,7 @@ Thinking about straightening your teeth? Book a consultation and we'll show you 
 - **نظّف أسنانك قبل إعادتها.** الطعام العالق تحت القالب يبقى على أسنانك لساعات.
 - **نظّف القوالب بلطف** بفرشاة ناعمة وماء بارد، فالماء الساخن قد يشوهها.
 - **استخدم العلبة دائماً.** معظم القوالب المفقودة لُفّت في منديل ورُميت بالخطأ.
-- **ارتدِ المثبّت بعد العلاج.** تميل الأسنان إلى العودة، خاصة في السنة الأولى، والمثبتات تحمي النتيجة التي تعبت من أجلها. اطلع على المثبتات لمعرفة طريقة عملها.
+- **ارتدِ المثبّت بعد العلاج.** تميل الأسنان إلى العودة، خاصة في السنة الأولى، والمثبتات تحمي النتيجة التي تعبت من أجلها. اطلع على [المثبتات](/services/retainers) لمعرفة طريقة عملها.
 
 يختار المرضى زيتون للتقويم الشفاف لأن علاجهم يخطط له أخصائي تقويم، د. نشاد ميثار، وليس مختبراً عن بعد. نراك شخصياً في كل مرحلة، وإذا لم يسر شيء وفق الخطة فإننا نكتشفه مبكراً.
 

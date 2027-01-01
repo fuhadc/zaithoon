@@ -71,7 +71,7 @@ const WALL: WallImage[][] = [
       src: "/images/hero-wall/reception.jpg",
       position: "50% 45%",
       alt: {
-        en: "Reception desk at Zaytoon Dental & Orthodontic Center, Al Amerat",
+        en: "Reception desk at Zaytoon Dental Clinic And Orthodontic Center, Al Amerat",
         ar: "مكتب الاستقبال في مركز زيتون لطب الأسنان والتقويم، العامرات",
       },
     },

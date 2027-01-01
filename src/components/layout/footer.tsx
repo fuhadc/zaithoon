@@ -3,6 +3,7 @@ import { Link } from "@/i18n/navigation";
 import { NAV_LINKS } from "@/constants/clinic";
 import { getPageCopy, getSiteSettings } from "@/lib/content/db";
 import { pickLocale } from "@/lib/content/page-defaults";
+import { LazyMapEmbed } from "@/components/layout/lazy-map";
 import { Logo } from "@/components/layout/logo";
 
 export async function Footer() {
@@ -67,6 +68,9 @@ export async function Footer() {
             </li>
             <li className="max-w-xs leading-relaxed">{address}</li>
           </ul>
+          <div className="mt-5 max-w-sm overflow-hidden rounded-xl border border-border">
+            <LazyMapEmbed mapEmbedUrl={settings.mapEmbedUrl} className="h-44" />
+          </div>
           <div className="mt-6 flex gap-5 text-[11px] tracking-[0.14em] uppercase text-muted">
             <a
               href={settings.social.instagram}
@@ -89,7 +93,7 @@ export async function Footer() {
       </div>
 
       <div className="border-t border-border/70 px-6 py-6 text-center text-xs text-muted lg:px-8">
-        © {year} Zaytoon Dental & Orthodontic Center.{" "}
+        © {year} Zaytoon Dental Clinic And Orthodontic Center.{" "}
         {pickLocale(copy, "footer.rights", locale)}
       </div>
     </footer>

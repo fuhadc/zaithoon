@@ -155,7 +155,7 @@ None of these rules you out for good. They just need sorting first, and we'll bu
 
 **Gum contouring:** reshaping the gum line so teeth look more even, or to reduce a gummy smile. See [gum contouring](/services/gum-contouring).
 
-**Clear aligners:** lining teeth up first can mean less tooth needs to be removed for veneers, or none at all. See clear aligners.
+**Clear aligners:** lining teeth up first can mean less tooth needs to be removed for veneers, or none at all. See [clear aligners](/services/clear-aligners).
 
 **Crowns:** for teeth that are heavily filled or weak, a crown can protect the tooth and improve how it looks.
 
@@ -170,7 +170,7 @@ We'll explain which mix suits you, what each part costs, and the trade-offs, so 
 
 **تشكيل اللثة:** إعادة تشكيل خط اللثة لتبدو الأسنان متناسقة أكثر، أو لتقليل الابتسامة اللثوية. اطلع على [تشكيل اللثة](/services/gum-contouring).
 
-**التقويم الشفاف:** ترتيب الأسنان أولاً قد يعني الحاجة إلى إزالة جزء أقل من السن للقشور، أو عدم الحاجة إلى ذلك أصلاً. اطلع على التقويم الشفاف.
+**التقويم الشفاف:** ترتيب الأسنان أولاً قد يعني الحاجة إلى إزالة جزء أقل من السن للقشور، أو عدم الحاجة إلى ذلك أصلاً. اطلع على [التقويم الشفاف](/services/clear-aligners).
 
 **التيجان:** للأسنان كثيرة الحشوات أو الضعيفة، يحمي التاج السن ويحسن مظهرها.
 

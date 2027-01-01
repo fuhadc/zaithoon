@@ -107,7 +107,7 @@ export default async function HomePage({
           imageAlt:
             locale === "ar"
               ? "داخل مركز زيتون لطب الأسنان والتقويم في العامرات، مسقط"
-              : "Inside Zaytoon Dental & Orthodontic Center in Al Amerat, Muscat",
+              : "Inside Zaytoon Dental Clinic And Orthodontic Center in Al Amerat, Muscat",
         }}
         stats={[
           {

@@ -113,7 +113,7 @@ If any of these sound familiar, book a check. Gum disease is much easier to trea
 
 **Adults:** periodontitis is more common from middle age. Regular checks of your gums help us spot it before it damages bone.
 
-**People planning other treatment:** gum health needs to be stable before [dental implants](/services/dental-implants), [orthodontics](/services/orthodontics), crowns or veneers. Building on unhealthy gums shortens the life of that work.
+**People planning other treatment:** gum health needs to be stable before [dental implants](/services/dental-implants), [orthodontics](/services/orthodontics), crowns or [veneers](/services/porcelain-veneers). Building on unhealthy gums shortens the life of that work.
 
 **People with diabetes:** gum disease can make blood sugar harder to control, and the other way round. Treating your gums is part of looking after your overall health.
 
