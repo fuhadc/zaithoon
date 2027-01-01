@@ -32,7 +32,7 @@ export function Logo({
   return (
     <Image
       src={src}
-      alt="Zaytoon Dental & Orthodontic Center"
+      alt="Zaytoon Dental Clinic And Orthodontic Center"
       width={isMark ? 256 : 720}
       height={isMark ? 256 : 516}
       priority={priority}

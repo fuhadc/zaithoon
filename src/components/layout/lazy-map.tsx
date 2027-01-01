@@ -5,14 +5,20 @@ function sanitizeMapUrl(raw: string): string {
   return raw.trim();
 }
 
-export function LazyMapEmbed({ mapEmbedUrl }: { mapEmbedUrl: string }) {
+export function LazyMapEmbed({
+  mapEmbedUrl,
+  className = "h-80 lg:h-[420px]",
+}: {
+  mapEmbedUrl: string;
+  className?: string;
+}) {
   const cleanUrl = sanitizeMapUrl(mapEmbedUrl);
 
   return (
-    <div className="h-80 w-full bg-soft-beige/40 lg:h-[420px]">
+    <div className={`w-full bg-soft-beige/40 ${className}`}>
       {cleanUrl ? (
         <iframe
-          title="Zaytoon Dental & Orthodontic Center location in Al Amerat, Muscat"
+          title="Zaytoon Dental Clinic And Orthodontic Center location in Al Amerat, Muscat"
           src={cleanUrl}
           className="h-full w-full grayscale-[15%] contrast-105 border-0"
           loading="lazy"

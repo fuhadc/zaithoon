@@ -22,6 +22,7 @@ export function localBusinessJsonLd(settings?: SiteSettingsData) {
       streetAddress: "Al Amerat - Al Ghubra Road",
       addressLocality: "Al Amerat",
       addressRegion: "Muscat",
+      postalCode: "119",
       addressCountry: "OM",
     },
     geo: {

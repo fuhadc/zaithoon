@@ -34,7 +34,7 @@ export function Logo({
     return (
       <Image
         src={ASSETS.mark[tone]}
-        alt="Zaytoon Dental & Orthodontic Center"
+        alt="Zaytoon Dental Clinic And Orthodontic Center"
         width={40}
         height={40}
         priority={priority}
@@ -47,7 +47,7 @@ export function Logo({
     return (
       <Image
         src={ASSETS.full[tone]}
-        alt="Zaytoon Dental & Orthodontic Center"
+        alt="Zaytoon Dental Clinic And Orthodontic Center"
         width={220}
         height={157}
         priority={priority}
@@ -61,7 +61,7 @@ export function Logo({
     <span className={cn("inline-flex items-center gap-2.5", className)}>
       <Image
         src={ASSETS.mark[tone]}
-        alt="Zaytoon Dental & Orthodontic Center"
+        alt="Zaytoon Dental Clinic And Orthodontic Center"
         width={40}
         height={40}
         priority={priority}

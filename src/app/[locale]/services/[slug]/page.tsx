@@ -28,7 +28,7 @@ function serviceSeo(service: Service): PageSeo {
       ar: `أفضل ${ar} في العامرات، مسقط | مركز زيتون لطب الأسنان والتقويم`,
     },
     description: {
-      en: `${en} at Zaytoon Dental & Orthodontic Center in Al Amerat, Muscat. Book a consultation online or call +968 9280 0161.`,
+      en: `${en} at Zaytoon Dental Clinic And Orthodontic Center in Al Amerat, Muscat. Book a consultation online or call +968 9280 0161.`,
       ar: `${ar} في مركز زيتون لطب الأسنان والتقويم في العامرات، مسقط. احجز استشارتك أو اتصل على ‎+968 9280 0161‎.`,
     },
     h1: { en: `${en} in Al Amerat, Muscat`, ar: `${ar} في العامرات، مسقط` },

@@ -23,7 +23,7 @@ export const doctors: Doctor[] = [
       ar: "أخصائي تقويم الأسنان",
     },
     bio: {
-      en: "Dr. Nishad Methar is the Orthodontist and Managing Director at Zaytoon Dental & Orthodontic Center in Al Amerat, Muscat. With over 15 years of clinical experience, he focuses on digital orthodontic planning, clear aligners, fixed braces, and bite correction for children, teens, and adults — using 3D intraoral scanning and CBCT imaging to map predictable tooth movement.",
+      en: "Dr. Nishad Methar is the Orthodontist and Managing Director at Zaytoon Dental Clinic And Orthodontic Center in Al Amerat, Muscat. With over 15 years of clinical experience, he focuses on digital orthodontic planning, clear aligners, fixed braces, and bite correction for children, teens, and adults — using 3D intraoral scanning and CBCT imaging to map predictable tooth movement.",
       ar: "د. نشاد ميثار هو أخصائي تقويم الأسنان والعضو المنتدب في مركز زيتون لطب الأسنان والتقويم في العامرات، مسقط. بخبرة سريرية تتجاوز ١٥ عاماً، يركز على التخطيط الرقمي لتقويم الأسنان والتقويم الشفاف والتقويم الثابت وتصحيح العضة للأطفال والمراهقين والبالغين، باستخدام الماسح الفموي ثلاثي الأبعاد والتصوير المقطعي CBCT.",
     },
     qualifications: ["Specialist Orthodontist", "Managing Director"],
@@ -291,7 +291,7 @@ export const blogPosts: BlogPost[] = [
       ar: "كيف يعيد التقويم الشفاف تشكيل ابتسامتك دون إزعاج حياتك.",
     },
     content: {
-      en: `Clear aligners have changed how adults and teenagers straighten their teeth in Al Amerat and across Muscat. Instead of fixed brackets and wires, treatment relies on a sequence of thin, transparent trays shaped specifically for your bite. At Zaytoon Dental & Orthodontic Center, our [clear aligners](/services/clear-aligners) cases are planned directly by our orthodontist, Dr. Nishad Methar, after a full clinical exam and digital scan.
+      en: `Clear aligners have changed how adults and teenagers straighten their teeth in Al Amerat and across Muscat. Instead of fixed brackets and wires, treatment relies on a sequence of thin, transparent trays shaped specifically for your bite. At Zaytoon Dental Clinic And Orthodontic Center, our [clear aligners](/services/clear-aligners) cases are planned directly by our orthodontist, Dr. Nishad Methar, after a full clinical exam and digital scan.
 
 ## Who clear aligners are built for
 
@@ -437,7 +437,7 @@ With healthy gums and periodic check-ups, implants are built for long-term comfo
       ar: "لماذا أفضل تجميل للأسنان لا يبدو تجميلياً.",
     },
     content: {
-      en: `Many patients hesitate before booking a cosmetic dental consultation because they do not want an artificial, overly opaque look. Natural teeth are never flat white rectangles — they have subtle translucency along the biting edges, gentle surface texture that catches light naturally, slight shade gradation from gumline to tip, and proportions that follow the curve of your lower lip. At Zaytoon Dental & Orthodontic Center, [smile designing](/services/smile-designing) starts by studying your face, speech, and bite first, rather than simply picking the brightest shade on a chart.
+      en: `Many patients hesitate before booking a cosmetic dental consultation because they do not want an artificial, overly opaque look. Natural teeth are never flat white rectangles — they have subtle translucency along the biting edges, gentle surface texture that catches light naturally, slight shade gradation from gumline to tip, and proportions that follow the curve of your lower lip. At Zaytoon Dental Clinic And Orthodontic Center, [smile designing](/services/smile-designing) starts by studying your face, speech, and bite first, rather than simply picking the brightest shade on a chart.
 
 ## Starting with healthy gums and enamel
 

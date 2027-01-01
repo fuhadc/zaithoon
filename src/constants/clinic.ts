@@ -1,5 +1,5 @@
 export const CLINIC = {
-  name: "Zaytoon Dental & Orthodontic Center",
+  name: "Zaytoon Dental Clinic And Orthodontic Center",
   shortName: "Zaytoon",
   tagline: {
     en: "Luxury dentistry. Confident smiles.",
@@ -16,8 +16,8 @@ export const CLINIC = {
   whatsapp: "96892800161",
   email: "zaytoondental@gmail.com",
   address: {
-    en: "Al Amerat - Al Ghubra Road, Muscat, Oman",
-    ar: "مركز زيتون لطب الأسنان والتقويم، طريق العامرات - الغبرة، مسقط، عمان",
+    en: "Al Amerat - Al Ghubra Road, Muscat, Al Amarat 119, Oman",
+    ar: "مركز زيتون لطب الأسنان والتقويم، طريق العامرات - الغبرة، مسقط، العامرات 119، عمان",
   },
   city: {
     en: "Al Amerat, Muscat, Oman",

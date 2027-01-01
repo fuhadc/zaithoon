@@ -46,7 +46,7 @@ export function LuxuryLoader() {
             >
               <Image
                 src="/images/brand/logo-full.png"
-                alt="Zaytoon Dental & Orthodontic Center"
+                alt="Zaytoon Dental Clinic And Orthodontic Center"
                 width={280}
                 height={200}
                 priority
