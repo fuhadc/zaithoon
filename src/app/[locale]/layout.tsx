@@ -10,6 +10,7 @@ import { Footer } from "@/components/layout/footer";
 import { WhatsAppFloat } from "@/components/layout/whatsapp-float";
 import { LuxuryLoader } from "@/components/motion/luxury-loader";
 import { CustomCursor } from "@/components/motion/custom-cursor";
+import { Clarity } from "@/components/analytics-clarity";
 import { CLINIC } from "@/constants/clinic";
 import { getPageCopy, getSiteSettings } from "@/lib/content/db";
 import { pickLocale } from "@/lib/content/page-defaults";
@@ -140,6 +141,7 @@ export default async function LocaleLayout({
             <WhatsAppFloat whatsapp={settings.whatsapp} />
           </ThemeProvider>
         </NextIntlClientProvider>
+        <Clarity />
       </body>
     </html>
   );

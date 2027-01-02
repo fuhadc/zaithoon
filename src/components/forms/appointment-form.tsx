@@ -124,24 +124,23 @@ export function AppointmentForm({ whatsapp }: { whatsapp?: string }) {
 
   if (done) {
     return (
-      <div className="space-y-5 rounded-[2rem] border border-gold/30 bg-cream p-10 text-center dark:bg-card">
+      <div data-clarity-mask="true" className="space-y-5 rounded-[2rem] border border-gold/30 bg-cream p-10 text-center dark:bg-card">
         <p className="font-display text-2xl text-foreground">{t("success")}</p>
         {whatsappUrl && (
-          <a
-            href={whatsappUrl}
-            target="_blank"
-            rel="noreferrer"
+          <button
+            type="button"
+            onClick={() => window.open(whatsappUrl, "_blank", "noopener,noreferrer")}
             className="inline-flex items-center justify-center rounded-full bg-[#25D366] px-6 py-3 text-sm font-medium text-white transition hover:opacity-90"
           >
             {isAr ? "إرسال عبر واتساب" : "Send on WhatsApp"}
-          </a>
+          </button>
         )}
       </div>
     );
   }
 
   return (
-    <form onSubmit={onSubmit} className="space-y-5">
+    <form onSubmit={onSubmit} className="space-y-5" data-clarity-mask="true">
       <div className="grid gap-5 sm:grid-cols-2">
         <div>
           <Label htmlFor="name">{t("name")}</Label>
